@@ -1,0 +1,40 @@
+{
+ "prop": "pike-aoe",
+ "type": "melee",
+ "style": "lowpoly",
+ "script_sha256": "06399b4da00fcb45ace60c7afbebdedca15e73dab5b3778b7020f9e1c1623465",
+ "built": "2026-11-30",
+ "blender": "5.2.4",
+ "tris": 126,
+ "verts": 69,
+ "roles": [
+  "metal",
+  "secondary"
+ ],
+ "shells": 3,
+ "bbox": [
+  [
+   -0.034,
+   -0.026,
+   -0.606
+  ],
+  [
+   0.034,
+   0.026,
+   1.8
+  ]
+ ],
+ "anchors": {
+  "grip": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "tip": [
+   0.0,
+   0.0,
+   1.8
+  ]
+ },
+ "warnings": []
+}

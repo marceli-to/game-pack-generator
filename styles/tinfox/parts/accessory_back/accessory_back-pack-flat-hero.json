@@ -1,0 +1,30 @@
+{
+ "part": "accessory_back-pack-flat-hero",
+ "slot": "accessory_back",
+ "style": "tinfox",
+ "archetypes": [
+  "hero-m"
+ ],
+ "script_sha256": "911230fb84823830c9ffdfd0862f6ae0ee9bcc0cb9baa7979e9ac8d6b67ebe17",
+ "built": "2026-12-02",
+ "blender": "5.2.4",
+ "tris": 164,
+ "verts": 88,
+ "roles": [
+  "special"
+ ],
+ "shells": 3,
+ "bbox": [
+  [
+   -0.2,
+   0.165,
+   0.99
+  ],
+  [
+   0.2,
+   0.328,
+   1.402
+  ]
+ ],
+ "warnings": []
+}

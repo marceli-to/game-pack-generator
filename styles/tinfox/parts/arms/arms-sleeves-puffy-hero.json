@@ -1,0 +1,32 @@
+{
+ "part": "arms-sleeves-puffy-hero",
+ "slot": "arms",
+ "style": "tinfox",
+ "archetypes": [
+  "hero-m"
+ ],
+ "script_sha256": "469024ace5dcfe62ceaf7fea16bfaf4a1f90185e6b2b3219eb7943e8b451bf98",
+ "built": "2026-12-02",
+ "blender": "5.2.4",
+ "tris": 312,
+ "verts": 160,
+ "roles": [
+  "dark",
+  "primary",
+  "secondary"
+ ],
+ "shells": 2,
+ "bbox": [
+  [
+   -0.772,
+   -0.12,
+   1.216
+  ],
+  [
+   0.772,
+   0.12,
+   1.456
+  ]
+ ],
+ "warnings": []
+}

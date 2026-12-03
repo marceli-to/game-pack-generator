@@ -1,0 +1,31 @@
+{
+ "part": "legs-trousers-baggy-hero",
+ "slot": "legs",
+ "style": "tinfox",
+ "archetypes": [
+  "hero-m"
+ ],
+ "script_sha256": "755f68abacc50cfdafb22fa3caaeec5721dd33092d3d304b25ad61c997c31693",
+ "built": "2026-12-02",
+ "blender": "5.2.4",
+ "tris": 312,
+ "verts": 160,
+ "roles": [
+  "dark",
+  "metal"
+ ],
+ "shells": 2,
+ "bbox": [
+  [
+   -0.357,
+   -0.198,
+   0.185
+  ],
+  [
+   0.357,
+   0.188,
+   0.93
+  ]
+ ],
+ "warnings": []
+}

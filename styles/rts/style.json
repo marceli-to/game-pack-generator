@@ -1,0 +1,322 @@
+{
+  "_comment": "Machine-readable twin of styles/rts/STYLE.md; merged over core.json by the tools. Draft: late-1990s pre-rendered RTS units, auto paint, unlit.",
+  "name": "rts",
+  "surface": "painted",
+  "archetypes": {
+    "soldier-m": {
+      "height": [
+        1.7,
+        1.9
+      ],
+      "heads": 6.5,
+      "template": "styles/rts/proportions/soldier-m.json",
+      "targets": {
+        "_comment": "Marcel's man-at-arms sheet (specs/man-at-arms/reference/turnaround.png) at 1.867 mm/px, 1.80 m to the skull top under the helmet (STYLE.md §7a)",
+        "hip_z": 0.93,
+        "head_base_z": 1.51,
+        "head_top_z": 1.8,
+        "arm_length": 0.54,
+        "shoulder_x": 0.21,
+        "hip_x": 0.13,
+        "ankle_z": 0.1,
+        "foot_length": 0.22,
+        "head_width": 0.21,
+        "head_depth": 0.24,
+        "torso_width": 0.4,
+        "torso_depth": 0.26,
+        "foot_width": 0.16,
+        "foot_height": 0.1,
+        "foot_heel": 0.08
+      }
+    }
+  },
+  "default_archetype": "soldier-m",
+  "headwear_max_ratio": 0.2,
+  "budget": {
+    "character": {
+      "target": [
+        1500,
+        3000
+      ],
+      "hard": 4000
+    },
+    "head": {
+      "target": 700,
+      "hard": 1000,
+      "slots": [
+        "head",
+        "hair",
+        "headwear",
+        "face"
+      ]
+    },
+    "accessory_hand": {
+      "target": 400,
+      "hard": 600,
+      "slots": [
+        "accessory_hand_l",
+        "accessory_hand_r"
+      ]
+    },
+    "accessory_back": {
+      "target": 400,
+      "hard": 600,
+      "slots": [
+        "accessory_back"
+      ]
+    },
+    "weapon": {
+      "target": 400,
+      "hard": 600
+    },
+    "prop": {
+      "target": 6000,
+      "hard": 10000
+    }
+  },
+  "shading": {
+    "_comment": "STYLE.md §5",
+    "mode": "smooth_by_angle",
+    "crease_deg": 40
+  },
+  "palette": {
+    "file": "styles/rts/palette.png",
+    "size": 256,
+    "grid": 8,
+    "cell": 32,
+    "material": "M_Palette",
+    "max_colors": 8,
+    "rows": [
+      "skin + greys",
+      "hair",
+      "reds/oranges",
+      "yellows/greens",
+      "blues/purples",
+      "metal 40-44 (painted iron, steel, gold, bronze, copper) + leather 45-47",
+      "neutrals 48 white -> 55 black",
+      "eyes 56-57 + glow/crystal 58-63"
+    ],
+    "colors": [
+      "#FFE0C7",
+      "#F5C6A0",
+      "#E0A47A",
+      "#C68458",
+      "#9C6440",
+      "#6E4630",
+      "#B98458",
+      "#B89A6C",
+      "#6B4428",
+      "#2B2420",
+      "#E8C46A",
+      "#B5482A",
+      "#8E8E8E",
+      "#C4B091",
+      "#5B8DEF",
+      "#C25FD9",
+      "#E04040",
+      "#C8323A",
+      "#7A1E1E",
+      "#FF7A3D",
+      "#E0581E",
+      "#FFA26B",
+      "#F28CA8",
+      "#C24F72",
+      "#FFD23F",
+      "#E8A317",
+      "#B7D84B",
+      "#6FBF3B",
+      "#3E8E3A",
+      "#23602C",
+      "#4FC9A6",
+      "#2E8A74",
+      "#5AA9F0",
+      "#2E4A73",
+      "#1F428F",
+      "#16285C",
+      "#8F6BE0",
+      "#5E3FB0",
+      "#8A45AC",
+      "#7FD6F0",
+      "#5C5651",
+      "#98938E",
+      "#DE8C30",
+      "#B0702E",
+      "#C2603A",
+      "#5E4128",
+      "#664629",
+      "#4F3925",
+      "#FFFFFF",
+      "#E6E6E6",
+      "#C2C2C2",
+      "#999999",
+      "#6E6E6E",
+      "#4A4A4A",
+      "#2A2A2A",
+      "#121212",
+      "#1C1C24",
+      "#F4F4FF",
+      "#5CFFE6",
+      "#FFE45C",
+      "#FF5CD6",
+      "#7CFF5C",
+      "#5C9DFF",
+      "#FF8A3D"
+    ]
+  },
+  "paint": {
+    "_comment": "STYLE.md §4 (draft): baked base-colour texture per unit, soft and low-detail",
+    "texture_size": 512,
+    "uv_margin_px": 4,
+    "material": "M_Painted",
+    "unlit": true,
+    "approaches": [
+      "auto",
+      "projection"
+    ],
+    "auto": {
+      "light_dir": [
+        -0.45,
+        -0.55,
+        0.9
+      ],
+      "ao_distance": 0.12,
+      "crease_min_deg": 25,
+      "edge_width": 0.012,
+      "dirt_width": 0.02,
+      "roles": {
+        "metal": {
+          "edge_highlight": 0.2,
+          "highlight_color": "#E8E4DE",
+          "grain": 0.05
+        },
+        "armor": {
+          "grain": 0.22,
+          "grain_scale": 260,
+          "edge_highlight": 0.1
+        },
+        "skin": {
+          "edge_highlight": 0.15,
+          "highlight_color": "#F0C8A0",
+          "ramp": {
+            "shadow_hue": 15,
+            "shadow_hue_amt": 0.3,
+            "shadow_v": 0.45,
+            "light_v": 0.3
+          }
+        },
+        "primary": {
+          "grain": 0.05
+        },
+        "secondary": {
+          "grain": 0.05
+        },
+        "leather": {
+          "grain": 0.06,
+          "edge_highlight": 0.15,
+          "highlight_color": "#B88A60"
+        },
+        "accent": {
+          "grain": 0.05
+        },
+        "dark": {
+          "ramp": {
+            "shadow_v": 0.3,
+            "light_v": 0.3
+          }
+        },
+        "eyes": {},
+        "hair": {
+          "grain": 0.08
+        }
+      },
+      "light": {
+        "key": 0.6,
+        "gradient": 0.2,
+        "bias": -0.15,
+        "ao": 0.6,
+        "facet": 0.0,
+        "shadow": 0.35
+      },
+      "ramp": {
+        "shadow_v": 0.35,
+        "shadow_sat": 1.0,
+        "shadow_hue": 345,
+        "shadow_hue_amt": 0.08,
+        "light_v": 0.22,
+        "light_sat": 0.92,
+        "light_hue": 45,
+        "light_hue_amt": 0.08
+      },
+      "brush": {
+        "dab_scale": 13,
+        "stretch": [
+          1.0,
+          1.0,
+          0.6
+        ],
+        "dab_amount": 0.04,
+        "wobble_scale": 9,
+        "wobble_amount": 0.05,
+        "bands": 0,
+        "band_mix": 0.0
+      },
+      "grain": {
+        "amount": 0.04,
+        "scale": 180
+      }
+    },
+    "projection": {
+      "bg_threshold": 0.12,
+      "erode_px": 4,
+      "depth_eps": 0.012,
+      "facing_power": 4.0,
+      "full_weight": 0.35,
+      "zbuffer_scale": 3,
+      "supersample": 4,
+      "posed": true,
+      "fill_hidden": true,
+      "fill_cov": [
+        0.2,
+        0.6
+      ]
+    },
+    "default_approach": "projection",
+    "team_mask": {
+      "roles": [
+        "primary"
+      ],
+      "hue_deg": 40,
+      "min_sat": 0.08
+    }
+  },
+  "parts": {
+    "_comment": "part library (STYLE.md §9a)",
+    "dir": "styles/rts/parts",
+    "fit_tolerance": 0.03,
+    "preview_colors": {
+      "skin": 6,
+      "hair": 9,
+      "primary": 33,
+      "secondary": 13,
+      "accent": 47,
+      "metal": 41,
+      "armor": 40,
+      "leather": 45,
+      "eyes": 55,
+      "dark": 54,
+      "special": 58
+    }
+  },
+  "preview": {
+    "engine": "BLENDER_WORKBENCH",
+    "views": [
+      "front",
+      "side",
+      "back",
+      "three_quarter"
+    ],
+    "view_size": 512,
+    "background": "#E8E8E8"
+  },
+  "hand_item_nodes": true
+}

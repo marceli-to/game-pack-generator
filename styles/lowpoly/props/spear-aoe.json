@@ -1,0 +1,40 @@
+{
+ "prop": "spear-aoe",
+ "type": "melee",
+ "style": "lowpoly",
+ "script_sha256": "6965bcf7c77436c2cce7413fb802519df0dfba0ece093d3a253c628f93c84fbc",
+ "built": "2026-11-30",
+ "blender": "5.2.4",
+ "tris": 126,
+ "verts": 69,
+ "roles": [
+  "metal",
+  "secondary"
+ ],
+ "shells": 3,
+ "bbox": [
+  [
+   -0.05,
+   -0.025,
+   -0.506
+  ],
+  [
+   0.05,
+   0.025,
+   1.1
+  ]
+ ],
+ "anchors": {
+  "grip": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "tip": [
+   0.0,
+   0.0,
+   1.1
+  ]
+ },
+ "warnings": []
+}

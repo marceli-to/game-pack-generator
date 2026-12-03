@@ -66,6 +66,7 @@ Headwear may add at most 60 % of body height on top (the wizard hat: ≈ 0.35 m 
 | Back accessory (cape, backpack) | ≤ 300 | 500 |
 | Prop (later) | ≤ 1,000 | 1,600 |
 | Weapon (held prop, its own GLB; root STYLE.md §9b) | ≤ 500 | 800 |
+| Mount (rigged animal prop, e.g. the horse; root STYLE.md §9c) | ≤ 3,000 | 4,000 |
 
 Raised from 2,500 / 3,000 (Marcel, 2026-11-16): the knight next to the wizard in-game read as unfinished; the detail
 that makes it read finished (bevelled trims, buckle frame, slit tabard, chevron brow band, crest) costs ~4,000 tris.
@@ -89,7 +90,9 @@ Surface mode **`palette`**, as in `clean`: every face resolves its role (root ST
   a dark red. Cell 17 is reserved for team-coloured areas (e.g. the healer's stole), so the game can swap that one
   cell per team (enemy blue `#35557D`), and cell 26: a moss green `#A0A254` (the archer's tunic
   and sleeves, from his sheet) instead of a lime green, and cell 6: a grey-brown fur `#9A806C` (the berserker's
-  mantle, from his sheet) instead of a mid grey.
+  mantle, from his sheet) instead of a mid grey, and for the shaman (from his sheet): cell 4 an antler tan `#D4AF7E` (antlers, rope) instead of a
+  skin brown, cell 8 a grey-brown `#654D42` (hair, trousers) instead of a dark brown, and cell 35 a dusk blue `#3E4A6E`
+  (the robe; enemy-only, so not on the team cell) instead of a navy.
 - Max. **8 different colours** per character, counted as distinct palette indices actually used on faces.
 
 ## 5. Shading & normals

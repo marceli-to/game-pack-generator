@@ -1,0 +1,31 @@
+{
+ "part": "hands-glove-rts",
+ "slot": "hands",
+ "style": "rts",
+ "archetypes": [
+  "soldier-m"
+ ],
+ "script_sha256": "cfd6b89950d8da7dc9b3c7668d153643196c4c3d7b99ea67b6643ae4e169409a",
+ "built": "2026-11-30",
+ "blender": "5.2.4",
+ "tris": 424,
+ "verts": 224,
+ "roles": [
+  "dark",
+  "leather"
+ ],
+ "shells": 6,
+ "bbox": [
+  [
+   -0.934,
+   -0.105,
+   1.2998
+  ],
+  [
+   0.934,
+   0.0721,
+   1.444
+  ]
+ ],
+ "warnings": []
+}

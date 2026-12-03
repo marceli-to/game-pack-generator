@@ -1,0 +1,115 @@
+{
+  "name": "militia",
+  "style": "rts",
+  "archetype": "soldier-m",
+  "colors": {
+    "skin": 6,
+    "eyes": 9,
+    "hair": 46,
+    "primary": 33,
+    "secondary": 13,
+    "accent": 46,
+    "leather": 45,
+    "special": 7,
+    "dark": 47,
+    "metal": 41
+  },
+  "parts": {
+    "head": "head-plain-rts",
+    "hair": "hair-short-cap-rts",
+    "headwear": "headwear-cap-leather-rts",
+    "face": null,
+    "torso": "torso-gambeson-tunic-rts",
+    "arms": "arms-gambeson-band-rts",
+    "hands": "hands-bare-rts",
+    "legs": "legs-hose-long-rts",
+    "feet": "feet-shoes-rts",
+    "accessory_hand_r": "accessory_hand_r-sword-arming-rts"
+  },
+  "reference": "specs/militia/reference/turnaround.png",
+  "compare": {
+    "arms_down_deg": 72.0,
+    "hide_slots": [
+      "accessory_hand_r",
+      "accessory_hand_l"
+    ],
+    "fit_exclude": []
+  },
+  "fit": {
+    "arms": {
+      "u": [
+        1.0,
+        1.0,
+        0.961
+      ],
+      "v": [
+        1.221,
+        1.15,
+        1.15
+      ]
+    },
+    "feet": {
+      "u": [
+        1.15,
+        1.174,
+        1.221
+      ],
+      "v": [
+        1.0,
+        1.0,
+        1.02
+      ]
+    },
+    "hands": {
+      "u": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "v": [
+        1.083,
+        1.083,
+        1.083
+      ]
+    },
+    "head": {
+      "u": [
+        0.887,
+        0.923,
+        1.0
+      ],
+      "v": [
+        0.923,
+        0.923,
+        0.923
+      ]
+    },
+    "legs": {
+      "u": [
+        1.271,
+        1.246,
+        1.197
+      ],
+      "v": [
+        1.221,
+        1.297,
+        1.297
+      ]
+    },
+    "torso": {
+      "u": [
+        1.083,
+        1.0,
+        1.041
+      ],
+      "v": [
+        1.271,
+        1.297,
+        1.246
+      ]
+    }
+  },
+  "paint": {
+    "approach": "projection"
+  }
+}

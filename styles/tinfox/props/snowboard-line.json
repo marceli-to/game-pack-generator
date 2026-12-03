@@ -1,0 +1,43 @@
+{
+ "prop": "snowboard-line",
+ "type": "world",
+ "style": "tinfox",
+ "script_sha256": "09519eb877a737d42d6649a5b4c9f676047fcd61cf446bbc4294a6495ab1e672",
+ "built": "2026-12-02",
+ "blender": "5.2.4",
+ "tris": 1048,
+ "verts": 546,
+ "roles": [
+  "accent",
+  "dark",
+  "primary",
+  "secondary",
+  "special"
+ ],
+ "shells": 11,
+ "bbox": [
+  [
+   -0.775,
+   -0.181,
+   0.0
+  ],
+  [
+   0.775,
+   0.1988,
+   0.2452
+  ]
+ ],
+ "anchors": {
+  "binding_back": [
+   -0.26,
+   0.0,
+   0.036
+  ],
+  "binding_front": [
+   0.26,
+   0.0,
+   0.036
+  ]
+ },
+ "warnings": []
+}

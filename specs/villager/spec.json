@@ -6,11 +6,11 @@
     "skin": 1,
     "eyes": 9,
     "hair": 45,
-    "primary": 23,
+    "primary": 17,
     "secondary": 13,
     "accent": 24,
     "leather": 46,
-    "dark": 23
+    "dark": 17
   },
   "parts": {
     "head": "head-chibi-block",

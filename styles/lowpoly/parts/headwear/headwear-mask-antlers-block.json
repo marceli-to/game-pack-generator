@@ -1,0 +1,33 @@
+{
+ "part": "headwear-mask-antlers-block",
+ "slot": "headwear",
+ "style": "lowpoly",
+ "archetypes": [
+  "chibi"
+ ],
+ "script_sha256": "fb979b6ab8f098b0b7fbfcea7ea840dce634aab0df88e1325bb6ea8739576bf1",
+ "built": "2026-11-20",
+ "blender": "5.2.4",
+ "tris": 560,
+ "verts": 316,
+ "roles": [
+  "accent",
+  "eyes",
+  "secondary",
+  "special"
+ ],
+ "shells": 18,
+ "bbox": [
+  [
+   -0.4535,
+   -0.207,
+   0.8492
+  ],
+  [
+   0.4535,
+   0.2713,
+   1.4826
+  ]
+ ],
+ "warnings": []
+}

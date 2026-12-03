@@ -7,7 +7,7 @@
     "eyes": 9,
     "hair": 9,
     "metal": 51,
-    "primary": 49,
+    "primary": 17,
     "accent": 42,
     "leather": 46,
     "secondary": 48,
@@ -23,8 +23,12 @@
     "hands": "hands-gauntlet-block",
     "legs": "legs-armored-chibi",
     "feet": "feet-sabatons-chibi",
-    "accessory_hand_r": "accessory_hand_r-sword-block",
-    "accessory_hand_l": "accessory_hand_l-book-block",
+    "accessory_hand_r": null,
+    "accessory_hand_l": null,
     "accessory_waist": null
-  }
+  },
+  "extra_clips": [
+    "ride_idle",
+    "ride_attack"
+  ]
 }

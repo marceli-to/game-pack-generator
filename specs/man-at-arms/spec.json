@@ -1,0 +1,116 @@
+{
+  "name": "man-at-arms",
+  "style": "rts",
+  "archetype": "soldier-m",
+  "colors": {
+    "skin": 6,
+    "eyes": 9,
+    "hair": 9,
+    "primary": 33,
+    "secondary": 13,
+    "accent": 47,
+    "metal": 41,
+    "armor": 40,
+    "leather": 45,
+    "dark": 47,
+    "special": 43
+  },
+  "parts": {
+    "head": "head-plain-rts",
+    "hair": null,
+    "headwear": "headwear-coif-nasal-rts",
+    "face": null,
+    "torso": "torso-mail-tabard-rts",
+    "arms": "arms-mail-gambeson-rts",
+    "hands": "hands-glove-rts",
+    "legs": "legs-hose-rts",
+    "feet": "feet-boots-tall-rts",
+    "accessory_hand_r": "accessory_hand_r-sword-arming-rts",
+    "accessory_hand_l": "accessory_hand_l-shield-round-rts"
+  },
+  "reference": "specs/man-at-arms/reference/turnaround.png",
+  "compare": {
+    "arms_down_deg": 72.0,
+    "hide_slots": [
+      "accessory_hand_r",
+      "accessory_hand_l"
+    ]
+  },
+  "fit": {
+    "arms": {
+      "u": [
+        0.961,
+        0.961,
+        0.961
+      ],
+      "v": [
+        1.221,
+        1.174,
+        1.127
+      ]
+    },
+    "feet": {
+      "u": [
+        1.174,
+        1.174,
+        1.221
+      ],
+      "v": [
+        0.942,
+        0.961,
+        0.98
+      ]
+    },
+    "hands": {
+      "u": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "v": [
+        1.041,
+        1.105,
+        1.105
+      ]
+    },
+    "head": {
+      "u": [
+        1.0,
+        0.961,
+        0.923
+      ],
+      "v": [
+        0.98,
+        0.98,
+        0.98
+      ]
+    },
+    "legs": {
+      "u": [
+        1.105,
+        0.98,
+        0.923
+      ],
+      "v": [
+        1.083,
+        1.083,
+        1.062
+      ]
+    },
+    "torso": {
+      "u": [
+        1.174,
+        1.0,
+        1.062
+      ],
+      "v": [
+        1.062,
+        1.105,
+        1.127
+      ]
+    }
+  },
+  "paint": {
+    "approach": "projection"
+  }
+}

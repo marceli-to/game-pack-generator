@@ -77,6 +77,50 @@ def split_pieces():
     return made
 
 
+def split_hand_items(arm):
+    """Styles with `hand_item_nodes` (rts): the faces of the hand slots become their own unskinned objects, children
+    of the slot bones (`weapon_r` on handslot.r, `weapon_l` on handslot.l), so the game can swap or hide them."""
+    st = S.load()
+    obj = bpy.context.scene.objects.get(st["skeleton"]["mesh_object"])
+    if obj is None or arm is None or obj.data.attributes.get("slot") is None:
+        return {}
+    made = {}
+    arm.data.pose_position = "REST"
+    bpy.context.view_layer.update()
+    for slot, node, bone in (("accessory_hand_r", "weapon_r", "handslot.r"), ("accessory_hand_l", "weapon_l", "handslot.l")):
+        si = st["slots"].index(slot)
+        sv = [0] * len(obj.data.polygons)
+        obj.data.attributes["slot"].data.foreach_get("value", sv)
+        if si not in sv:
+            continue
+        o = obj.copy()
+        o.data = obj.data.copy()
+        o.name = o.data.name = node
+        bpy.context.scene.collection.objects.link(o)
+        for src, keep in ((o, True), (obj, False)):
+            bm = bmesh.new()
+            bm.from_mesh(src.data)
+            lay = bm.faces.layers.int["slot"]
+            bmesh.ops.delete(bm, geom=[f for f in bm.faces if (f[lay] == si) != keep], context="FACES")
+            bm.to_mesh(src.data)
+            bm.free()
+        for m in list(o.modifiers):
+            o.modifiers.remove(m)
+        o.vertex_groups.clear()
+        # mesh in the slot bone's frame (origin at the grip): the node's local transform is identity
+        B = arm.matrix_world @ arm.pose.bones[bone].matrix
+        o.data.transform(B.inverted() @ o.matrix_world)
+        o.parent = arm
+        o.parent_type = "BONE"
+        o.parent_bone = bone
+        bpy.context.view_layer.update()
+        o.matrix_world = B
+        made[node] = {"bone": bone, "faces": len(o.data.polygons)}
+    bpy.context.view_layer.update()
+    arm.data.pose_position = "POSE"
+    return made
+
+
 def run(args):
     out = Path(args["out"])
     out.parent.mkdir(parents=True, exist_ok=True)
@@ -100,6 +144,7 @@ def run(args):
     if S.load().get("surface") == "palette":
         PAL.refresh_all()   # current palette.png, single-sided (REVIEW.md B2/B3; STYLE.md §10)
     pieces = split_pieces()
+    hand_items = split_hand_items(arm) if S.load().get("hand_item_nodes") else {}
     props = bpy.ops.export_scene.gltf.get_rna_type().properties.keys()
     kwargs = {}
     for k, v in WANTED.items():
@@ -137,5 +182,6 @@ def run(args):
                                              "arms_only_channels_removed": stripped,
                                              "clips_dropped": dropped, "static_channels": pruned,
                                              "packed_bytes_saved": packed,
-                                             "samplers_min_nearest": nearest, "pieces": pieces},
+                                             "samplers_min_nearest": nearest, "pieces": pieces,
+                                             "hand_items": hand_items},
             "warnings": warnings}

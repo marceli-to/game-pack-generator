@@ -1,0 +1,31 @@
+{
+ "part": "accessory_waist-pouch-side-block",
+ "slot": "accessory_waist",
+ "style": "lowpoly",
+ "archetypes": [
+  "chibi"
+ ],
+ "script_sha256": "2c8b584d6a60fb19d91dc597f0bb771a05ba0f97a813c9bb5e81aa4f70de7a8a",
+ "built": "2026-11-20",
+ "blender": "5.2.4",
+ "tris": 84,
+ "verts": 48,
+ "roles": [
+  "accent",
+  "leather"
+ ],
+ "shells": 3,
+ "bbox": [
+  [
+   0.13,
+   -0.1808,
+   0.385
+  ],
+  [
+   0.232,
+   -0.0648,
+   0.508
+  ]
+ ],
+ "warnings": []
+}

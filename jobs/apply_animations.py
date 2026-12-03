@@ -22,7 +22,7 @@ def run(args):
     body = A.body_vertices(char)
     # arms-only clips (§8b) leave the hips to the clip they are layered over
     lifts = {a.name: round(A.floor_clamp(arm, char, a, body), 4) for a in acts
-             if not A.is_arms_only(a.name)} if body else {}
+             if not A.is_arms_only(a.name) and not A.is_seated(a.name)} if body else {}
     # stride (STYLE.md §8): re-plant walk/run feet on the floor-clamped clip
     stride = A.archetype_of(spec).get("clip_stride", {})
     for a in acts:
@@ -47,6 +47,7 @@ def run(args):
     SC.save(args["out"])
     clips = {a.name: {"frames": int(round(a.frame_range[1] - a.frame_range[0])),
                       **({"arms_only": a["arms_only_report"].to_dict()} if "arms_only_report" in a else {}),
-                      **({"stride": a["stride_report"].to_dict()} if "stride_report" in a else {})}
+                      **({"stride": a["stride_report"].to_dict()} if "stride_report" in a else {}),
+                      **({"seat": a["seat_report"].to_dict()} if "seat_report" in a else {})}
              for a in acts}
     return {"outputs": [args["out"]], "stats": {"clips": clips, "upright": upright, "floor_lift_m": lifts, "upright_lean_deg": leans}}

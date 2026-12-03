@@ -1,0 +1,46 @@
+{
+ "prop": "staff-totem-shaman",
+ "type": "melee",
+ "style": "lowpoly",
+ "script_sha256": "82f5e5a6ff8437dc26ef0ea8dcddb68cd70f70e51f5aecd898a710d340860d37",
+ "built": "2026-11-20",
+ "blender": "5.2.4",
+ "tris": 598,
+ "verts": 341,
+ "roles": [
+  "accent",
+  "eyes",
+  "leather",
+  "metal",
+  "secondary",
+  "special"
+ ],
+ "shells": 21,
+ "bbox": [
+  [
+   -0.1097,
+   -0.0749,
+   -0.2024
+  ],
+  [
+   0.1097,
+   0.064,
+   0.7281
+  ]
+ ],
+ "anchors": {
+  "grip": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "tip": [
+   0.0,
+   0.0,
+   0.6501
+  ]
+ },
+ "warnings": [
+  "598 tris above the weapon target 500 (the whole weapon group shares it)"
+ ]
+}

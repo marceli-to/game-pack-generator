@@ -10,6 +10,7 @@ This file is the binding spec for every character, in every style. Every value m
 | `painted` | chibi, baked hand-painted texture (light, wear, grime; auto paint) | draft (knight head) |
 | `lowpoly` | chibi, flat palette colours, flat shading (visible facets), few segments | draft (wizard) |
 | `tinfox` | ~5 heads, heroic build, flat palette colours, flat shading (Tinfox shooter) | draft (guard) |
+| `rts` | ~6.5 heads, late-1990s pre-rendered RTS units, baked soft painted texture (auto paint), unlit | draft (man-at-arms) |
 
 ---
 
@@ -188,6 +189,8 @@ Clips only some games need (first: Tinfox, a shooter). A character gets them whe
 | `crouch_shoot_1h` | `Ranged_1H_Shooting` (CombatRanged) | no | range 0–12, as `shoot_1h`, over `crouch` | yes |
 | `crouch_aim_2h` | `Ranged_2H_Aiming` (CombatRanged) | yes | range 8–48, as `aim_2h`, over `crouch` | yes |
 | `crouch_shoot_2h` | `Ranged_2H_Shooting` (CombatRanged) | no | range 0–8, as `shoot_2h`, over `crouch` | yes |
+| `ride_idle` | `Idle_A` (General) | yes | whole clip, legs seated (`seat`) | no |
+| `ride_attack` | `Melee_1H_Attack_Chop` (CombatMelee) | no | whole clip, legs seated (`seat`) | no |
 
 - **Arms-only clips** are layered by the game over walk/run/idle on the arm bones (`arms_only_bones`: upperarm, lowerarm, wrist, hand, handslot, both sides). The source clips turn the whole body into a stance (2H: root 25°, chest 46°), so their raw arm rotations point the gun sideways on a forward-facing body. `apply_animations` bakes them per character: per frame, the hands keep the clip's orientation (the gun points where the clip points it, along the handslot's local +X) and their position relative to the midpoint of the shoulders; the torso stays at rest; upper and lower arm are solved by a two-bone IK to the wrist, bending towards the clip's elbow. Where a wrist is out of reach on the upright torso, both hands move together towards that shoulder (the grip on the gun stays). Wrist, hand and slot keep the clip's offset from their parent (the slot's recoil). The result keys only those bones; no floor clamp.
 - **One side** (`sides` in the clip's config): the 1H clips key the right arm only (`sides` = `["r"]`). The left arm then comes from the base clip the game layers them over (hangs in `idle`, swings in `walk`/`run`); the source clip's left arm stood out almost horizontally on the upright torso (a scarecrow from the front, Tinfox report 2026-11-17). The game layers 1H clips with the right-arm bones only; 2H clips key both arms.
@@ -195,6 +198,13 @@ Clips only some games need (first: Tinfox, a shooter). A character gets them whe
 - **Stance** (`stance` in a 2H clip's config): the clip's two-handed stance turns the body, so its hands are far apart (0.6–0.9 m on wide shoulders) and the raw positions put both hands at the chest centre with the elbows out. With a stance the right wrist is placed directly: `forward` / `inward` / `down` of the right shoulder as fractions of the arm's length (shoulder to wrist), plus the clip's sway and recoil; the left wrist sits a short way along the gun from it (`left.along`, `left.out`, `left.down`, same unit); the elbows bend towards `elbow` (`out`, `forward`, `down` in metres from the shoulder–wrist midpoint); the shoulder joints come forward and in by `shoulder` (metres; the rig has no collarbone, so this stands in for the shoulders rolling forward and keeps the upper arms in front of a broad chest instead of through it); where recoil carries the grip out of one arm's reach, both hands move together towards that shoulder. Values: `aim_2h` and `shoot_2h`: forward 0.85, inward 0.25, down 0.3; left along 0.18, out 0.08, down 0.02; elbow out 0.25, forward 0.2, down 0.15; shoulder forward 0.12, in 0.03. Reaching in front of the chest needs shoulder joints that are not too wide for the arm's length (Tinfox `hero-m`: joints ±0.25 under the pads, arm 0.53).
 - In the GLB an arms-only clip has channels for those bones only (the exporter samples every bone; `export` removes the rest), so the game can layer it without pinning the legs.
 - **Over** (`over` in an arms-only clip's config): the arms are solved on the torso of that clip's first frame instead of the rest pose; the hands keep their world orientation, so the gun stays level. `crouch` leans the chest forward and the standing aim clips layered over it pointed the gun ~40° at the floor (Tinfox, 2026-11-17) → `crouch_aim_*` / `crouch_shoot_*`: same sources, cuts, sides and stances as the standing ones, `over` = `crouch`; the game picks them while crouched (also over `crouch_walk`, same source clip). A spec listing one also needs its `over` clip.
+- **Seated** (`seat` in a clip's config; riders on a mount, §9c): the upper body plays the source clip, the legs
+  are baked into a straddle and the hips are moved so that the hips joint sits `hips_z` above the character's
+  origin on every frame: the game parents the rider's root to the mount's `saddle` node with no offset. Per frame
+  each upper leg points along `thigh` and each lower leg along `shin` (directions in the body's frame as
+  [out, forward, up]; mirrored for the right side), the feet keep their rest angle to the shin. No floor clamp
+  and no stride bake (the legs hang below the origin). `ride_idle` and `ride_attack`: hips_z 0.0, thigh
+  [0.7, 0.35, −0.62], shin [0.22, −0.08, −1.0] (chibi legs round the horse's barrel).
 - Leaning base clips tilt the aim with the chest (`run` leans 10–20° forward); the game's aim pitch corrects that.
 
 ## 9. Naming conventions
@@ -260,6 +270,9 @@ Same style, palette, roles and shading as the characters; no rig, no animation, 
 | `thrown` | `grip` | — | `grip` | `weapon` |
 | `melee` | `grip`, `tip` | — | `grip` | `weapon` |
 | `shield` | `grip` | — | `grip` | `weapon` |
+| `bow` | `grip`, `nock` | — | `grip` | `weapon` |
+| `back` | `grip` | — | `grip` | `weapon` |
+| `mount` | `saddle` | — | `floor` | `mount` |
 | `pickup` | — | — | `floor` | `prop` |
 | `world` | — | — | `floor` | `prop` |
 | `target` | `hinge`, `board_centre` | `board` | `floor` | `prop` |
@@ -271,6 +284,12 @@ Same style, palette, roles and shading as the characters; no rig, no animation, 
   (glTF +Z), its width across X. `melee`: `grip` on the handle where the fist closes, `tip` at the blade's point
   (the swing trail's outer end; must lie above the grip, z > 0). `shield`: `grip` at the fist behind the shield,
   the shield standing in front of it (towards −Y).
+  `bow`: held in the left fist in `handslot.l`'s frame, measured in KayKit's `Ranged_Bow_Aiming_Idle` (slot +Z up,
+  slot +X back towards the archer, slot −X the arrow's direction): limbs along −Y (glTF +Z = slot +Z), the string
+  towards +X, the bow's back towards −X; `grip` = the middle of the handle, `nock` = the string's middle (where the
+  arrow sits). `back`: worn on `backslot` (rest frame = the body's axes, slot +Y towards the back), so a back item is
+  modelled in the body's frame and turned +90° about X (body up → −Y, body back → +Z); `grip` = the backslot
+  point (origin), the item placed where it hangs on the chibi back (quivers, javelin bundles).
   `world`: props that stand in the level (barrels, boxes). `target`: a board on a post that the game tips back
   about `hinge` (on the board's bottom edge); `board_centre` is the centre of the board's face and moves with it.
 - **Pieces:** a prop is one mesh, unless the game moves part of it on its own. `P.piece(name, parent=<anchor>)`
@@ -306,6 +325,29 @@ Same style, palette, roles and shading as the characters; no rig, no animation, 
   pixel, aligns the two by the centres of their outlines (sheets are not always consistent between views; the
   sniper's top view is drawn ~5 % short), and reports IoU per view plus an overlay (red = sheet only, blue = render
   only).
+
+## 9c. Mounts → core.json (`mount`)
+
+A **mount** (the horse) is a prop of type `mount` that gets its own skeleton and clips; the human rig (§7) stays
+as it is. Built like a prop (§9b): one part script, palette, flat shading, AO, faces front −Y, origin on the floor
+at the footprint's centre.
+- **Joints:** the part script names a point per joint with `P.anchor` (`j_body` = the pelvis over the hind legs,
+  `j_chest`, `j_neck`, `j_head`, `j_nose`, `j_tail`, `j_tail_end`, per leg `fl` / `fr` / `bl` / `br` (front/back,
+  the wearer's left = +X) `j_<leg>_top`, `j_<leg>_mid` (knee / hock), `j_<leg>_hoof`) and `saddle` (the seat's
+  top, where the rider's hips go).
+- **Bones** (`mount.bones`): `root` → `body` (rump → chest) → `chest` → `neck` → `head`; `tail` and the hind legs
+  on `body`, the front legs on `chest`; `leg_<leg>_upper` → `leg_<leg>_lower`; `saddle` on `body`, not deforming
+  (the game parents the rider there). Each bone's roll puts its local X along the body's +X, so every clip turns
+  limbs about local X.
+- **Weights:** the part tags its faces with a piece named after the bone that carries them (`P.piece("neck")`;
+  untagged faces = the body). The body's faces blend `body` → `chest` along the length between their joints
+  (`body_split`); a child bone's faces blend into the parent bone within `joint_blend_m` of their joint.
+- **Clips** (`mount.clips`, keyed by `jobs/rig_mount.py`, the style's fps): `idle`, `walk`, `run`, `attack`
+  (rearing), `die` (falls onto its side, last frame held). Gaits key each leg's swing from its `phase` and the
+  `duty` share on the ground; `ground: "plant"` moves the root so the lowest point touches the floor on every
+  frame, `"clamp"` only lifts it out of the floor. In place (no root motion); the job reports the planted hooves'
+  ground speed per gait, for the game to match the move speed.
+- **Export:** as a prop (`prop-<name>.glb`): one skinned mesh, the armature with the `saddle` node, the five clips.
 
 ## 10. Export → core.json
 

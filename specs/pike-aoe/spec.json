@@ -1,0 +1,8 @@
+{
+  "colors": { "secondary": 43, "metal": 51, "leather": 5 },
+  "kind": "prop",
+  "name": "pike-aoe",
+  "part": "pike-aoe",
+  "style": "lowpoly",
+  "type": "melee"
+}

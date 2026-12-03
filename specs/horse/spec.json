@@ -1,0 +1,8 @@
+{
+  "colors": { "secondary": 43, "hair": 5, "skin": 2, "eyes": 9, "leather": 46, "primary": 17, "accent": 25, "metal": 50 },
+  "kind": "prop",
+  "name": "horse",
+  "part": "horse-lowpoly",
+  "style": "lowpoly",
+  "type": "mount"
+}

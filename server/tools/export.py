@@ -55,6 +55,16 @@ def export(name: str, allow_hard: bool = False) -> dict:
 
     style = load_style(st)
     summary = glb_summary(glb)
+    if style.get("surface") == "painted" and style["paint"].get("team_mask"):
+        # team mask next to the GLB (STYLE.md §10): the mask of the approach the texture was painted with
+        import shutil
+        ap = ((C.load_spec(name) or {}).get("paint") or {}).get("approach", style["paint"]["default_approach"])
+        src = character_dir(name) / "paint" / f"{ap}_mask.png"
+        if src.exists():
+            shutil.copy(src, out_dir / f"{kind}-{name}.mask.png")
+            summary["team_mask"] = str(out_dir / f"{kind}-{name}.mask.png")
+        else:
+            r["warnings"].append(f"no team mask {src.name}: run paint_surface")
     problems = []
     if style.get("surface") == "painted" and style["paint"].get("unlit"):
         if not summary["materials"] or not all(m["unlit"] for m in summary["materials"]):

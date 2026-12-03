@@ -1,0 +1,98 @@
+{
+  "name": "shaman",
+  "style": "lowpoly",
+  "archetype": "chibi",
+  "colors": {
+    "skin": 1,
+    "eyes": 9,
+    "hair": 8,
+    "dark": 8,
+    "primary": 35,
+    "secondary": 12,
+    "accent": 4,
+    "special": 11,
+    "leather": 45
+  },
+  "parts": {
+    "head": "head-chibi-flat-mouth",
+    "hair": "hair-shaggy-mask-block",
+    "headwear": "headwear-mask-antlers-block",
+    "face": null,
+    "torso": "torso-robe-shaman-chibi",
+    "arms": "arms-sleeves-feathers-chibi",
+    "hands": "hands-mitten-block",
+    "legs": "legs-pants-chibi",
+    "feet": "feet-wraps-chibi",
+    "accessory_waist": "accessory_waist-pouch-side-block"
+  },
+  "reference": "specs/shaman/reference/turnaround.png",
+  "compare": {
+    "arms_down_deg": 68.0,
+    "hide_slots": [],
+    "fit_exclude": [
+      "feet"
+    ]
+  },
+  "fit": {
+    "arms": {
+      "u": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "v": [
+        0.887,
+        0.852,
+        0.942
+      ]
+    },
+    "hands": {
+      "u": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "v": [
+        1.041,
+        1.0,
+        0.961
+      ]
+    },
+    "head": {
+      "u": [
+        0.905,
+        0.961,
+        1.174
+      ],
+      "v": [
+        0.942,
+        0.942,
+        0.961
+      ]
+    },
+    "legs": {
+      "u": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "v": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "torso": {
+      "u": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "v": [
+        1.041,
+        0.98,
+        0.961
+      ]
+    }
+  }
+}

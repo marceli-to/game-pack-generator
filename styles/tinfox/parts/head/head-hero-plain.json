@@ -1,0 +1,30 @@
+{
+ "part": "head-hero-plain",
+ "slot": "head",
+ "style": "tinfox",
+ "archetypes": [
+  "hero-m"
+ ],
+ "script_sha256": "e183bedfb527fa3a4171ad8c3604e2bd9e04ff20d66642b4a7d0de19cecd783c",
+ "built": "2026-12-02",
+ "blender": "5.2.4",
+ "tris": 944,
+ "verts": 490,
+ "roles": [
+  "skin"
+ ],
+ "shells": 9,
+ "bbox": [
+  [
+   -0.1672,
+   -0.1781,
+   1.38
+  ],
+  [
+   0.1672,
+   0.1527,
+   1.806
+  ]
+ ],
+ "warnings": []
+}

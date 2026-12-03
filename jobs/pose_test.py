@@ -151,8 +151,9 @@ def run(args):
                 # the torso at the armpit) stay in the report, not in the findings
                 findings.append(f"{a.name}@{e['visible_frame']}: {va} {e['visible_depth'] * 100:.1f} cm inside {sb}, "
                                 f"visible ({e['visible_points']} crossing points seen)")
+        seated = A.is_seated(a.name)
         for s, (z, f) in lowest.items():
-            if z < -tol_floor:
+            if z < -tol_floor and not seated:   # seated clips hang below the origin (§8b `seat`)
                 r["below_floor"].append({"slot": s, "z": round(z, 4), "frame": f})
                 findings.append(f"{a.name}@{f}: {s} {-z * 100:.1f} cm below the floor")
         if a.name in pt["foot_contact_clips"]:

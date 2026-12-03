@@ -1,0 +1,35 @@
+{
+ "part": "torso-robe-shaman-chibi",
+ "slot": "torso",
+ "style": "lowpoly",
+ "archetypes": [
+  "chibi"
+ ],
+ "script_sha256": "b61861982947955410c6cee1f1958a45a0719c1211cdbab6ac81aab95f6e7dcc",
+ "built": "2026-11-20",
+ "blender": "5.2.4",
+ "tris": 1050,
+ "verts": 565,
+ "roles": [
+  "accent",
+  "dark",
+  "primary",
+  "secondary"
+ ],
+ "shells": 20,
+ "bbox": [
+  [
+   -0.2827,
+   -0.2261,
+   0.1
+  ],
+  [
+   0.2827,
+   0.2371,
+   0.8006
+  ]
+ ],
+ "warnings": [
+  "asymmetric: 155 of 565 vertices have no X-mirror partner (base parts are symmetric)"
+ ]
+}

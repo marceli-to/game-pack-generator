@@ -1,0 +1,32 @@
+{
+ "part": "arms-sleeves-feathers-chibi",
+ "slot": "arms",
+ "style": "lowpoly",
+ "archetypes": [
+  "chibi"
+ ],
+ "script_sha256": "6ded0a051be492733fb14f3de8c8a37a15dd7e49ffdab2336652914c895aab46",
+ "built": "2026-11-20",
+ "blender": "5.2.4",
+ "tris": 392,
+ "verts": 216,
+ "roles": [
+  "dark",
+  "leather",
+  "primary"
+ ],
+ "shells": 10,
+ "bbox": [
+  [
+   -0.515,
+   -0.1035,
+   0.6042
+  ],
+  [
+   0.515,
+   0.1035,
+   0.9407
+  ]
+ ],
+ "warnings": []
+}

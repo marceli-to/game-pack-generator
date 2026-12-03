@@ -1,0 +1,31 @@
+{
+ "part": "feet-boots-snow-hero",
+ "slot": "feet",
+ "style": "tinfox",
+ "archetypes": [
+  "hero-m"
+ ],
+ "script_sha256": "f7e84a28c03628ea848b5e22036e942903f5130dbaf086121fdbfbd85c61218c",
+ "built": "2026-12-02",
+ "blender": "5.2.4",
+ "tris": 424,
+ "verts": 224,
+ "roles": [
+  "dark",
+  "leather"
+ ],
+ "shells": 6,
+ "bbox": [
+  [
+   -0.36,
+   -0.2707,
+   0.0
+  ],
+  [
+   0.36,
+   0.2183,
+   0.32
+  ]
+ ],
+ "warnings": []
+}

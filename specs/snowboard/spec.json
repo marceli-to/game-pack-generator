@@ -1,0 +1,18 @@
+{
+  "name": "snowboard",
+  "kind": "prop",
+  "type": "world",
+  "style": "tinfox",
+  "part": "snowboard-line",
+  "colors": {"primary": 58, "accent": 58, "dark": 53, "secondary": 63, "special": 13},
+  "reference": {
+    "image": "specs/snowboard/reference/sheet.png",
+    "length_m": 1.55,
+    "views": {
+      "item_top": [14, 13, 1611, 394],
+      "item_side": [28, 417, 1385, 631],
+      "item_bottom": [14, 680, 1311, 924],
+      "item_front": [1372, 669, 1653, 903]
+    }
+  }
+}

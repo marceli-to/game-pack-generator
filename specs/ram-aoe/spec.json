@@ -1,0 +1,8 @@
+{
+  "colors": { "secondary": 43, "metal": 51, "primary": 17, "special": 12 },
+  "kind": "prop",
+  "name": "ram-aoe",
+  "part": "ram-aoe",
+  "style": "lowpoly",
+  "type": "world"
+}

@@ -56,6 +56,8 @@ if (params.get("look") !== "basic") {
   sun.position.set(2, 4, 3);
   scene.add(sun);
 }
+// ?tone=none: no tone mapping (painted, unlit styles: the texture's colours as baked, as an RTS shows them)
+if (params.get("tone") === "none") renderer.toneMapping = THREE.NoToneMapping;
 // ?crease=<deg>: re-smooth normals in the viewer (debug only; GLBs carry their own normals)
 // ?crease=<deg>: smooth normals across edges flatter than <deg>, keep sharper edges hard
 const crease = params.get("crease") ? THREE.MathUtils.degToRad(+params.get("crease")) : null;
@@ -66,6 +68,10 @@ scene.add(grid);
 const camera = new THREE.PerspectiveCamera(35, innerWidth / innerHeight, 0.05, 100);
 camera.position.set(2.2, 1.6, 3.6);
 if (params.get("cam") === "front") camera.position.set(0.9, 1.3, 4.2);
+// ?cam=iso: high RTS camera (35° down, 45° round, long lens: nearly orthographic)
+// ?cam=rts: the tower-defense camera relative to a unit facing the viewer (30° down, long lens)
+if (params.get("cam") === "rts") { camera.fov = 6; camera.updateProjectionMatrix(); camera.position.set(0, 0.9 + 17.3 * Math.tan(Math.PI / 6), 17.3); }
+if (params.get("cam") === "iso") { camera.fov = 8; camera.updateProjectionMatrix(); camera.position.set(-10.4, 10.2, 10.4); }
 const controls = new OrbitControls(camera, renderer.domElement);
 controls.target.set(0, 0.9, 0);
 controls.update();

@@ -1,0 +1,30 @@
+{
+ "part": "face-smile-hero",
+ "slot": "face",
+ "style": "tinfox",
+ "archetypes": [
+  "hero-m"
+ ],
+ "script_sha256": "98ca12c3ba817bc44fcf269811564ac87fe8d17dc534a6fa48e7cc8691cca491",
+ "built": "2026-12-02",
+ "blender": "5.2.4",
+ "tris": 104,
+ "verts": 54,
+ "roles": [
+  "eyes"
+ ],
+ "shells": 1,
+ "bbox": [
+  [
+   -0.0532,
+   -0.1437,
+   1.5243
+  ],
+  [
+   0.0532,
+   -0.1332,
+   1.551
+  ]
+ ],
+ "warnings": []
+}

@@ -29,5 +29,9 @@
   "compare": {
     "arms_down_deg": 62,
     "hide_slots": []
-  }
+  },
+  "extra_clips": [
+    "ride_idle",
+    "ride_attack"
+  ]
 }

@@ -96,5 +96,9 @@
         0.787
       ]
     }
-  }
+  },
+  "extra_clips": [
+    "ride_idle",
+    "ride_attack"
+  ]
 }

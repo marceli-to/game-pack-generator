@@ -1,0 +1,34 @@
+{
+ "part": "headwear-cap-leather-rts",
+ "slot": "headwear",
+ "style": "rts",
+ "archetypes": [
+  "soldier-m"
+ ],
+ "script_sha256": "d669e49ed7698a4440d225f2959b75f0589fe0fcee9d5d73c0229b2d5b2bdf0e",
+ "built": "2026-11-30",
+ "blender": "5.2.4",
+ "tris": 254,
+ "verts": 129,
+ "roles": [
+  "dark",
+  "leather"
+ ],
+ "shells": 1,
+ "bbox": [
+  [
+   -0.138,
+   -0.1243,
+   1.615
+  ],
+  [
+   0.138,
+   0.1693,
+   1.848
+  ]
+ ],
+ "covers": [
+  "ears"
+ ],
+ "warnings": []
+}

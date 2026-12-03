@@ -1,0 +1,30 @@
+{
+ "part": "hands-mitten-big-hero",
+ "slot": "hands",
+ "style": "tinfox",
+ "archetypes": [
+  "hero-m"
+ ],
+ "script_sha256": "ea2968d34b6e23f313fa4dca2ef16ec60373d51ac0d9c0b9b7bb57574c743770",
+ "built": "2026-12-02",
+ "blender": "5.2.4",
+ "tris": 512,
+ "verts": 264,
+ "roles": [
+  "leather"
+ ],
+ "shells": 4,
+ "bbox": [
+  [
+   -1.001,
+   -0.105,
+   1.197
+  ],
+  [
+   1.001,
+   0.105,
+   1.416
+  ]
+ ],
+ "warnings": []
+}

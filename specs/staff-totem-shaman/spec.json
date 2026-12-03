@@ -1,0 +1,8 @@
+{
+  "colors": { "leather": 46, "secondary": 12, "accent": 4, "metal": 25, "special": 45, "eyes": 9 },
+  "kind": "prop",
+  "name": "staff-totem-shaman",
+  "part": "staff-totem-shaman",
+  "style": "lowpoly",
+  "type": "melee"
+}

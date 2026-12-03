@@ -57,6 +57,9 @@ def paint_surface(name: str, approach: str | None = None, seed: int | None = Non
             raise C.CharacterError("projection needs a reference sheet; call add_reference first")
         ref = json.loads((ref_dir / "reference.json").read_text())
         args.update({"ref": ref, "ref_image": str(ref_dir / ref["source"])})
+        arms = (spec.get("compare") or {}).get("arms_down_deg")
+        if arms and cfg.get("projection", {}).get("posed"):   # project onto the sheet's arms-down pose
+            args["arms_down_deg"] = arms
     if approach == "ai":
         r = _paint_ai(name, st, cfg, args, saved)
     else:

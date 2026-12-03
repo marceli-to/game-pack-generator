@@ -1,0 +1,30 @@
+{
+ "part": "hair-helmet-hero",
+ "slot": "hair",
+ "style": "tinfox",
+ "archetypes": [
+  "hero-m"
+ ],
+ "script_sha256": "facd00fe7534358e305bbfd26c552fb9ced060226c9ad3be655a2f205235f1de",
+ "built": "2026-12-02",
+ "blender": "5.2.4",
+ "tris": 118,
+ "verts": 61,
+ "roles": [
+  "hair"
+ ],
+ "shells": 1,
+ "bbox": [
+  [
+   -0.1431,
+   -0.1178,
+   1.49
+  ],
+  [
+   0.1431,
+   0.1666,
+   1.76
+  ]
+ ],
+ "warnings": []
+}

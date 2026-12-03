@@ -6,7 +6,7 @@
     "skin": 1,
     "eyes": 9,
     "primary": 29,
-    "secondary": 47,
+    "secondary": 17,
     "dark": 9,
     "leather": 46,
     "metal": 41,
@@ -22,8 +22,8 @@
     "hands": "hands-mitten-block",
     "legs": "legs-pants-chibi",
     "feet": "feet-boots-low-chibi",
-    "accessory_hand_r": "accessory_hand_r-dagger-block",
-    "accessory_hand_l": "accessory_hand_l-dagger-block",
+    "accessory_hand_r": null,
+    "accessory_hand_l": null,
     "accessory_waist": "accessory_waist-pouch-small-block"
   },
   "reference": "specs/rogue/reference/turnaround.png",
@@ -33,5 +33,9 @@
       "accessory_hand_r",
       "accessory_hand_l"
     ]
-  }
+  },
+  "extra_clips": [
+    "ride_idle",
+    "ride_attack"
+  ]
 }

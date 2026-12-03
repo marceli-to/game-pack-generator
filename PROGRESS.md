@@ -3,7 +3,9 @@
 Living status of the project. **Read this first in every session; update it before ending one**
 (what changed, decisions, next step). Keep it short: details belong in PLAN.md / STYLE.md / git history.
 
-_Last updated: 2026-11-20 — **All Heerschar handoffs confirmed by the game, nothing open; next: the shaman (sheet 05)**. Before: **Knight update handed over** (`KNIGHT-UPDATE.md`: crest on team cell 17, sword + round shield as their own GLBs, hero marked in code by the game) after the knight/wizard and shieldbearer replies (both fine). Before: **Berserker done and handed over** (Marcel: OK; `BERSERKER.md` + body and right/left axe GLBs); next: the shaman (05). Built: 5 new parts (mane, fierce grin head, braided beard, bare chest + team kilt + fur mantle, bare arms with bracers, fur-cuffed boots), two axe GLBs (right/left: KayKit's offhand axe has its blade the other way), fitted IoU ~0.88, 8 clips, exported; not handed over yet. Before: **Shieldbearer done and handed over** (Marcel: "looks good"; `SHIELDBEARER.md` + body, sword and tower shield GLBs; new prop types `melee`/`shield` in KayKit's hand-slot frame); next: berserker (sheet 04), then shaman. Before: **Knight + wizard on team cell 17, handed over** (`~/Desktop/kimiyu-lab/heerschar-characters/KNIGHT-AND-WIZARD-TEAM.md`; the folder moved under `kimiyu-lab/`); game confirmed the healer + archer (`HEALER-AND-ARCHER-REPLY.md`, nothing to change). Before: **Healer + archer handed to the Heerschar agent** (`~/Desktop/heerschar-characters/HEALER-AND-ARCHER.md` + `glb/`); wait for its reply. Before: **Heerschar archer done (Marcel: "perfect"; body + crossbow as its own GLB)** (see "Heerschar: archer"). Before: **Heerschar healer done (Marcel: "can live with that", committed `fff234a`); next: the archer.** Before: **Game confirmed the facet rebuild and did the figure lighting on its side (both replies archived): nothing to change, nothing open from the game.** Before: **Facet rebuild of all nine Tinfox figures done and handed over (`FIGURES-FACETS.md`): −23 % tris, −19 % bytes, single-sided material, current palette.** Before: **Guard-8 test done (see "Guard-8 test"): awaiting Marcel's look at
+_Last updated: 2026-12-02 — **Line (`rider.web`) rider + snowboard built and handed over** (`rider.web/public/assets/models/RIDER-AND-BOARD.md`; brief was `rider.web/art/GENERATOR.md`; wait for the game's reply). Before: **AoE horse + riders handed over (`coms/lowpoly-2/`, `coms/RIDERS.md`)**: Marcel chose our own horse. Before: **AoE horse + riders handed over (2026-11-30, `coms/lowpoly-2/LOWPOLY-2.md`, `coms/RIDERS.md`; wait for `LOWPOLY-2-REPLY.md` / `RIDERS-REPLY.md`):** Marcel: our own horse from `03-horse.png` (not Quaternius). New: prop type `mount` + root STYLE.md §9c ↔ core.json `mount` (bones from `j_*` joint anchors, faces tagged with `P.piece(<bone>)`, body blended body→chest, `joint_blend_m`, procedural clips idle/walk/run/attack/die with `ground` plant/clamp), job `jobs/rig_mount.py` (no MCP tool yet; loop `workspace/horse/run.py`), lowpoly budget row `mount` 3,000/4,000; `validate` reads armature bones as anchors for mounts. Horse `workspace/lib4/props/horse-lowpoly.py` (1,482 tris, 2.7 mm/px from the sheet, saddle 0.84 m, walk 0.68 / run 3.3 m/s). Riders: extra clips `ride_idle` (Idle_A) / `ride_attack` (Melee_1H_Attack_Chop) with `seat` (§8b: hips joint at the origin, thighs/shins baked to directions, no floor clamp, pose test skips floor findings); knight-lowpoly, paladin, rogue, archer opted in. three.js rider check `node/ridecheck.mjs` (PLAN "horseclip+riderclip"). Open: `ride_shoot` for the mangudai if the game wants it; an MCP tool for `rig_mount`; carry_walk / KayKit clip question from `ROSTER-LOWPOLY-REPLY.md`.
+
+**AoE lowpoly batch 1 handed over (team cell on 4 bodies, 6 weapon props, ram)**. Before: **New style `rts` (AoE-like RTS, Marcel's tower-defense game) + man-at-arms v1 built, awaiting Marcel's look** (see "RTS: style + man-at-arms"; prompts for all 15 units + weapons in `~/Desktop/aoe-prompts/`). Before: **Heerschar shaman v1 built (awaiting Marcel's look, not handed over)**: 6 new parts + totem staff GLB, fitted IoU ~0.78, 8 clips, exported (see "Heerschar: shaman"). Before: **All Heerschar handoffs confirmed by the game, nothing open; next: the shaman (sheet 05)**. Before: **Knight update handed over** (`KNIGHT-UPDATE.md`: crest on team cell 17, sword + round shield as their own GLBs, hero marked in code by the game) after the knight/wizard and shieldbearer replies (both fine). Before: **Berserker done and handed over** (Marcel: OK; `BERSERKER.md` + body and right/left axe GLBs); next: the shaman (05). Built: 5 new parts (mane, fierce grin head, braided beard, bare chest + team kilt + fur mantle, bare arms with bracers, fur-cuffed boots), two axe GLBs (right/left: KayKit's offhand axe has its blade the other way), fitted IoU ~0.88, 8 clips, exported; not handed over yet. Before: **Shieldbearer done and handed over** (Marcel: "looks good"; `SHIELDBEARER.md` + body, sword and tower shield GLBs; new prop types `melee`/`shield` in KayKit's hand-slot frame); next: berserker (sheet 04), then shaman. Before: **Knight + wizard on team cell 17, handed over** (`~/Desktop/kimiyu-lab/heerschar-characters/KNIGHT-AND-WIZARD-TEAM.md`; the folder moved under `kimiyu-lab/`); game confirmed the healer + archer (`HEALER-AND-ARCHER-REPLY.md`, nothing to change). Before: **Healer + archer handed to the Heerschar agent** (`~/Desktop/heerschar-characters/HEALER-AND-ARCHER.md` + `glb/`); wait for its reply. Before: **Heerschar archer done (Marcel: "perfect"; body + crossbow as its own GLB)** (see "Heerschar: archer"). Before: **Heerschar healer done (Marcel: "can live with that", committed `fff234a`); next: the archer.** Before: **Game confirmed the facet rebuild and did the figure lighting on its side (both replies archived): nothing to change, nothing open from the game.** Before: **Facet rebuild of all nine Tinfox figures done and handed over (`FIGURES-FACETS.md`): −23 % tris, −19 % bytes, single-sided material, current palette.** Before: **Guard-8 test done (see "Guard-8 test"): awaiting Marcel's look at
 `workspace/tinfox/guard8/compare_game.png`.** Before: **Code review written (`REVIEW.md`, nothing changed yet): how to get closer to the sheets + optimisation; first step is a cheap test on the guard (8-sided rings, softer AO).** Before: **Game confirmed the smaller figures and the Pelican; nothing missing** (`~/Desktop/tinfox` md files archived). Before: **Figures 41 % smaller** (`FILE-SIZE.md`: 5 unused clips out, static channels pruned, vertex data packed; all nine re-sent, wait for the game). Before: **Grenade launcher "Pelican" (orb blaster, 07) + refill (08) built and handed over** (`ORB-BLASTER.md`); wait for the game's report. Players and practice dummy are in the game; Marcel decided against first-person arms. Before that: 2026-11-18 (evening) — **Tinfox** (Marcel's FPS, sheets in `~/Desktop/tinfox`, handoff `GENERATOR.md`
 there). **Everything in `MISSING.md` now has a model:** guard, rifle guard, officer, worker, four players, all seven
 weapons, props 01–32, and today the **Snowfort kit 33–39** (`SNOWFORT-KIT.md`) and the **practice dummy**
@@ -27,10 +29,37 @@ report. Lowpoly Phase 4 items below still wait for Marcel._
 |---|---|---|
 | `clean` | in use | mage (approved 2026-11-15) |
 | `painted` | draft; `auto` / `projection` / `ai` paint | knight v3 head, wizard head test |
-| `lowpoly` | draft; flat shading, chibi; Phase 4 library | wizard (approved 2026-11-16), knight-lowpoly, rogue, villager (Marcel: "look alright"), dwarf, ranger, farmer, paladin (test mixes, not reviewed) |
-| `tinfox` | draft; flat shading, ~5 heads (hero-m, hero-f) | practice-dummy (handed over, not reviewed), player-1..4 (handed over), worker (handed over), guard (Marcel's viewer rounds, not formally approved), rifle-guard v1 (in the game), officer (Marcel OK'd 2026-11-17, handed over) |
+| `lowpoly` | draft; flat shading, chibi; Phase 4 library | shaman v1 (awaiting Marcel), wizard (approved 2026-11-16), knight-lowpoly, rogue, villager (Marcel: "look alright"), dwarf, ranger, farmer, paladin (test mixes, not reviewed) |
+| `rts` | draft; painted (soft auto paint, 512², unlit), ~6.5 heads (soldier-m) | man-at-arms v1 (awaiting Marcel) |
+| `tinfox` | draft; flat shading, ~5 heads (hero-m, hero-f) | rider (Line, handed over 2026-12-02), snowboard prop, practice-dummy (handed over, not reviewed), player-1..4 (handed over), worker (handed over), guard (Marcel's viewer rounds, not formally approved), rifle-guard v1 (in the game), officer (Marcel OK'd 2026-11-17, handed over) |
 
 ## Next session: start here
+
+**AoE lowpoly batch 1 handed over (2026-11-30, `coms/lowpoly-1/LOWPOLY-1.md` + `coms/ROSTER-LOWPOLY-REPLY.md`; wait for `LOWPOLY-1-REPLY.md`):** farmer (tunic), villager (dress, insides), rogue (hood; daggers out of the mesh), paladin (tabard; sword + book out) on cell 17, re-exported; props `spear-aoe` 1.6 m / `pike-aoe` 2.4 m / `javelin-aoe` 0.9 m (melee, `handslot.r`), `javelins-back-aoe` (new type `back`, backslot), `bow-short-aoe` 0.9 / `bow-long-aoe` 1.4 m (new type `bow`, `handslot.l`, `grip` + `nock`); `ram-aoe` (world, 1,480 tris, pieces `wheel_*` under `axle_*`, `log` under `log_pivot`, hides cell 17). Scripts `workspace/lib4/props/{_pole,_bow}.py` + `*-aoe.py` (run.py now pastes any `# @include`). In-hand check: `node/aoecheck.mjs` (ITEMS/PLAN/VIEWS/TAG env; KayKit gltf clips). Sheets in `specs/{spear-aoe,ram-aoe}/reference/sheet.png`, `specs/horse/reference/turnaround.png`. No quiver (archer has one in its mesh). Asked the game whether it plays KayKit's bow/throw/stab/tool clips raw or wants them baked. **Next:** `coms/RIDERS.md` (horse proposal: Quaternius vs own quadruped rig from `03-horse.png`; Marcel decides), then `carry_walk`/baked clips per the game's answer.
+
+**AoE tower defense: change of course (2026-11-30, `coms/ROSTER-LOWPOLY.md`): units use the Heerschar `lowpoly`
+bodies (one body per line, gear swaps), team colour = lowpoly cell 17; `rts` units stopped and archived in
+`coms/archive/`.** Open asks, in the game's order: (1) team-cell check on farmer, villager, rogue, paladin; (2) weapon
+props spear, pike, javelin, short bow, longbow (+ quiver); (3) the ram; (4) clips `attack_bow`, `attack_throw`,
+`attack_thrust`, villager work clips; (5) horse proposal in `coms/RIDERS.md`. Reply goes in
+`coms/ROSTER-LOWPOLY-REPLY.md`. Sheet prompts for the new props/ram/horse: `~/Desktop/aoe-prompts/lowpoly/`
+(sizes in chibi scale: spear 1.6, pike 2.4, longbow 1.4 m). Earlier: **RTS / AoE-style tower defense** (Marcel, 2026-11-30; his `prompt.md`, game side). Prompts for units 01–15 + the
+weapons sheet in `~/Desktop/aoe-prompts/` (simplified after the first sheet: "about 1,500 polygons", flat colour
+areas, no fine patterns). Man-at-arms v1 built from sheet 01 (see "RTS: style + man-at-arms"); **Marcel (2026-11-30): not
+sure it works; parked until the game's first version is done, then he asks the game for instructions.** He asked about
+sprites: suggested pre-rendered sprites from our 3D models (8 directions, rendered offline, team mask per frame) as
+the authentic route; undecided. **Sprite test done** (2026-11-30, see "RTS: sprite test"): the sheet projected
+onto the model and rendered offline reads closest; renderer lighting on plain colours did not help.
+**Superseded (2026-11-30): units are 3D GLBs with the sheet painted on** (Marcel picked
+`man-at-arms-3d-sheet.glb`; game's `~/Desktop/aoe-prompts/coms/UNITS-3D-DECISION.md`; all communication now in
+`~/Desktop/aoe-prompts/coms`). **Batch 1 handed over** (`coms/units/UNITS-1.md`: man-at-arms with mask, militia,
+long swordsman), **then updated with sheet-16 weapons as `weapon_r`/`weapon_l` nodes** (`coms/units/UNITS-2.md`;
+man-at-arms got the round shield, Marcel; pike capped at 3.5 m, Marcel); wait for `UNITS-1-REPLY.md` / `UNITS-2-REPLY.md`. then 04 spearman … in sheet order; villagers need work clips; riders need a horse
+proposal. Before: **Game replied: sprites for units, 3D for the rest** (`~/Desktop/aoe-prompts/SPRITES-QUESTION-REPLY.md`: 30° pitch,
+40 px/m, 8 directions, atlas + mask + JSON + portrait). **Man-at-arms sprites handed over**
+(`~/Desktop/aoe-prompts/sprites/SPRITES-MAN-AT-ARMS.md` + `units/`); wait for the game's reply before more units. Open: team colour on a
+painted texture (second texture per team vs a shader hue swap: the game's call), the game's clip names
+(`attack_melee`, villager clips, `ride_*`), the horse (prompt.md §1.6), villager archetypes.
 
 **Heerschar characters** (Marcel, 2026-11-19: build the missing cast from
 `~/Desktop/kimiyu-lab/heerschar-characters` (moved there 2026-11-20), sheets 01–13 + README with the game's
@@ -47,9 +76,11 @@ and open handoffs stay at the top.
 Handoff notes give **full** sha256 now (the shieldbearer note's short hash was wrong).
 **Berserker done and handed over** (Marcel OK'd, `BERSERKER.md` + `glb/character-berserker.glb` (`fb0a8724…`),
 `prop-axe-berserker-r.glb` (`0d2c4a37…`), `prop-axe-berserker-l.glb` (`fca4fb95…`) + previews), confirmed.
-**Next session: the shaman (05)** (staff: `Spellcast_*`, `Taunt`/`Cheer`; the staff as its own `melee`-frame GLB with
-a `tip` node for spell origins, checked with KayKit's raw clips via `workspace/berserker/inhand/inhandcheck.mjs`),
-then bosses (built at normal height), skeletons. Lessons: hair thin at its edge round the face; ears as flat plates;
+**Shaman (05) v1 built, awaiting Marcel's look** (see "Heerschar: shaman"; look at
+`workspace/knight-lowpoly/detail/detail_shaman.png`, `workspace/shaman/renders/compare/compare_sheet.png`,
+`workspace/shaman/inhand/staff_in_kaykit_clips.png`, `workspace/shaman/renders/pose_test/pose_test.png`). After his OK:
+handoff `SHAMAN.md` (full sha256) + `glb/character-shaman.glb`, `prop-staff-totem-shaman.glb`, previews; then bosses
+(built at normal height), skeletons. Lessons: hair thin at its edge round the face; ears as flat plates;
 helmets/hoods cover the ears (`P.covers`); keep under 4,000 tris (trim columns of shells first); when the chin is
 hidden, scale from the eyes (eye centre z 0.965); every weapon gets `grip` + `tip`/`muzzle` nodes (the game uses
 them).
@@ -1438,7 +1469,168 @@ sheets `summary_full.png`, `summary_head.png`, details `cmp_*.png` / `paint_*.pn
   (`workspace/berserker/inhand/inhandcheck.mjs`, `PLAN` env = clips and times; copy into `node/` to run):
   `workspace/knight-lowpoly/inhand/props_in_kaykit_clips.png`.
 
+## Heerschar: shaman (2026-11-20, v1, awaiting Marcel)
+
+- Sheet 05 → `specs/shaman/reference/turnaround.png`; scaled from the head (chin y 528 → 0.79 m): 2.073 mm/px (boots
+  96 px = 0.20 m, as the chibi's), `add_reference` top_y 330 / floor 909 / 1.2 m, views 254 / 640 / 1050 (x ranges
+  0–495, 495–815, 815–1265).
+- New parts (`workspace/lib4/parts/`): `headwear-mask-antlers-block` (bone mask shell over the upper face following the
+  head's facets, standing off the brow; oval dark eye holes; red paint stripe + two cheek stripes per side; corner
+  sockets; antlers as 5-sided lofts, beam to a fork with inner/top/outer tines; 544), `hair-shaggy-mask-block` (big
+  core ±0.31 / back 0.34, front hidden under the mask, + ~19 flat locks hanging down; 408),
+  `torso-robe-shaman-chibi` (20 facets, ragged hem with points to 0.10, lapels, healer hood, cord with seven teeth,
+  thick rope belt with knot and two knotted ends; 1,050), `arms-sleeves-feathers-chibi` (wide sleeves + a fan of four
+  rust feathers per shoulder), `feet-wraps-chibi` (cream cloth foot with slanted wrap bands; 384),
+  `accessory_waist-pouch-side-block` (pouch at 55° on the wearer's left). Reused: `head-chibi-flat-mouth`,
+  `hands-mitten-block`, `legs-pants-chibi`.
+- **Shoulder feathers:** faces towards ±Y (the hanging arm turns about Y, so they stay broad from the front; first
+  try lay them round the arm → edge-on), turned ±40° so the side view shows them too, rooted at the shoulder joint and
+  pinned to `upperarm.l` (`P.set_bone`); without the pin the shoulder joint blend gave them to the chest and they stood
+  up beside the head.
+- Palette (lowpoly STYLE.md §4 ↔ style.json, all unused before): 4 antler tan `#D4AF7E`, 8 hair grey-brown `#654D42`,
+  35 robe dusk blue `#3E4A6E` (enemy-only, so a fixed cell, not team cell 17). Colours (8): skin 1, eyes 9, hair/
+  trousers/insides 8, robe 35, bone/teeth/wraps 12, antlers/rope 4, paint 11, feathers/pouch 45.
+- 3,846 tris (soft > 3,500), head group 1,288 (soft > 1,000). IoU fitted 0.78 / 0.79 / 0.77 (head narrower at the
+  chin, wider at the antlers; `fit` in the spec). 8 clips, nothing below the floor. Pose findings: the robe category,
+  deeper than the healer's (the hem hangs lower): foot wraps through the robe's back when a leg kicks back 14–15 cm in
+  walk/run/jump; pouch 4 cm into thigh/robe in walk/run. Export 434 KB.
+- **Totem staff** (`staff-totem-shaman`, `melee`, `workspace/lib4/props/`): 0.92 m (0.8 × sheet), 598 tris (soft >
+  500), crooked 6-sided shaft, grip = the cream wrap (origin), tan wrap under the head, Y fork, skull facing −Y
+  (glTF +Z) with dark sockets and teeth, cords + gold beads + rust feathers; `tip` at the skull centre (spell origin).
+  Checked with Heerschar's `Knight.glb` clips (KayKit's 2H_Staff also runs along the slot's +Y): upright in
+  `Spellcast_Raise`/`Spellcasting`, held forward in `Idle`/`Spellcast_Shoot`.
+
+## RTS: style + man-at-arms (2026-11-30, v1, awaiting Marcel)
+
+- Marcel's `prompt.md` (tower defense, late-90s RTS look): style `rts`, archetypes `soldier-m` (+ villagers later),
+  KayKit rig, weapons as their own props, team areas on one cell. Prompts per unit written to `~/Desktop/aoe-prompts/`;
+  the first sheet came back too detailed (mail rings, quilting) → prompts ask for a ~1,500-polygon look, flat colour
+  areas, no patterns; second sheet → `specs/man-at-arms/reference/turnaround.png`.
+- **`styles/rts/`** (STYLE.md ↔ style.json, palette.png, `proportions/soldier-m.json` + preview; root STYLE.md table):
+  surface `painted`, texture 512², unlit, smooth by angle; budget 1,500–3,000 (hard 3,500), head 700 / 1,000.
+  `soldier-m` from the sheet at 1.867 mm/px (floor 1036, skull 1.80 under the helmet; shoulders ±0.21, hips 0.93 ±0.13,
+  arm 0.54). Auto paint tuned soft (key 0.6, bias −0.15, weak gradient, no dabs/bands/rust/cracks) + new **grain**
+  treatment in `jobs/lib/paint.py` (`auto.grain`, per role `grain`/`grain_scale`; mail = strong fine grain). Palette
+  cells tuned so the front view's blue/grey/beige medians match the sheet's (scratch `stats.py`: compare a three.js
+  front render with the sheet's front view, not the texture: the texture includes the shaded back).
+- **Man-at-arms** (`specs/man-at-arms`, parts in `styles/rts/parts/`, dev scripts `workspace/rts/parts/`, `run.py`
+  knows `rts`): `head-plain-rts`, `headwear-coif-nasal-rts` (coif cone + open hood shell, conical helmet, team band,
+  nasal; covers ears), `torso-mail-tabard-rts` (mail to a knee-length skirt, tabard as one sheet over the shoulders,
+  belt), `arms-mail-gambeson-rts`, `hands-glove-rts`, `legs-hose-rts`, `feet-boots-tall-rts`. 3,324 tris (soft > 3,000;
+  head group 920 > 700), 8 colours; IoU 0.80 / 0.86 / 0.80 → fitted (score 0.70 → 0.75, `fit` in the spec). 8 clips,
+  pose test clean, export ok (unlit, ~640 KB). Soft: 4 ear vertices visible under the coif.
+- Viewer: `?tone=none` (no tone mapping: baked colours as the game should show them) and `?cam=iso` (high RTS camera).
+  Comparison image `workspace/man-at-arms/man_at_arms_v1.png` (sheet | front | RTS camera; 50/80 px views).
+
+## RTS: sprite test (2026-11-30)
+
+- Marcel asked whether sprites (pre-rendered, as the originals) would match the sheets better. Test on the man-at-arms,
+  scripts in `workspace/rts/sprite/` (local): `make_textures.py` (2048² textures: soft auto paint, albedo without
+  light, and the sheet projected onto the arms-down pose with the auto paint where no view sees), `render_sprites.py`
+  (Cycles, orthographic camera 35° down, sun from the screen's top left, 8 headings of idle + a walk frame + the sheet's
+  front/side; ~35 s for 4 variants), `compose.py` → `workspace/rts/sprite/sprite_test.png`.
+- Result: **D (sheet projected, unlit) is closest** up close and at 64 px (face, mail, helmet, belt read as the sheet);
+  B (plain colours lit by Cycles) and C (+ subdivision) look flatter and more plastic than today's baked paint.
+  The remaining gap is form (sheet: chunkier shoulders/arms, thicker legs). Walk frame: the tabard hem opens and shows
+  light patches (skirt weights; fix if pursued). Gotcha: the armature object uses quaternion rotation; set
+  `rotation_mode = "XYZ"` before turning it per heading.
+
+## RTS: man-at-arms sprites (2026-11-30)
+
+- Spec from the game's reply. Pipeline (scripts local, `workspace/rts/sprite/`): `make_textures.py` (2048² sheet
+  projection; hand items keep the auto paint; `TexelMap` now keeps `loop_verts`/`bw` so a posed copy reuses the rest
+  raster: the posed mesh's triangulation can differ) → `render_frames.py` (Cycles emission, 4× supersampled, 256-px
+  render cells so nothing clips, colour + team mask per frame (role `primary` via the `role` face attribute), events
+  from the hand/hips heights, walk ground speed from the planted foot, portrait) → `pack.py` (premultiplied
+  downscale, union footprint → one cell for all frames, atlas, L mask = team share of coverage, JSON) →
+  `preview.py` (blue + red hue swap). ~45 s render + a few s packing.
+- Man-at-arms: placeholder sword `accessory_hand_r-sword-arming-rts` (sheet 16 not made yet). Cell 184 × 136, anchor
+  (91, 100) (the death pose doesn't fit 128), atlas 2944 × 2312, 272 frames; hit 7, fall 6; walk 1.79 m/s at 12 fps.
+- Comparison for Marcel (`~/Desktop/aoe-prompts/sprites/compare/`): two GLBs (procedural paint v1; sheet projection at
+  512 px, swapped into the blend with `workspace/rts/sprite/swap_texture.py`, then auto paint restored) + `compare.png`
+  (viewer `?cam=rts`: 30° down, facing the camera, `tone=none`). At game size the three are close; the GLB with the
+  sheet painted on is about as close to the sheet as the sprite and stays sharp when zoomed.
+- Gotchas: the paint job saves the armature in REST (set `pose_position = "POSE"` before rendering clips); don't
+  `rm -rf` output folders here (the permission rules refuse it), overwrite.
+
+## RTS: 3D units, batch 1 (2026-11-30)
+
+- `paint_surface` projection, now the `rts` default (`styles/rts` STYLE.md §4 ↔ style.json `paint.projection`,
+  `paint.team_mask`): projected onto the arms-down comparison pose (`projection.posed`, job `_project_posed`: a posed
+  copy reuses the rest raster via `TexelMap.loop_verts/bw`), at `supersample` 4 × 512 and box-filtered; hand items and
+  **team faces keep the auto paint** (one clean team blue exactly on the mask; the sheet's team pixels on thin bands came
+  out muddy); the sheet's blue spilling onto other faces (hue within `hue_deg` 40 of the team cell, sat > 0.08) and
+  weakly seen texels (`fill_cov` 0.2–0.6) are refilled from the nearest well-seen texels of the same role in 3D
+  (`fill_hidden`, `_fill_nearest`, mathutils KDTree); `erode_px` 4. Team mask = faces of `team_mask.roles` →
+  `paint/projection_mask.png`; `export` copies it next to the GLB (`character-<name>.mask.png`).
+  Tried and dropped: per-role colour outliers (the team role's median wasn't blue where the fit was off → blue lost).
+- Units (dev loop: `workspace/lib4/run.py <name> --build …` (now pastes `# @include _x.py`), then
+  `workspace/rts/finish.py <name> [--nofit]` = fit → copy fit → assemble → compare → anim → paint → validate → pose
+  test → export; check image `workspace/rts/teams.sh <name>` → `workspace/<name>/teams.png` (sheet | blue | red)):
+  - militia (sheet 02, 1.880 mm/px, top_y 71 / floor 1029): `headwear-cap-leather-rts`, `hair-short-cap-rts`,
+    `torso-gambeson-tunic-rts`, `arms-gambeson-band-rts` (armband left only), `hands-bare-rts`, `legs-hose-long-rts`,
+    `feet-shoes-rts`; 3,262 tris, IoU 0.83/0.86/0.83.
+  - long swordsman (sheet 03, 1.861 mm/px, top_y 69 / floor 1036): `headwear-kettle-coif-rts` (tipped back 12°),
+    `arms-mail-pauldrons-rts` (team edge band), `legs-mail-greaves-rts`; reuses torso/gloves/shoes; 3,486 tris (trimmed
+    from 4,042: 8-point limbs, 12-point torso), IoU 0.86/0.84/0.86.
+  - Shared helper `workspace/rts/parts/_head_prof.py` (the plain head's profile, `hpt(angle, z, d)`).
+- Known: grey shadow lines from the sheet land on the militia's back near the armpits (the sheet's arms hang a little
+  differently); the placeholder sword is in the mesh, not a node.
+
+## RTS: weapons (2026-11-30)
+
+- Sheet 16 → `specs/weapons/reference/sheet.png` (one side view, not to scale; real sizes instead). Hand parts in
+  `workspace/rts/parts/`: `accessory_hand_r-sword-arming-rts` (0.90 m), `-longsword-rts` (1.10 m),
+  `-spear-rts` (2.2 m, waits for the spearman), `accessory_hand_l-shield-round-rts` (0.65 m; built face-up then
+  **mirrored to the palm side**: KayKit's clips turn the left fist's back towards the body, face-up showed the wooden
+  back). Roles: metal, leather (grip), special (wood), primary (shield face → mask).
+- Export: style key `hand_item_nodes` (rts STYLE.md §10): `export_glb.split_hand_items` cuts the hand-slot faces into
+  unskinned `weapon_r` / `weapon_l` meshes parented to `handslot.r/l`, mesh in the bone's frame (node translation 0,
+  a fixed 90° X rotation from Blender's bone axis).
+- rts character hard limit 3,500 → 4,000 (includes the hand items).
+
+## Line: rider + snowboard (2026-12-02)
+
+- Game `rider.web` (Line, endless snowboard ride); brief `art/GENERATOR.md`, sheets `art/rider-turnaround.png`,
+  `art/Snowboard Technisches Referenzblatt.png` → `specs/rider/reference/turnaround.png`, `specs/snowboard/reference/sheet.png`.
+  Delivery: GLBs + previews + reply `RIDER-AND-BOARD.md` in `rider.web/public/assets/models/`.
+- Rider (`specs/rider`, tinfox hero-m): sheet at 2.11 mm/px from the chin (1.48 m), `add_reference` top_y 67 / floor 920,
+  views 320 / 817 / 1349 (script `workspace/rider-notes/ref.py`). New parts (`workspace/tinfox/parts/`): `head-hero-plain`
+  (head-hero-square without eyes/brows/mouth), `face-smile-hero`, `hair-helmet-hero`, `headwear-helmet-goggles-hero`
+  (goggle frame = one swept loop, lens recessed, strap only round the back), `torso-jacket-ski-hero` (straps in the
+  torso), `arms-sleeves-puffy-hero`, `hands-mitten-big-hero`, `legs-trousers-baggy-hero`, `feet-boots-snow-hero`,
+  `accessory_back-pack-flat-hero`; shared `_hero_head.py` (head rings + `face_y`). 4,306 tris, 9 colours; IoU fitted
+  0.93 / 0.91 / 0.92. Tinfox cells 63/20/21/22/23/18 → rider colours.
+- Game poses the bones itself: `workspace/rider-notes/ride_check.py` (Blender: IK onto ankles 0.52 apart, hips down,
+  spine/chest lean/bend/twist, arms, head yaw; renders `ride_check.png`). Fixed: trouser waist through the jacket back.
+- Snowboard (`specs/snowboard`, world prop, `workspace/tinfox/props/snowboard-line.py`): nose +X, heel −Z (glTF),
+  anchors `binding_back/front` at ±0.26 (world props accept extra anchors); 1,048 tris. Sheet views not to one scale
+  and side/nose views disagree with the top view (followed the top view).
+
 ## Decisions (with reasons)
+
+- **Own horse, not Quaternius** (Marcel, 2026-11-30): matches the Heerschar bodies and palette, no licence question. Procedural clips (gait phases) instead of a hand-keyed set: one config, any mount.
+- **Riders sit via `seat` clips, hips on the origin** (2026-11-30): the game parents the rider root to the horse's `saddle` bone with no offset, like the hand-slot props.
+
+- **AoE weapons in chibi scale** (2026-11-30): spear 1.6, pike 2.4, longbow 1.4 m on 1.2 m bodies; the game's 2.2 / 3.5 m were for full-size figures. **Bows in `handslot.l`'s frame as KayKit's `Ranged_Bow_*` hold them** (slot +Z up, string towards the archer); new prop types `bow` and `back` (root STYLE.md §9b ↔ core.json).
+
+- **Man-at-arms carries the round shield; pike capped at 3.5 m** (Marcel, 2026-11-30): shield as in the game's
+  original; a real 4–5 m pike would sweep across neighbouring units at game size.
+
+- **RTS units are 3D GLBs with the sheet painted on, not sprites** (Marcel + game, 2026-11-30): at game size they
+  match the sprite; real shadows, smooth turning, ~1 MB instead of ~70 MB GPU, weapons swappable.
+- **Team areas painted procedurally, not from the sheet** (2026-11-30): thin team bands projected muddy and spilled;
+  one clean blue on exactly the masked faces recolours cleanly.
+
+- **RTS units as pre-rendered sprites, buildings 3D** (game + Marcel, 2026-11-30): the sheet projected and rendered
+  offline reads closest at game size, matches the late-90s look, and is cheaper to draw than 200 skinned meshes.
+
+- **RTS units are painted + unlit** (2026-11-30, prompt.md §1.1): an RTS camera and light never move, so the soft
+  top-left light can live in the texture, as in the pre-rendered originals.
+
+- **Shaman robe on a fixed blue cell, not the team cell** (2026-11-20): README: enemy-only figures in blue; a fixed
+  cell shows blue whether or not the game swaps cell 17.
+
 
 - **Berserker's mane stays orange** (Marcel, 2026-11-20): a wild red-haired berserker is the point; he reads by
   silhouette, as on the sheet.
@@ -1681,6 +1873,16 @@ Parts catalog: `render_parts_catalog(style="lowpoly")` → `workspace/_catalog/l
 
 ## Log
 
+- **2026-12-02** — Line rider (10 new tinfox parts, IoU ~0.92) + snowboard prop built, ride poses checked, handed over to `rider.web`. 103 tests pass.
+- **2026-11-30** — Own horse (mount type, `rig_mount` job, 5 clips) + `ride_idle`/`ride_attack` on four riders; handed over in `coms/lowpoly-2/`. 103 tests pass.
+- **2026-11-30** — AoE lowpoly batch 1: four bodies on cell 17, spear/pike/javelin/bundle/two bows, battering ram; handed over in `coms/lowpoly-1/`. 100 tests pass.
+- **2026-11-30** — Game switched the AoE units to Heerschar lowpoly bodies; sheet prompts for weapons, ram and horse in `~/Desktop/aoe-prompts/lowpoly/`.
+- **2026-11-30** — Weapons from sheet 16 (arming sword, longsword, round shield, spear), exported as hand nodes; batch 1 re-sent (`UNITS-2.md`). 100 tests pass.
+- **2026-11-30** — RTS batch 1 (man-at-arms + mask, militia, long swordsman) as 3D GLBs + team masks, handed over in `coms/units/`. 100 tests pass.
+- **2026-11-30** — Game chose sprites; man-at-arms sprite atlas (8 dirs × idle/walk/attack/die, mask, JSON, portrait) built and handed over.
+- **2026-11-30** — Sprite test (4 looks × 8 directions, Cycles): sheet projection closest; parked with the rest of `rts`.
+- **2026-11-30** — AoE prompts (15 units + weapons) on the Desktop; new style `rts` + man-at-arms v1 (7 parts, painted, fitted, 8 clips, exported). 100 tests pass. Awaiting Marcel's look.
+- **2026-11-20** — Heerschar shaman v1 (mask + antlers, shaggy mane, ragged robe with teeth necklace and rope, feather sleeves, foot wraps, side pouch) + totem staff GLB; lowpoly cells 4/8/35. 95 tests pass. Awaiting Marcel's look.
 - **2026-11-20** — Game confirmed the knight update; all Heerschar handoffs archived, nothing open.
 - **2026-11-20** — Game confirmed the berserker; mane colour left as is (Marcel).
 - **2026-11-20** — Read the knight/wizard + shieldbearer replies; knight crest on cell 17, sword + round shield as own GLBs, handed over (`KNIGHT-UPDATE.md`).

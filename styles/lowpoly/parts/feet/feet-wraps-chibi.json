@@ -1,0 +1,30 @@
+{
+ "part": "feet-wraps-chibi",
+ "slot": "feet",
+ "style": "lowpoly",
+ "archetypes": [
+  "chibi"
+ ],
+ "script_sha256": "281c1d281c18a9ea0269e37af15d3259e121033e077c5a79dc022c7d2a9b7018",
+ "built": "2026-11-20",
+ "blender": "5.2.4",
+ "tris": 384,
+ "verts": 208,
+ "roles": [
+  "secondary"
+ ],
+ "shells": 8,
+ "bbox": [
+  [
+   -0.2519,
+   -0.1718,
+   -0.007
+  ],
+  [
+   0.2519,
+   0.1552,
+   0.1398
+  ]
+ ],
+ "warnings": []
+}

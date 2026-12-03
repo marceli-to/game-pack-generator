@@ -3,7 +3,7 @@ import json
 import math
 
 import bpy
-from mathutils import Matrix, Vector
+from mathutils import Matrix, Vector, Quaternion
 
 from . import rig as R
 from . import scene as SC
@@ -121,7 +121,64 @@ def add_clips(arm, spec):
             over = clip_config(a.name).get("over")
             base = next(b for b in acts if b.name == over) if over else None
             a["arms_only_report"] = bake_arms_only(arm, a, base)
+        if clip_config(a.name).get("seat"):
+            a["seat_report"] = bake_seat(arm, a, clip_config(a.name)["seat"])
     return sorted(acts, key=lambda a: names.index(a.name))
+
+
+def is_seated(name):
+    """Seated clips (STYLE.md §8b `seat`): legs hang below the origin; no floor clamp, no stride."""
+    return bool(clip_config(name).get("seat"))
+
+
+def bake_seat(arm, action, seat):
+    """STYLE.md §8b `seat`: the hips joint at `hips_z` above the origin (rest x/y), each upper leg along `thigh`,
+    each lower leg along `shin` ([out, forward, up] in the body's frame, mirrored for the right side), the feet
+    and toes at their rest angle to the shin. Upper body as in the source clip."""
+    sc = bpy.context.scene
+    SC.assign_action(arm, action)
+    hips = arm.pose.bones["hips"]
+    rest = arm.data.bones["hips"].head_local
+    bones = ["hips"] + [f"{b}.{s}" for s in ("l", "r") for b in ("upperleg", "lowerleg", "foot", "toes")
+                        if f"{b}.{s}" in arm.pose.bones]
+    samples = []
+    frames = _frames(action)
+    sc.frame_set(frames[0] - 1)
+    for f in frames:
+        sc.frame_set(f)
+        M = hips.matrix.copy()
+        M.translation = Vector((rest.x, rest.y, seat["hips_z"]))
+        hips.matrix = M
+        bpy.context.view_layer.update()
+        for side, sx in (("l", 1), ("r", -1)):
+            for bone, key in (("upperleg", "thigh"), ("lowerleg", "shin")):
+                pb = arm.pose.bones[f"{bone}.{side}"]
+                o, fw, up = seat[key]
+                target = Vector((sx * o, -fw, up)).normalized()
+                cur = pb.matrix.to_3x3()
+                R = cur.col[1].normalized().rotation_difference(target).to_matrix()
+                new = (R @ cur).to_4x4()
+                new.translation = pb.matrix.translation
+                pb.matrix = new
+                bpy.context.view_layer.update()
+            for bone in ("foot", "toes"):
+                pb = arm.pose.bones.get(f"{bone}.{side}")
+                if pb is not None:
+                    pb.rotation_mode = "QUATERNION"
+                    pb.rotation_quaternion = Quaternion()
+            bpy.context.view_layer.update()
+        samples.append((f, {b: (arm.pose.bones[b].location.copy(), arm.pose.bones[b].rotation_quaternion.copy())
+                            for b in bones}))
+    want = {f'pose.bones["{b}"].{p}' for b in bones for p in ("location", "rotation_quaternion", "rotation_euler")}
+    SC.remove_fcurves(action, lambda fc: fc.data_path in want)
+    for f, rec in samples:
+        for b, (loc, rot) in rec.items():
+            pb = arm.pose.bones[b]
+            pb.rotation_mode = "QUATERNION"
+            pb.location, pb.rotation_quaternion = loc, rot
+            pb.keyframe_insert("location", frame=f)
+            pb.keyframe_insert("rotation_quaternion", frame=f)
+    return {"frames": len(frames), "hips_z": seat["hips_z"]}
 
 
 def _frames(action):

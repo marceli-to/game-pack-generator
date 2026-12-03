@@ -1,0 +1,8 @@
+{
+  "colors": { "secondary": 43, "metal": 51, "leather": 5 },
+  "kind": "prop",
+  "name": "javelins-back-aoe",
+  "part": "javelins-back-aoe",
+  "style": "lowpoly",
+  "type": "back"
+}

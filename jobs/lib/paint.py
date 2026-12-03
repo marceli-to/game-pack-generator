@@ -179,6 +179,7 @@ class TexelMap:
         loops = tl[t]
         self.tri = t
         self.poly = tp[t]
+        self.loop_verts, self.bw = lv[loops], bw   # kept so a posed copy can reuse this raster (same texels)
         self.P = (co[lv[loops]] * bw[..., None]).sum(1)
         n = (cn[loops] * bw[..., None]).sum(1)
         self.N = n / np.maximum(np.linalg.norm(n, axis=1, keepdims=True), 1e-9)
@@ -555,6 +556,11 @@ def auto_paint(obj, tm, colors, cfg, seed=1):
         ls = l[sel]
         c = ramp(base[sel], ls, rp)
         Ps, d, ks = P[sel], dirt[sel], k[sel]
+        gr = t.get("grain", (cfg.get("grain") or {}).get("amount", 0.0))
+        if gr:  # fine value grain (cloth weave, mail hint): soft, grainy texture without a pattern
+            gs = t.get("grain_scale", (cfg.get("grain") or {}).get("scale", 180.0))
+            gn = fbm(Ps, gs, 2, seed + 31 + i)
+            c = c * (1 + (gn - 0.5)[:, None] * 2 * gr)
         e = 1 - smooth(cvx[sel], 0, t["edge_width"]) if "edge_width" in t else edge[sel]
         if t.get("mottle"):  # painterly colour blotches (hue shift, not just value)
             mn = fbm(Ps, t.get("mottle_scale", 5.0), 3, seed + 11)

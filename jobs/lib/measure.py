@@ -298,6 +298,9 @@ def measure(spec=None):
 
     m["empties"] = {o.name: [round(x, 5) for x in o.matrix_world.translation]
                     for o in bpy.context.scene.objects if o.type == "EMPTY"}
+    for a in [o for o in bpy.context.scene.objects if o.type == "ARMATURE"]:   # rigged mounts (§9c): anchors are bones
+        for b in a.data.bones:
+            m["empties"].setdefault(b.name, [round(x, 5) for x in a.matrix_world @ b.head_local])
     if m["bbox"] is not None:
         m["bbox"] = [[round(x, 5) for x in c] for c in m["bbox"]]
 
@@ -570,7 +573,9 @@ def prop_violations(m, spec):
         W("objects", f"expected one mesh object {spec.get('name')!r}, found {m['objects']}")
     if not m["transforms_applied"]:
         W("transforms", "mesh objects have unapplied transforms")
-    if m["skeleton"].get("present"):
+    if m["skeleton"].get("present") and ptype != "mount":   # mounts carry their own rig (§9c)
         W("armature", "props have no armature")
+    if ptype == "mount" and not m["skeleton"].get("present"):
+        W("mount_rig", "mount not rigged yet (job rig_mount, STYLE.md §9c)")
     info.append({"code": "gltf_validator", "message": "glTF validator runs in `export`"})
     return {"hard": hard, "soft": soft, "info": info}

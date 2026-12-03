@@ -159,7 +159,11 @@
       {"name": "crouch_aim_1h", "source": "Ranged_1H_Aiming", "file": "Rig_Medium_CombatRanged.glb", "loop": true, "range": [12, 32], "arms_only": true, "over": "crouch", "sides": ["r"], "frames": 20},
       {"name": "crouch_shoot_1h", "source": "Ranged_1H_Shooting", "file": "Rig_Medium_CombatRanged.glb", "loop": false, "range": [0, 12], "arms_only": true, "over": "crouch", "sides": ["r"], "frames": 12},
       {"name": "crouch_aim_2h", "source": "Ranged_2H_Aiming", "file": "Rig_Medium_CombatRanged.glb", "loop": true, "range": [8, 48], "arms_only": true, "over": "crouch", "stance": {"forward": 0.85, "inward": 0.25, "down": 0.3, "left": {"along": 0.18, "out": 0.08, "down": 0.02}, "elbow": {"out": 0.25, "forward": 0.2, "down": 0.15}, "shoulder": {"forward": 0.12, "in": 0.03}}, "frames": 40},
-      {"name": "crouch_shoot_2h", "source": "Ranged_2H_Shooting", "file": "Rig_Medium_CombatRanged.glb", "loop": false, "range": [0, 8], "arms_only": true, "over": "crouch", "stance": {"forward": 0.85, "inward": 0.25, "down": 0.3, "left": {"along": 0.18, "out": 0.08, "down": 0.02}, "elbow": {"out": 0.25, "forward": 0.2, "down": 0.15}, "shoulder": {"forward": 0.12, "in": 0.03}}, "frames": 8}
+      {"name": "crouch_shoot_2h", "source": "Ranged_2H_Shooting", "file": "Rig_Medium_CombatRanged.glb", "loop": false, "range": [0, 8], "arms_only": true, "over": "crouch", "stance": {"forward": 0.85, "inward": 0.25, "down": 0.3, "left": {"along": 0.18, "out": 0.08, "down": 0.02}, "elbow": {"out": 0.25, "forward": 0.2, "down": 0.15}, "shoulder": {"forward": 0.12, "in": 0.03}}, "frames": 8},
+      { "name": "ride_idle", "source": "Idle_A", "file": "Rig_Medium_General.glb", "loop": true, "arms_only": false, "frames": 32,
+        "seat": { "hips_z": 0.0, "thigh": [0.7, 0.35, -0.62], "shin": [0.22, -0.08, -1.0] } },
+      { "name": "ride_attack", "source": "Melee_1H_Attack_Chop", "file": "Rig_Medium_CombatMelee.glb", "loop": false, "arms_only": false, "frames": 32,
+        "seat": { "hips_z": 0.0, "thigh": [0.7, 0.35, -0.62], "shin": [0.22, -0.08, -1.0] } }
     ],
     "arms_only_bones": ["upperarm", "lowerarm", "wrist", "hand", "handslot"],
     "_comment_stride": "STYLE.md §8: archetypes.<name>.clip_stride re-plants walk/run feet for a ground speed; contact = how far above its lowest a foot may be and still count as planted (m)",
@@ -195,6 +199,9 @@
       "thrown": { "anchors": ["grip"], "origin": "grip", "budget": "weapon" },
       "melee": { "anchors": ["grip", "tip"], "origin": "grip", "budget": "weapon" },
       "shield": { "anchors": ["grip"], "origin": "grip", "budget": "weapon" },
+      "bow": { "anchors": ["grip", "nock"], "origin": "grip", "budget": "weapon" },
+      "back": { "anchors": ["grip"], "origin": "grip", "budget": "weapon" },
+      "mount": { "anchors": ["saddle"], "origin": "floor", "budget": "mount" },
       "pickup": { "anchors": [], "origin": "floor", "budget": "prop" },
       "world": { "anchors": [], "origin": "floor", "budget": "prop" },
       "target": { "anchors": ["hinge", "board_centre"], "pieces": ["board"], "origin": "floor", "budget": "prop" }
@@ -202,6 +209,35 @@
     "origin_tolerance": 0.001,
   "split_materials": "spec.materials = {name: [roles]}: those faces get a named copy of the palette material (STYLE.md \u00a79b)",
     "views": ["item_side", "item_top", "item_front", "item_three_quarter"]
+  },
+  "mount": {
+    "_comment": "STYLE.md §9c: rigged animal props (the horse): bones from the prop's joint anchors (a tail given as a list = offset from the head), faces tagged with a piece named after their bone, clips keyed by jobs/rig_mount.py",
+    "bones": [
+      { "name": "root", "parent": null, "head": [0, 0, 0], "tail": [0, -0.25, 0], "deform": false },
+      { "name": "body", "parent": "root", "head": "j_body", "tail": "j_chest" },
+      { "name": "chest", "parent": "body", "head": "j_chest", "tail": "j_neck" },
+      { "name": "neck", "parent": "chest", "head": "j_neck", "tail": "j_head" },
+      { "name": "head", "parent": "neck", "head": "j_head", "tail": "j_nose" },
+      { "name": "tail", "parent": "body", "head": "j_tail", "tail": "j_tail_end" },
+      { "name": "leg_fl_upper", "parent": "chest", "head": "j_fl_top", "tail": "j_fl_mid" },
+      { "name": "leg_fl_lower", "parent": "leg_fl_upper", "head": "j_fl_mid", "tail": "j_fl_hoof" },
+      { "name": "leg_fr_upper", "parent": "chest", "head": "j_fr_top", "tail": "j_fr_mid" },
+      { "name": "leg_fr_lower", "parent": "leg_fr_upper", "head": "j_fr_mid", "tail": "j_fr_hoof" },
+      { "name": "leg_bl_upper", "parent": "body", "head": "j_bl_top", "tail": "j_bl_mid" },
+      { "name": "leg_bl_lower", "parent": "leg_bl_upper", "head": "j_bl_mid", "tail": "j_bl_hoof" },
+      { "name": "leg_br_upper", "parent": "body", "head": "j_br_top", "tail": "j_br_mid" },
+      { "name": "leg_br_lower", "parent": "leg_br_upper", "head": "j_br_mid", "tail": "j_br_hoof" },
+      { "name": "saddle", "parent": "body", "head": "saddle", "tail": [0, 0, 0.1], "deform": false }
+    ],
+    "body_split": ["body", "chest"],
+    "joint_blend_m": 0.06,
+    "clips": {
+      "idle": { "seconds": 2.0, "pitch_deg": 0.8, "neck_deg": 3, "tail_deg": 10, "ground": "plant" },
+      "walk": { "seconds": 1.0, "phase": { "bl": 0.0, "fl": 0.25, "br": 0.5, "fr": 0.75 }, "duty": 0.62, "swing_deg": 20, "knee_deg": 45, "pitch_deg": 1.5, "neck_deg": 4, "tail_deg": 8, "ground": "plant" },
+      "run": { "seconds": 0.56, "phase": { "bl": 0.0, "br": 0.1, "fl": 0.45, "fr": 0.55 }, "duty": 0.38, "swing_deg": 34, "knee_deg": 75, "pitch_deg": 6, "neck_deg": 8, "tail_deg": 15, "ground": "plant" },
+      "attack": { "seconds": 1.1, "rear_deg": 34, "rear_at": 0.35, "hold_until": 0.65, "paddle_deg": 35, "knee_deg": 85, "neck_deg": 18, "ground": "clamp" },
+      "die": { "seconds": 1.3, "buckle_until": 0.35, "roll_deg": 90, "lift_m": 0.22, "fold_deg": 40, "ground": "clamp" }
+    }
   },
   "foot_contact_tolerance": 0.02,
   "fit": {

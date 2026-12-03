@@ -1,0 +1,8 @@
+{
+  "colors": { "secondary": 45, "leather": 5, "special": 12 },
+  "kind": "prop",
+  "name": "bow-short-aoe",
+  "part": "bow-short-aoe",
+  "style": "lowpoly",
+  "type": "bow"
+}

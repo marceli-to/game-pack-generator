@@ -1,0 +1,38 @@
+{
+ "prop": "javelins-back-aoe",
+ "type": "back",
+ "style": "lowpoly",
+ "script_sha256": "c4d218716967e2bcc5ef14f28fb69c5c9b4b2a7a090c673b36e7ee78b4300926",
+ "built": "2026-11-30",
+ "blender": "5.2.4",
+ "tris": 502,
+ "verts": 271,
+ "roles": [
+  "leather",
+  "metal",
+  "secondary"
+ ],
+ "shells": 10,
+ "bbox": [
+  [
+   -0.1733,
+   -0.2923,
+   0.1037
+  ],
+  [
+   0.2169,
+   0.408,
+   0.194
+  ]
+ ],
+ "anchors": {
+  "grip": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "warnings": [
+  "502 tris above the weapon target 500 (the whole weapon group shares it)"
+ ]
+}

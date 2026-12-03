@@ -1,0 +1,30 @@
+{
+ "part": "hair-short-cap-rts",
+ "slot": "hair",
+ "style": "rts",
+ "archetypes": [
+  "soldier-m"
+ ],
+ "script_sha256": "f9f18f71f557b287242c29a3031113a29f90321aa0faf64a0e2f016946571ec0",
+ "built": "2026-11-30",
+ "blender": "5.2.4",
+ "tris": 228,
+ "verts": 116,
+ "roles": [
+  "hair"
+ ],
+ "shells": 1,
+ "bbox": [
+  [
+   -0.1225,
+   -0.0864,
+   1.5504
+  ],
+  [
+   0.1225,
+   0.158,
+   1.7
+  ]
+ ],
+ "warnings": []
+}

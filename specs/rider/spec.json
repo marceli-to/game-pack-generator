@@ -1,0 +1,109 @@
+{
+  "name": "rider",
+  "style": "tinfox",
+  "archetype": "hero-m",
+  "colors": {
+    "skin": 18,
+    "eyes": 53,
+    "hair": 53,
+    "primary": 63,
+    "secondary": 20,
+    "accent": 21,
+    "leather": 7,
+    "metal": 22,
+    "dark": 53,
+    "special": 23,
+    "armor": 13
+  },
+  "parts": {
+    "head": "head-hero-plain",
+    "hair": "hair-helmet-hero",
+    "headwear": "headwear-helmet-goggles-hero",
+    "face": "face-smile-hero",
+    "torso": "torso-jacket-ski-hero",
+    "arms": "arms-sleeves-puffy-hero",
+    "hands": "hands-mitten-big-hero",
+    "legs": "legs-trousers-baggy-hero",
+    "feet": "feet-boots-snow-hero",
+    "accessory_back": "accessory_back-pack-flat-hero"
+  },
+  "reference": "specs/rider/reference/turnaround.png",
+  "compare": {
+    "arms_down_deg": 71.0,
+    "hide_slots": []
+  },
+  "fit": {
+    "arms": {
+      "u": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "v": [
+        0.787,
+        0.852,
+        0.961
+      ]
+    },
+    "feet": {
+      "u": [
+        1.02,
+        1.0,
+        1.0
+      ],
+      "v": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "hands": {
+      "u": [
+        1.041,
+        1.041,
+        1.041
+      ],
+      "v": [
+        1.02,
+        0.961,
+        0.905
+      ]
+    },
+    "head": {
+      "u": [
+        0.961,
+        1.0,
+        1.0
+      ],
+      "v": [
+        0.905,
+        0.942,
+        0.961
+      ]
+    },
+    "legs": {
+      "u": [
+        0.961,
+        0.961,
+        0.942
+      ],
+      "v": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "torso": {
+      "u": [
+        0.961,
+        0.923,
+        0.923
+      ],
+      "v": [
+        1.0,
+        0.961,
+        0.923
+      ]
+    }
+  }
+}

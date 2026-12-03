@@ -1,0 +1,37 @@
+{
+ "part": "headwear-helmet-goggles-hero",
+ "slot": "headwear",
+ "style": "tinfox",
+ "archetypes": [
+  "hero-m"
+ ],
+ "script_sha256": "88fc1e03e368a35d6d0cf075f752cfca160b0c755f7ee1bbb45228ff65e66898",
+ "built": "2026-12-02",
+ "blender": "5.2.4",
+ "tris": 800,
+ "verts": 406,
+ "roles": [
+  "accent",
+  "armor",
+  "dark"
+ ],
+ "shells": 4,
+ "bbox": [
+  [
+   -0.2256,
+   -0.238,
+   1.5226
+  ],
+  [
+   0.2256,
+   0.2848,
+   1.895
+  ]
+ ],
+ "covers": [
+  "ears"
+ ],
+ "warnings": [
+  "asymmetric: 42 of 406 vertices have no X-mirror partner (base parts are symmetric)"
+ ]
+}
