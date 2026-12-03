@@ -5,23 +5,23 @@
  "archetypes": [
   "hero-m"
  ],
- "script_sha256": "e183bedfb527fa3a4171ad8c3604e2bd9e04ff20d66642b4a7d0de19cecd783c",
- "built": "2026-12-02",
+ "script_sha256": "5a1783f878ef7e74a2765a4a27b180810fb5ca354505e7a6902c2cea943991c2",
+ "built": "2026-12-03",
  "blender": "5.2.4",
- "tris": 944,
- "verts": 490,
+ "tris": 408,
+ "verts": 210,
  "roles": [
   "skin"
  ],
- "shells": 9,
+ "shells": 3,
  "bbox": [
   [
-   -0.1672,
+   -0.1201,
    -0.1781,
    1.38
   ],
   [
-   0.1672,
+   0.1201,
    0.1527,
    1.806
   ]

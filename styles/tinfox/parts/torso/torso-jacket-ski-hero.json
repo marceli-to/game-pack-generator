@@ -5,19 +5,18 @@
  "archetypes": [
   "hero-m"
  ],
- "script_sha256": "f20eca9290eb297803efaa5d2f264112bb183479f6b8821be1cc4a55ce8dacee",
- "built": "2026-12-02",
+ "script_sha256": "15801592a0249c4d5d2a0c8f53f7f4722b9b28f9f570d342371dcecb7f88a897",
+ "built": "2026-12-03",
  "blender": "5.2.4",
- "tris": 616,
- "verts": 320,
+ "tris": 368,
+ "verts": 188,
  "roles": [
   "accent",
   "dark",
   "primary",
-  "secondary",
-  "special"
+  "secondary"
  ],
- "shells": 7,
+ "shells": 3,
  "bbox": [
   [
    -0.282,

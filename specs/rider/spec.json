@@ -6,13 +6,12 @@
     "skin": 18,
     "eyes": 53,
     "hair": 53,
-    "primary": 63,
-    "secondary": 20,
+    "primary": 20,
+    "secondary": 23,
     "accent": 21,
     "leather": 7,
     "metal": 22,
     "dark": 53,
-    "special": 23,
     "armor": 13
   },
   "parts": {
@@ -24,8 +23,7 @@
     "arms": "arms-sleeves-puffy-hero",
     "hands": "hands-mitten-big-hero",
     "legs": "legs-trousers-baggy-hero",
-    "feet": "feet-boots-snow-hero",
-    "accessory_back": "accessory_back-pack-flat-hero"
+    "feet": "feet-boots-snow-hero"
   },
   "reference": "specs/rider/reference/turnaround.png",
   "compare": {

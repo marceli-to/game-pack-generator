@@ -5,8 +5,8 @@
  "archetypes": [
   "hero-m"
  ],
- "script_sha256": "facd00fe7534358e305bbfd26c552fb9ced060226c9ad3be655a2f205235f1de",
- "built": "2026-12-02",
+ "script_sha256": "598d76a6d3ca48adbbf406650467746fe2f9dc0c5071211d7275f3b9d46ea0ce",
+ "built": "2026-12-03",
  "blender": "5.2.4",
  "tris": 118,
  "verts": 61,
@@ -16,12 +16,12 @@
  "shells": 1,
  "bbox": [
   [
-   -0.1431,
+   -0.1331,
    -0.1178,
    1.49
   ],
   [
-   0.1431,
+   0.1331,
    0.1666,
    1.76
   ]

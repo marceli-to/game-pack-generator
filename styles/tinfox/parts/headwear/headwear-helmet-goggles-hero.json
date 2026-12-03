@@ -5,33 +5,31 @@
  "archetypes": [
   "hero-m"
  ],
- "script_sha256": "88fc1e03e368a35d6d0cf075f752cfca160b0c755f7ee1bbb45228ff65e66898",
- "built": "2026-12-02",
+ "script_sha256": "827fc941eaa61b858c991d0c4bf3e4d539c8a42e693b145c0bbebe54b0fb9f3a",
+ "built": "2026-12-03",
  "blender": "5.2.4",
- "tris": 800,
- "verts": 406,
+ "tris": 758,
+ "verts": 385,
  "roles": [
   "accent",
   "armor",
   "dark"
  ],
- "shells": 4,
+ "shells": 3,
  "bbox": [
   [
-   -0.2256,
-   -0.238,
-   1.5226
+   -0.2145,
+   -0.225,
+   1.54
   ],
   [
-   0.2256,
-   0.2848,
-   1.895
+   0.2145,
+   0.2512,
+   1.893
   ]
  ],
  "covers": [
   "ears"
  ],
- "warnings": [
-  "asymmetric: 42 of 406 vertices have no X-mirror partner (base parts are symmetric)"
- ]
+ "warnings": []
 }

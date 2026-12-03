@@ -3,13 +3,14 @@
 # facets; the four front columns are pulled 2 cm into the head, so the face shows between the side locks.
 # Shared hero-m head shape (head-hero-square's rings and face surface), pasted into the rider's head and smile.
 z1 = lm["head_top"].z
+W = 0.93   # rider: face 7 % narrower than the guard's (sheet: skin ±0.12 m at the cheeks), 2026-12-03
 N = 12   # facet pass (2026-11-19): 12 points, few broad planes like the sheet (v6 had 20)
 def ring(z, sx, fy, by, bump, n=3.2):
     pts = []
     for k in range(N):
         t = 2 * math.pi * (k + 0.5) / N   # a flat face at the front, not a centre ridge
         s, c = math.sin(t), -math.cos(t)          # t = 0: front (-Y)
-        x = sx * math.copysign(abs(s) ** (2 / n), s)
+        x = W * sx * math.copysign(abs(s) ** (2 / n), s)
         r = fy if c < 0 else by
         y = r * math.copysign(abs(c) ** (2 / n), c)
         y -= bump * max(0.0, -c) ** 6               # centre-front profile

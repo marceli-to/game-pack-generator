@@ -1,14 +1,15 @@
 # Plain hero head (tinfox, hero-m; Line rider), from specs/rider/reference: head-hero-square without eyes, brows and
-# mouth (the goggles cover the eyes; the smile is the `face` part). Neck, ears (hidden under the helmet), nose.
+# mouth (the goggles cover the eyes; the smile is the `face` part). Neck and nose (no ears: under the helmet).
 # Shared hero-m head shape (head-hero-square's rings and face surface), pasted into the rider's head and smile.
 z1 = lm["head_top"].z
+W = 0.93   # rider: face 7 % narrower than the guard's (sheet: skin ±0.12 m at the cheeks), 2026-12-03
 N = 12   # facet pass (2026-11-19): 12 points, few broad planes like the sheet (v6 had 20)
 def ring(z, sx, fy, by, bump, n=3.2):
     pts = []
     for k in range(N):
         t = 2 * math.pi * (k + 0.5) / N   # a flat face at the front, not a centre ridge
         s, c = math.sin(t), -math.cos(t)          # t = 0: front (-Y)
-        x = sx * math.copysign(abs(s) ** (2 / n), s)
+        x = W * sx * math.copysign(abs(s) ** (2 / n), s)
         r = fy if c < 0 else by
         y = r * math.copysign(abs(c) ** (2 / n), c)
         y -= bump * max(0.0, -c) ** 6               # centre-front profile
@@ -36,26 +37,7 @@ def face_y(x, z, out=0.0):
     return -0.1
 P.loft([P.ring((0, 0.01, 1.38), 0.075, 0.07, n=8), P.ring((0, 0.01, 1.48), 0.08, 0.075, n=8)], "skin")
 P.loft([[Vector((0, 0.0, 1.44))]] + [ring(*p) for p in prof] + [[Vector((0, 0.012, z1 + 0.006))]], "skin")
-# ears (v6): a rounded rim (helix) swept round a C open at the front, a recessed bowl inside it, an earlobe; the
-# whole ear angled out 15 deg at the back so it catches its own light against the side of the head
-ex, ey, ez, ery, erz = 0.132, 0.012, 1.615, 0.031, 0.051
-angs = [math.radians(a) for a in range(-140, 161, 20)]          # 0 = back (+Y), positive = up
-path = [Vector((ex + 0.006, ey + ery * math.cos(a), ez + erz * math.sin(a))) for a in angs]
-# the rim starts 4 cm inside the head (strap inset) so it stays attached when the ear is angled out
-ear = P.sweep(path, P.strap_profile(0.017, 0.022, 0.004, inset=0.04), "skin", [Vector((1, 0, 0))] * len(path))
-# bowl, with a root reaching 3.5 cm into the head so the angled ear stays attached all round
-ear += P.loft([P.ring((ex - 0.035, ey - 0.002, ez), 0.026, 0.044, n=10, axis="x"),
-               P.ring((ex + 0.012, ey - 0.002, ez), 0.024, 0.041, n=10, axis="x")], "skin")
-ear += P.rbox((ex - 0.03, ey - 0.03, ez - 0.07), (ex + 0.02, ey + 0.004, ez - 0.035), "skin", r=0.012, bevel=0, seg=2,
-              axis="x")
-# 70 % size (Marcel: ears massive), scaled about where the ear meets the side of the head
-root = Vector((0.125, 0.012, 1.615))
-P.transform(ear, Matrix.Translation(root) @ Matrix.Diagonal((0.7, 0.7, 0.7, 1.0)) @ Matrix.Translation(-root))
-piv = Vector((0.115, -0.03, 1.615))
-M = (Matrix.Translation(piv) @ Matrix.Rotation(math.radians(-15), 4, "Z") @ Matrix.Rotation(math.radians(-8), 4, "Y")
-     @ Matrix.Translation(-piv))
-P.transform(ear, M)
-P.mirror_x(ear)
+# no ears (2026-12-03): the helmet always covers them, and their tips showed below the goggles
 # nose (v6): a rounded 8-sided loft from the bridge between the brows to a broad tip, back into the face under it;
 # a broad tip (no nostril wings: Marcel)
 # each ring spans from the nose's front back to 1 cm inside the face, so the nose is solid against it (v6: a
