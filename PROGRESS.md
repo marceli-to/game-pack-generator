@@ -35,10 +35,6 @@ report. Lowpoly Phase 4 items below still wait for Marcel._
 
 ## Next session: start here
 
-**Queued, later (Marcel, 2026-12-04): `import_scan`** for Line (`line.web`, was `rider.web`): an image-to-3D (Meshy)
-character cleaned up onto our skeleton, weights kept from Meshy's Mixamo rig, texture or palette, ride check. For a
-more detailed rider and quicker skiers. Prompt: `IMPORT-SCAN.md`. Not started.
-
 **AoE lowpoly batch 1 handed over (2026-11-30, `coms/lowpoly-1/LOWPOLY-1.md` + `coms/ROSTER-LOWPOLY-REPLY.md`; wait for `LOWPOLY-1-REPLY.md`):** farmer (tunic), villager (dress, insides), rogue (hood; daggers out of the mesh), paladin (tabard; sword + book out) on cell 17, re-exported; props `spear-aoe` 1.6 m / `pike-aoe` 2.4 m / `javelin-aoe` 0.9 m (melee, `handslot.r`), `javelins-back-aoe` (new type `back`, backslot), `bow-short-aoe` 0.9 / `bow-long-aoe` 1.4 m (new type `bow`, `handslot.l`, `grip` + `nock`); `ram-aoe` (world, 1,480 tris, pieces `wheel_*` under `axle_*`, `log` under `log_pivot`, hides cell 17). Scripts `workspace/lib4/props/{_pole,_bow}.py` + `*-aoe.py` (run.py now pastes any `# @include`). In-hand check: `node/aoecheck.mjs` (ITEMS/PLAN/VIEWS/TAG env; KayKit gltf clips). Sheets in `specs/{spear-aoe,ram-aoe}/reference/sheet.png`, `specs/horse/reference/turnaround.png`. No quiver (archer has one in its mesh). Asked the game whether it plays KayKit's bow/throw/stab/tool clips raw or wants them baked. **Next:** `coms/RIDERS.md` (horse proposal: Quaternius vs own quadruped rig from `03-horse.png`; Marcel decides), then `carry_walk`/baked clips per the game's answer.
 
 **AoE tower defense: change of course (2026-11-30, `coms/ROSTER-LOWPOLY.md`): units use the Heerschar `lowpoly`
@@ -1890,6 +1886,7 @@ Parts catalog: `render_parts_catalog(style="lowpoly")` → `workspace/_catalog/l
 
 ## Log
 
+- **2026-12-04** — `import_scan` dropped (Marcel): a Meshy rider tried in Line, the generated rider stays (from the chase camera the detail doesn't show, legs bend worse); `IMPORT-SCAN.md` removed.
 - **2026-12-04** — `IMPORT-SCAN.md` queued (Phase 6 image route, cleanup half: Meshy GLB → standard skeleton, weights, texture or palette, ride check) for Line's rider and skiers.
 - **2026-12-03** — Line rider: no pack, green jacket, helmet + goggles rebuilt from the sheet (two rounds); re-sent.
 - **2026-12-02** — Line rider (10 new tinfox parts, IoU ~0.92) + snowboard prop built, ride poses checked, handed over to `rider.web`. 103 tests pass.
