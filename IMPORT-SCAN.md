@@ -83,6 +83,5 @@ tests) and write the line for `line.web/public/assets/LICENSES.md`. Not CC0: kee
 ## Already known (PROGRESS.md "Hunyuan3D image-to-3D spike", 2026-11-17)
 
 - Body detail survives a cut to ~5,600 tris + flat shading; faces from image-to-3D can be bad (the guard's was
-  smeared), so be ready to swap in our head (the spike's hybrid) if Meshy's face doesn't hold.
+  smeared), so be ready to swap in our head (as the spike did) if Meshy's face doesn't hold.
 - Weld before decimating; import with absolute texture paths; AO bake only with nothing else in the scene.
-- The spike's scripts (`workspace/hunyuan/hybrid.py`, `go.sh`) are gitignored and live on the office machine.
