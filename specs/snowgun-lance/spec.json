@@ -1,0 +1,32 @@
+{
+  "name": "snowgun-lance",
+  "kind": "prop",
+  "type": "world",
+  "style": "tinfox",
+  "part": "snowgun-lance",
+  "colors": {
+    "primary": 12,
+    "accent": 16,
+    "dark": 53,
+    "special": 60,
+    "metal": 50
+  },
+  "reference": {
+    "image": "specs/snowgun-lance/reference/sheet.png",
+    "length_m": 1.5,
+    "views": {
+      "item_side": [
+        1127,
+        95,
+        1270,
+        834
+      ],
+      "item_front": [
+        1354,
+        98,
+        1643,
+        834
+      ]
+    }
+  }
+}

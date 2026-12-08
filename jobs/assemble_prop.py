@@ -14,9 +14,11 @@ from lib import style as S
 
 
 def origin_offset(obj, origin, anchors):
-    """Translation that puts the prop on its origin rule: `grip` at 0,0,0 or `floor` (footprint centred, z 0)."""
+    """Translation that puts the prop on its origin rule: `grip` at 0,0,0, `floor` (footprint centred, z 0) or `model` (as built)."""
     if origin == "grip":
         return -Vector(anchors["grip"])
+    if origin == "model":   # kept as built (posed figures: between the feet on the snow, also when jumping)
+        return Vector((0, 0, 0))
     pts = [v.co for v in obj.data.vertices]
     lo = Vector((min(p.x for p in pts), min(p.y for p in pts), min(p.z for p in pts)))
     hi = Vector((max(p.x for p in pts), max(p.y for p in pts), max(p.z for p in pts)))

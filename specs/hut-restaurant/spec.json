@@ -1,0 +1,41 @@
+{
+  "name": "hut-restaurant",
+  "kind": "prop",
+  "type": "building",
+  "style": "tinfox",
+  "part": "hut-restaurant",
+  "colors": {
+    "primary": 12,
+    "dark": 47,
+    "leather": 45,
+    "accent": 16,
+    "special": 25,
+    "secondary": 41,
+    "metal": 40,
+    "armor": 44
+  },
+  "reference": {
+    "image": "specs/hut-restaurant/reference/sheet.png",
+    "length_m": 22.0,
+    "views": {
+      "item_side": [
+        12,
+        91,
+        658,
+        494
+      ],
+      "item_front": [
+        682,
+        104,
+        1156,
+        495
+      ],
+      "item_top": [
+        1189,
+        109,
+        1641,
+        499
+      ]
+    }
+  }
+}

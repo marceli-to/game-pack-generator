@@ -1,0 +1,31 @@
+{
+  "name": "sign-run-blue",
+  "kind": "prop",
+  "type": "world",
+  "style": "tinfox",
+  "part": "sign-run",
+  "colors": {
+    "primary": 44,
+    "accent": 63,
+    "special": 48,
+    "metal": 50
+  },
+  "reference": {
+    "image": "specs/sign-run-blue/reference/sheet.png",
+    "length_m": 0.4651,
+    "views": {
+      "item_side": [
+        353,
+        275,
+        448,
+        666
+      ],
+      "item_front": [
+        455,
+        275,
+        489,
+        666
+      ]
+    }
+  }
+}

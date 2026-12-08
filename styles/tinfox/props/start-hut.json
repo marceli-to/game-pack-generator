@@ -1,0 +1,32 @@
+{
+ "prop": "start-hut",
+ "type": "world",
+ "style": "tinfox",
+ "script_sha256": "3d480d184ea65ee186ebbf2b93c6a19e62dcd7a7a3244809e993df2479ed6837",
+ "built": "2026-12-03",
+ "blender": "5.2.4",
+ "tris": 412,
+ "verts": 260,
+ "roles": [
+  "accent",
+  "dark",
+  "leather",
+  "metal",
+  "secondary"
+ ],
+ "shells": 27,
+ "bbox": [
+  [
+   -2.05,
+   -1.53,
+   0.0
+  ],
+  [
+   2.05,
+   1.15,
+   3.2917
+  ]
+ ],
+ "anchors": {},
+ "warnings": []
+}

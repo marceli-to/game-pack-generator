@@ -1,0 +1,38 @@
+{
+ "prop": "lift-chair-4",
+ "type": "hanging",
+ "style": "tinfox",
+ "script_sha256": "416bb9a17e828a5b41174cef98e5b7cf116e82bfb4b3af7958121f891d2d9451",
+ "built": "2026-12-03",
+ "blender": "5.2.4",
+ "tris": 568,
+ "verts": 348,
+ "roles": [
+  "accent",
+  "dark",
+  "metal",
+  "primary",
+  "secondary"
+ ],
+ "shells": 32,
+ "bbox": [
+  [
+   -1.18,
+   -0.78,
+   -2.95
+  ],
+  [
+   1.18,
+   0.37,
+   0.1
+  ]
+ ],
+ "anchors": {
+  "grip": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "warnings": []
+}

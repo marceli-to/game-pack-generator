@@ -1,0 +1,30 @@
+{
+  "name": "closed-rope",
+  "kind": "prop",
+  "type": "world",
+  "style": "tinfox",
+  "part": "closed-rope",
+  "colors": {
+    "accent": 63,
+    "dark": 55,
+    "metal": 50
+  },
+  "reference": {
+    "image": "specs/closed-rope/reference/sheet.png",
+    "length_m": 1.2093,
+    "views": {
+      "item_side": [
+        1347,
+        339,
+        1586,
+        666
+      ],
+      "item_front": [
+        1622,
+        339,
+        1653,
+        666
+      ]
+    }
+  }
+}

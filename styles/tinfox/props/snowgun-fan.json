@@ -1,0 +1,33 @@
+{
+ "prop": "snowgun-fan",
+ "type": "world",
+ "style": "tinfox",
+ "script_sha256": "988a36d1fa54991bcc77953009d0dadf8e882f53f2486d832d8f2a6731440618",
+ "built": "2026-12-03",
+ "blender": "5.2.4",
+ "tris": 746,
+ "verts": 441,
+ "roles": [
+  "armor",
+  "dark",
+  "leather",
+  "metal",
+  "primary",
+  "secondary"
+ ],
+ "shells": 34,
+ "bbox": [
+  [
+   -0.91,
+   -0.882,
+   -0.0002
+  ],
+  [
+   0.91,
+   1.0201,
+   3.4988
+  ]
+ ],
+ "anchors": {},
+ "warnings": []
+}

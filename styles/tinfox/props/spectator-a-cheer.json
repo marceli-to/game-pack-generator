@@ -1,0 +1,34 @@
+{
+ "prop": "spectator-a-cheer",
+ "type": "figure",
+ "style": "tinfox",
+ "script_sha256": "16ef42d75808b3fd73e58f557e7630b98cbaf922179941ba98af2b8ddfe8112e",
+ "built": "2026-12-03",
+ "blender": "5.2.4",
+ "tris": 508,
+ "verts": 287,
+ "roles": [
+  "dark",
+  "eyes",
+  "hair",
+  "leather",
+  "primary",
+  "secondary",
+  "skin"
+ ],
+ "shells": 16,
+ "bbox": [
+  [
+   -0.3298,
+   -0.19,
+   0.0
+  ],
+  [
+   0.3298,
+   0.18,
+   1.8215
+  ]
+ ],
+ "anchors": {},
+ "warnings": []
+}

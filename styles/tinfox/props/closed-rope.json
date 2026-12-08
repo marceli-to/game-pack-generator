@@ -1,0 +1,30 @@
+{
+ "prop": "closed-rope",
+ "type": "world",
+ "style": "tinfox",
+ "script_sha256": "97869ad95b60d0d2a48261e22166452fe2db7b18f0c933294221aad34ba022de",
+ "built": "2026-12-03",
+ "blender": "5.2.4",
+ "tris": 300,
+ "verts": 160,
+ "roles": [
+  "accent",
+  "dark",
+  "metal"
+ ],
+ "shells": 5,
+ "bbox": [
+  [
+   -0.6312,
+   -0.036,
+   0.0
+  ],
+  [
+   0.6312,
+   0.036,
+   1.65
+  ]
+ ],
+ "anchors": {},
+ "warnings": []
+}

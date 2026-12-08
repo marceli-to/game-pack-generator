@@ -1,0 +1,30 @@
+{
+ "prop": "fence-cross",
+ "type": "world",
+ "style": "tinfox",
+ "script_sha256": "05a7be5c3fe74b9f45977bf9a9e8a26b27616871d6d03cc0259e54b9b3b1e092",
+ "built": "2026-12-03",
+ "blender": "5.2.4",
+ "tris": 184,
+ "verts": 112,
+ "roles": [
+  "accent",
+  "dark",
+  "primary"
+ ],
+ "shells": 10,
+ "bbox": [
+  [
+   -0.7886,
+   -0.1135,
+   0.0053
+  ],
+  [
+   0.7886,
+   0.1135,
+   2.4947
+  ]
+ ],
+ "anchors": {},
+ "warnings": []
+}

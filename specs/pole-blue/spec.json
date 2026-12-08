@@ -1,0 +1,30 @@
+{
+  "name": "pole-blue",
+  "kind": "prop",
+  "type": "world",
+  "style": "tinfox",
+  "part": "pole-piste",
+  "colors": {
+    "primary": 44,
+    "accent": 63,
+    "secondary": 41
+  },
+  "reference": {
+    "image": "specs/pole-blue/reference/sheet.png",
+    "length_m": 0.0775,
+    "views": {
+      "item_side": [
+        31,
+        273,
+        51,
+        666
+      ],
+      "item_front": [
+        76,
+        273,
+        96,
+        666
+      ]
+    }
+  }
+}

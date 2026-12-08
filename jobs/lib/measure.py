@@ -565,6 +565,8 @@ def prop_violations(m, spec):
         lo, hi = m["bbox"]
         if abs(lo[2]) > tol or abs(lo[0] + hi[0]) / 2 > tol or abs(lo[1] + hi[1]) / 2 > tol:
             H("origin", f"bounding box {m['bbox']}: a pickup stands on z 0 with its footprint centred on the origin")
+    if t["origin"] == "model" and m["bbox"] is not None and m["bbox"][0][2] < -tol:
+        H("origin", f"lowest point at z={m['bbox'][0][2]:.3f}: a figure stands on (or above) the snow at z 0")
     if "muzzle" in anchors and "grip" in anchors and anchors["muzzle"][0] <= anchors["grip"][0]:
         H("muzzle", "muzzle must lie in front of the grip along +X")
     if "tip" in anchors and "grip" in anchors and anchors["tip"][2] <= anchors["grip"][2]:

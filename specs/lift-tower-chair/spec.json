@@ -1,0 +1,30 @@
+{
+  "name": "lift-tower-chair",
+  "kind": "prop",
+  "type": "world",
+  "style": "tinfox",
+  "part": "lift-tower-chair",
+  "colors": {
+    "primary": 6,
+    "secondary": 50,
+    "dark": 54
+  },
+  "reference": {
+    "image": "specs/lift-tower-chair/reference/sheet.png",
+    "length_m": 7.726,
+    "views": {
+      "item_side": [
+        35,
+        27,
+        524,
+        910
+      ],
+      "item_front": [
+        585,
+        33,
+        809,
+        910
+      ]
+    }
+  }
+}

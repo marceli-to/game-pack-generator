@@ -1,0 +1,32 @@
+{
+ "prop": "snowgun-lance",
+ "type": "world",
+ "style": "tinfox",
+ "script_sha256": "51de2a5a944ac0d3db22b0f86234c0a258fecd6eb67109b47afc2c983442315f",
+ "built": "2026-12-03",
+ "blender": "5.2.4",
+ "tris": 200,
+ "verts": 120,
+ "roles": [
+  "accent",
+  "dark",
+  "metal",
+  "primary",
+  "special"
+ ],
+ "shells": 10,
+ "bbox": [
+  [
+   -1.0,
+   -0.35,
+   0.0
+  ],
+  [
+   0.5,
+   2.4359,
+   7.8394
+  ]
+ ],
+ "anchors": {},
+ "warnings": []
+}

@@ -1,0 +1,31 @@
+{
+ "prop": "sign-run",
+ "type": "world",
+ "style": "tinfox",
+ "script_sha256": "b1bdfd49f91bcdcc93b19f131cf31943fd39552bab4a8bf10f43d29b1e9e1e29",
+ "built": "2026-12-03",
+ "blender": "5.2.4",
+ "tris": 120,
+ "verts": 74,
+ "roles": [
+  "accent",
+  "metal",
+  "primary",
+  "special"
+ ],
+ "shells": 7,
+ "bbox": [
+  [
+   -0.25,
+   -0.062,
+   0.0
+  ],
+  [
+   0.25,
+   0.028,
+   2.1
+  ]
+ ],
+ "anchors": {},
+ "warnings": []
+}

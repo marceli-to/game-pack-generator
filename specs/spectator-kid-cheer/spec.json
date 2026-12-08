@@ -1,0 +1,39 @@
+{
+  "name": "spectator-kid-cheer",
+  "kind": "prop",
+  "type": "figure",
+  "style": "tinfox",
+  "part": "spectator-kid-cheer",
+  "colors": {
+    "primary": 48,
+    "skin": 18,
+    "hair": 5,
+    "eyes": 55,
+    "secondary": 33,
+    "leather": 51,
+    "dark": 14,
+    "accent": 16,
+    "special": 46
+  },
+  "reference": {
+    "image": "specs/spectator-kid-cheer/reference/sheet.png",
+    "length_m": 0.64,
+    "views": {
+      "item_side": [
+        1420,
+        240,
+        1552,
+        660
+      ],
+      "item_front": {
+        "box": [
+          1564,
+          240,
+          1663,
+          660
+        ],
+        "flip": true
+      }
+    }
+  }
+}

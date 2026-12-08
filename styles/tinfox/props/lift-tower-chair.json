@@ -1,0 +1,41 @@
+{
+ "prop": "lift-tower-chair",
+ "type": "world",
+ "style": "tinfox",
+ "script_sha256": "864ea7f9f9f668c904c6efb443655d4c380096a2842620e15a98f7118946439a",
+ "built": "2026-12-03",
+ "blender": "5.2.4",
+ "tris": 744,
+ "verts": 478,
+ "roles": [
+  "dark",
+  "primary",
+  "secondary"
+ ],
+ "shells": 53,
+ "bbox": [
+  [
+   -2.71,
+   -1.6,
+   0.0
+  ],
+  [
+   2.71,
+   1.6,
+   14.0
+  ]
+ ],
+ "anchors": {
+  "cable_left": [
+   -2.6,
+   0.0,
+   13.2
+  ],
+  "cable_right": [
+   2.6,
+   0.0,
+   13.2
+  ]
+ },
+ "warnings": []
+}

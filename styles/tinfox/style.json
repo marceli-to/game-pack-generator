@@ -17,7 +17,7 @@
         "run": 4.0
       },
       "targets": {
-        "_comment": "Marcel's guard sheet (specs/guard/reference/turnaround.png) at 2.055 mm/px, 1.80 m to the skull top under the cap (STYLE.md §7a)",
+        "_comment": "Marcel's guard sheet (specs/guard/reference/turnaround.png) at 2.055 mm/px, 1.80 m to the skull top under the cap (STYLE.md \u00a77a)",
         "hip_z": 0.86,
         "head_base_z": 1.47,
         "head_top_z": 1.8,
@@ -47,7 +47,7 @@
         "run": 4.0
       },
       "targets": {
-        "_comment": "Marcel's worker sheet (specs/worker/reference/turnaround.png) at 1.803 mm/px, 1.70 m to the skull top under the hard hat, head the guard's size (STYLE.md §7a)",
+        "_comment": "Marcel's worker sheet (specs/worker/reference/turnaround.png) at 1.803 mm/px, 1.70 m to the skull top under the hard hat, head the guard's size (STYLE.md \u00a77a)",
         "hip_z": 0.84,
         "head_base_z": 1.37,
         "head_top_z": 1.7,
@@ -106,9 +106,13 @@
     "prop": {
       "target": 1500,
       "hard": 2500
+    },
+    "building": {
+      "target": 3000,
+      "hard": 4000
     }
   },
-  "_comment_segments": "Segment guide (STYLE.md §3): few, broad, deliberate planes, as the sheets are drawn (Marcel, 2026-11-19, guard-8 test).",
+  "_comment_segments": "Segment guide (STYLE.md \u00a73): few, broad, deliberate planes, as the sheets are drawn (Marcel, 2026-11-19, guard-8 test).",
   "segments": {
     "limb_torso_section": "rrect",
     "limb_torso_seg": 1,
@@ -119,11 +123,11 @@
     "pad_sides": 8
   },
   "shading": {
-    "_comment": "STYLE.md §5: every face flat-shaded",
+    "_comment": "STYLE.md \u00a75: every face flat-shaded",
     "mode": "flat",
     "crease_deg": 40,
     "ao": {
-      "_comment": "STYLE.md §5: AO baked into vertex colours (COLOR_0) at assembly",
+      "_comment": "STYLE.md \u00a75: AO baked into vertex colours (COLOR_0) at assembly",
       "distance": 0.3,
       "power": 2.0,
       "strength": 1.0,
@@ -175,7 +179,7 @@
       "#556073",
       "#2C6C36",
       "#FFCE0A",
-      "#8F7F2F",
+      "#A3B8CE",
       "#78723A",
       "#74D20C",
       "#3F7F3F",
@@ -194,7 +198,7 @@
       "#EEF0F5",
       "#FBB40C",
       "#B8883A",
-      "#C9663B",
+      "#1E5BB8",
       "#A0673A",
       "#7A4A28",
       "#4E2F1A",
@@ -217,7 +221,7 @@
     ]
   },
   "parts": {
-    "_comment": "part library (STYLE.md §9a)",
+    "_comment": "part library (STYLE.md \u00a79a)",
     "dir": "styles/tinfox/parts",
     "fit_tolerance": 0.03,
     "preview_colors": {
@@ -233,7 +237,7 @@
       "special": 58
     }
   },
-  "_comment_export_clips": "STYLE.md §10: the clips the Tin Fox game plays (src/render/modelCharacter.ts, tinfoxChar); export leaves the others (jump, attack, hit, interact, crouch_walk) out of the GLB",
+  "_comment_export_clips": "STYLE.md \u00a710: the clips the Tin Fox game plays (src/render/modelCharacter.ts, tinfoxChar); export leaves the others (jump, attack, hit, interact, crouch_walk) out of the GLB",
   "export_clips": [
     "idle",
     "walk",

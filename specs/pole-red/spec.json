@@ -1,0 +1,30 @@
+{
+  "name": "pole-red",
+  "kind": "prop",
+  "type": "world",
+  "style": "tinfox",
+  "part": "pole-piste",
+  "colors": {
+    "primary": 11,
+    "accent": 63,
+    "secondary": 41
+  },
+  "reference": {
+    "image": "specs/pole-red/reference/sheet.png",
+    "length_m": 0.0827,
+    "views": {
+      "item_side": [
+        141,
+        273,
+        162,
+        666
+      ],
+      "item_front": [
+        186,
+        273,
+        204,
+        666
+      ]
+    }
+  }
+}

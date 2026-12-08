@@ -1,0 +1,37 @@
+{
+  "name": "spectator-b-idle",
+  "kind": "prop",
+  "type": "figure",
+  "style": "tinfox",
+  "part": "spectator-b-idle",
+  "colors": {
+    "primary": 48,
+    "skin": 18,
+    "hair": 45,
+    "eyes": 55,
+    "secondary": 30,
+    "leather": 2,
+    "dark": 53
+  },
+  "reference": {
+    "image": "specs/spectator-b-idle/reference/sheet.png",
+    "length_m": 0.503,
+    "views": {
+      "item_side": [
+        419,
+        240,
+        529,
+        660
+      ],
+      "item_front": {
+        "box": [
+          529,
+          240,
+          601,
+          660
+        ],
+        "flip": true
+      }
+    }
+  }
+}

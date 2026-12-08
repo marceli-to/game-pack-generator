@@ -1,0 +1,29 @@
+{
+ "prop": "fence-rope",
+ "type": "world",
+ "style": "tinfox",
+ "script_sha256": "875a0d4b8faf16193b42f16b4c7b8b6b91cc6b4e326b8462c0ab6a47c8a2a872",
+ "built": "2026-12-03",
+ "blender": "5.2.4",
+ "tris": 360,
+ "verts": 201,
+ "roles": [
+  "accent",
+  "secondary"
+ ],
+ "shells": 9,
+ "bbox": [
+  [
+   -5.0329,
+   -0.038,
+   0.0
+  ],
+  [
+   5.0336,
+   0.038,
+   1.25
+  ]
+ ],
+ "anchors": {},
+ "warnings": []
+}

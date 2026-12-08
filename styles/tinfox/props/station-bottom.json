@@ -1,0 +1,50 @@
+{
+ "prop": "station-bottom",
+ "type": "building",
+ "style": "tinfox",
+ "script_sha256": "de8631b06870f3abfd20c5cd4238ad78409474c56fe393e9501cc4217919e5c7",
+ "built": "2026-12-03",
+ "blender": "5.2.4",
+ "tris": 1068,
+ "verts": 688,
+ "roles": [
+  "accent",
+  "armor",
+  "dark",
+  "leather",
+  "primary",
+  "secondary",
+  "special"
+ ],
+ "shells": 77,
+ "bbox": [
+  [
+   -15.0,
+   -7.8,
+   0.0
+  ],
+  [
+   15.0,
+   7.6,
+   8.0763
+  ]
+ ],
+ "anchors": {
+  "cable_in": [
+   -4.1,
+   -7.0,
+   3.2
+  ],
+  "cable_out": [
+   1.1,
+   -7.0,
+   3.2
+  ],
+  "start": [
+   1.1,
+   -5.6,
+   0.0
+  ]
+ },
+ "warnings": []
+}

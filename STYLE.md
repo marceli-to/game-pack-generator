@@ -242,7 +242,8 @@ Same style, palette, roles and shading as the characters; no rig, no animation, 
   `kind` is a character. Optional `reference` (for `compare_reference`): `image` (repo-relative), `length_m` (the
   item's length in the side view, sets the scale), `views` = `{view: [x0, y0, x1, y1]}` (a pixel box around each
   drawn view, views from `props.views` or `item_bottom`; `{"box": [...], "blank": [[...]]}` blanks parts of the box
-  where another view reaches into it, e.g. the sniper's top view under its side view's barrel).
+  where another view reaches into it, e.g. the sniper's top view under its side view's barrel); `"flip": true`
+  mirrors a view the sheet draws from the other side (people's side views facing right).
 - **Built like a part** (§9a): `build_prop(prop, script, type)` runs an agent-written script with the same builder
   `P` (no template: `lm`, `bones` and `guides` are empty) and stores `styles/<style>/props/<prop>.{py,blend,json,png}`.
   Hard checks as for parts (roles, closed shells, not inside-out, the type's hard budget) plus the type's anchors.
@@ -261,7 +262,8 @@ Same style, palette, roles and shading as the characters; no rig, no animation, 
   - Optional: `grip_l`, where the left hand holds a two-handed gun (front grip, fore-end), for the game to place or
     solve the left hand; the 2H clips (§8b) put it a fixed ~10 cm in front of the right hand.
 - **Origin** (`props.types.<type>.origin`): `grip` (held items: assembly moves the mesh so the `grip` anchor is at
-  0, 0, 0; the GLB's origin is the grip) or `floor` (pickups: the footprint's centre at x = y = 0, bottom at z = 0).
+  0, 0, 0; the GLB's origin is the grip), `floor` (pickups: the footprint's centre at x = y = 0, bottom at z = 0) or
+  `model` (kept as the script builds it; nothing may go below z 0).
 - **Types:**
 
 | Type | Anchors | Pieces | Origin | Budget (§3) |
@@ -275,6 +277,9 @@ Same style, palette, roles and shading as the characters; no rig, no animation, 
 | `mount` | `saddle` | — | `floor` | `mount` |
 | `pickup` | — | — | `floor` | `prop` |
 | `world` | — | — | `floor` | `prop` |
+| `hanging` | `grip` | — | `grip` | `prop` |
+| `building` | — | — | `floor` | `building` |
+| `figure` | — | — | `model` | `prop` |
 | `target` | `hinge`, `board_centre` | `board` | `floor` | `prop` |
 
   `melee` and `shield`: one-handed items held in the **hand slot's frame**, the KayKit convention for melee weapons
@@ -290,8 +295,15 @@ Same style, palette, roles and shading as the characters; no rig, no animation, 
   arrow sits). `back`: worn on `backslot` (rest frame = the body's axes, slot +Y towards the back), so a back item is
   modelled in the body's frame and turned +90° about X (body up → −Y, body back → +Z); `grip` = the backslot
   point (origin), the item placed where it hangs on the chibi back (quivers, javelin bundles).
-  `world`: props that stand in the level (barrels, boxes). `target`: a board on a post that the game tips back
-  about `hinge` (on the board's bottom edge); `board_centre` is the centre of the board's face and moves with it.
+  `world`: props that stand in the level (barrels, boxes). `hanging`: props the game hangs from a moving cable
+  (chairlift chairs, T-bar hangers, gondola cabins): `grip` = where the cable grip clamps the rope (origin), the
+  prop hanging below it towards −Z; the game moves the grip along the cable, nothing animated in the GLB.
+  `building`: a `world` prop with its own, larger budget (lift stations, restaurants, vehicles); a style that
+  has no `building` budget row can't build one.
+  `figure`: a static posed person (crowds the game instances by the hundred: spectators). Origin `model`: the script
+  puts 0, 0, 0 on the snow between the feet, so two poses of one person swap without the feet moving (a footprint
+  centre would shift with the arms) and a jumping pose keeps its height above the snow.
+  `target`: a board on a post that the game tips back about `hinge` (on the board's bottom edge); `board_centre` is the centre of the board's face and moves with it.
 - **Pieces:** a prop is one mesh, unless the game moves part of it on its own. `P.piece(name, parent=<anchor>)`
   puts the faces built after it into a separate piece (`P.piece(None)`: back to the main mesh); faces carry a
   `piece` attribute through assembly (one object, so `validate` and `compare_reference` see the whole prop), and

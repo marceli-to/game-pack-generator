@@ -1,0 +1,30 @@
+{
+ "prop": "pole-piste",
+ "type": "world",
+ "style": "tinfox",
+ "script_sha256": "d8daec9b8b78f725e90f6f58ccfaf2de80906a951c99f0dd552fbb5ad561c6d9",
+ "built": "2026-12-03",
+ "blender": "5.2.4",
+ "tris": 44,
+ "verts": 24,
+ "roles": [
+  "accent",
+  "primary",
+  "secondary"
+ ],
+ "shells": 1,
+ "bbox": [
+  [
+   -0.02,
+   -0.0173,
+   0.0
+  ],
+  [
+   0.02,
+   0.0173,
+   2.0
+  ]
+ ],
+ "anchors": {},
+ "warnings": []
+}

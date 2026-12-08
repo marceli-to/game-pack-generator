@@ -1,0 +1,47 @@
+{
+  "name": "timing-gate",
+  "kind": "prop",
+  "type": "world",
+  "style": "tinfox",
+  "part": "timing-gate",
+  "colors": {
+    "leather": 45,
+    "secondary": 54,
+    "dark": 55,
+    "accent": 63
+  },
+  "reference": {
+    "image": "specs/timing-gate/reference/sheet.png",
+    "length_m": 6.84,
+    "views": {
+      "item_side": [
+        640,
+        132,
+        984,
+        363
+      ],
+      "item_front": [
+        785,
+        450,
+        831,
+        673
+      ],
+      "item_top": {
+        "box": [
+          640,
+          796,
+          959,
+          875
+        ],
+        "blank": [
+          [
+            640,
+            846,
+            959,
+            875
+          ]
+        ]
+      }
+    }
+  }
+}

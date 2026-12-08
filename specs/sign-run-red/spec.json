@@ -1,0 +1,31 @@
+{
+  "name": "sign-run-red",
+  "kind": "prop",
+  "type": "world",
+  "style": "tinfox",
+  "part": "sign-run",
+  "colors": {
+    "primary": 11,
+    "accent": 63,
+    "special": 48,
+    "metal": 50
+  },
+  "reference": {
+    "image": "specs/sign-run-red/reference/sheet.png",
+    "length_m": 0.4703,
+    "views": {
+      "item_side": [
+        525,
+        275,
+        621,
+        666
+      ],
+      "item_front": [
+        627,
+        275,
+        659,
+        666
+      ]
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "name": "station-top",
+  "kind": "prop",
+  "type": "building",
+  "style": "tinfox",
+  "part": "station-top",
+  "colors": {
+    "primary": 40,
+    "accent": 44,
+    "special": 25,
+    "leather": 45,
+    "secondary": 50,
+    "armor": 41,
+    "dark": 53,
+    "metal": 49
+  },
+  "reference": {
+    "image": "specs/station-top/reference/sheet.png",
+    "length_m": 20.5,
+    "views": {
+      "item_side": [
+        59,
+        534,
+        623,
+        853
+      ],
+      "item_front": [
+        652,
+        559,
+        1204,
+        829
+      ]
+    }
+  }
+}

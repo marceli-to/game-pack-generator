@@ -1,0 +1,32 @@
+{
+ "prop": "sign-junction",
+ "type": "world",
+ "style": "tinfox",
+ "script_sha256": "653c6aabd5b73c5f8d1f1febb790a873ad2120d852dbf68a602e404bdc9821ed",
+ "built": "2026-12-03",
+ "blender": "5.2.4",
+ "tris": 126,
+ "verts": 77,
+ "roles": [
+  "dark",
+  "leather",
+  "primary",
+  "secondary",
+  "special"
+ ],
+ "shells": 7,
+ "bbox": [
+  [
+   -0.4,
+   -0.094,
+   0.0
+  ],
+  [
+   0.4,
+   0.06,
+   2.2
+  ]
+ ],
+ "anchors": {},
+ "warnings": []
+}

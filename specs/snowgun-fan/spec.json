@@ -1,0 +1,39 @@
+{
+  "name": "snowgun-fan",
+  "kind": "prop",
+  "type": "world",
+  "style": "tinfox",
+  "part": "snowgun-fan",
+  "colors": {
+    "primary": 59,
+    "dark": 53,
+    "secondary": 54,
+    "metal": 50,
+    "armor": 12,
+    "leather": 52
+  },
+  "reference": {
+    "image": "specs/snowgun-fan/reference/sheet.png",
+    "length_m": 1.82,
+    "views": {
+      "item_side": [
+        47,
+        269,
+        327,
+        834
+      ],
+      "item_front": [
+        399,
+        264,
+        716,
+        838
+      ],
+      "item_top": [
+        779,
+        366,
+        1052,
+        654
+      ]
+    }
+  }
+}

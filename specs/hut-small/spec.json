@@ -1,0 +1,41 @@
+{
+  "name": "hut-small",
+  "kind": "prop",
+  "type": "world",
+  "style": "tinfox",
+  "part": "hut-small",
+  "colors": {
+    "primary": 12,
+    "dark": 47,
+    "leather": 45,
+    "accent": 16,
+    "special": 25,
+    "secondary": 41,
+    "skin": 0,
+    "hair": 2
+  },
+  "reference": {
+    "image": "specs/hut-small/reference/sheet.png",
+    "length_m": 5.0,
+    "views": {
+      "item_side": [
+        177,
+        605,
+        506,
+        868
+      ],
+      "item_front": [
+        713,
+        623,
+        992,
+        869
+      ],
+      "item_top": [
+        1256,
+        623,
+        1480,
+        862
+      ]
+    }
+  }
+}

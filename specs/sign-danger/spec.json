@@ -1,0 +1,31 @@
+{
+  "name": "sign-danger",
+  "kind": "prop",
+  "type": "world",
+  "style": "tinfox",
+  "part": "sign-danger",
+  "colors": {
+    "primary": 59,
+    "dark": 55,
+    "accent": 63,
+    "metal": 50
+  },
+  "reference": {
+    "image": "specs/sign-danger/reference/sheet.png",
+    "length_m": 0.584,
+    "views": {
+      "item_side": [
+        1134,
+        271,
+        1252,
+        666
+      ],
+      "item_front": [
+        1264,
+        271,
+        1304,
+        666
+      ]
+    }
+  }
+}

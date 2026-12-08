@@ -1,0 +1,39 @@
+{
+  "name": "fence-rope",
+  "kind": "prop",
+  "type": "world",
+  "style": "tinfox",
+  "part": "fence-rope",
+  "colors": {
+    "accent": 63,
+    "secondary": 19
+  },
+  "reference": {
+    "image": "specs/fence-rope/reference/sheet.png",
+    "length_m": 10.065,
+    "views": {
+      "item_side": {
+        "box": [
+          371,
+          550,
+          1197,
+          659
+        ],
+        "blank": [
+          [
+            395,
+            636,
+            572,
+            659
+          ]
+        ]
+      },
+      "item_front": [
+        1436,
+        549,
+        1457,
+        659
+      ]
+    }
+  }
+}

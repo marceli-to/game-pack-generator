@@ -1,0 +1,30 @@
+{
+  "name": "fence-cross",
+  "kind": "prop",
+  "type": "world",
+  "style": "tinfox",
+  "part": "fence-cross",
+  "colors": {
+    "primary": 59,
+    "accent": 16,
+    "dark": 54
+  },
+  "reference": {
+    "image": "specs/fence-cross/reference/sheet.png",
+    "length_m": 1.6,
+    "views": {
+      "item_side": [
+        706,
+        724,
+        856,
+        892
+      ],
+      "item_front": [
+        1435,
+        722,
+        1457,
+        892
+      ]
+    }
+  }
+}

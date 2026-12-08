@@ -1,0 +1,32 @@
+{
+  "name": "sign-junction",
+  "kind": "prop",
+  "type": "world",
+  "style": "tinfox",
+  "part": "sign-junction",
+  "colors": {
+    "primary": 44,
+    "secondary": 11,
+    "dark": 55,
+    "leather": 45,
+    "special": 48
+  },
+  "reference": {
+    "image": "specs/sign-junction/reference/sheet.png",
+    "length_m": 0.8579,
+    "views": {
+      "item_side": [
+        860,
+        268,
+        1031,
+        666
+      ],
+      "item_front": [
+        1047,
+        268,
+        1091,
+        666
+      ]
+    }
+  }
+}

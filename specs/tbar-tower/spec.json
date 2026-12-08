@@ -1,0 +1,29 @@
+{
+  "name": "tbar-tower",
+  "kind": "prop",
+  "type": "world",
+  "style": "tinfox",
+  "part": "tbar-tower",
+  "colors": {
+    "primary": 12,
+    "dark": 53
+  },
+  "reference": {
+    "image": "specs/tbar-tower/reference/sheet.png",
+    "length_m": 2.944,
+    "views": {
+      "item_side": [
+        99,
+        43,
+        412,
+        890
+      ],
+      "item_front": [
+        507,
+        43,
+        838,
+        890
+      ]
+    }
+  }
+}

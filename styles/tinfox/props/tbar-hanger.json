@@ -1,0 +1,37 @@
+{
+ "prop": "tbar-hanger",
+ "type": "hanging",
+ "style": "tinfox",
+ "script_sha256": "66b1e92b86c020deca1fd6df86369ab2cf37962f7edbcb2e2f1459620ef1f600",
+ "built": "2026-12-03",
+ "blender": "5.2.4",
+ "tris": 144,
+ "verts": 90,
+ "roles": [
+  "accent",
+  "dark",
+  "metal",
+  "primary"
+ ],
+ "shells": 9,
+ "bbox": [
+  [
+   -0.5,
+   -0.095,
+   -3.994
+  ],
+  [
+   0.5,
+   0.06,
+   0.0
+  ]
+ ],
+ "anchors": {
+  "grip": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "warnings": []
+}

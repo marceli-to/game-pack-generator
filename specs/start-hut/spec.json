@@ -1,0 +1,38 @@
+{
+  "name": "start-hut",
+  "kind": "prop",
+  "type": "world",
+  "style": "tinfox",
+  "part": "start-hut",
+  "colors": {
+    "leather": 45,
+    "dark": 47,
+    "accent": 63,
+    "metal": 50,
+    "secondary": 54
+  },
+  "reference": {
+    "image": "specs/start-hut/reference/sheet.png",
+    "length_m": 4.1,
+    "views": {
+      "item_side": [
+        186,
+        113,
+        524,
+        373
+      ],
+      "item_front": [
+        217,
+        435,
+        478,
+        672
+      ],
+      "item_top": [
+        204,
+        723,
+        502,
+        919
+      ]
+    }
+  }
+}

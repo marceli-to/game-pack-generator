@@ -1,0 +1,40 @@
+{
+ "prop": "tbar-tower",
+ "type": "world",
+ "style": "tinfox",
+ "script_sha256": "d0189df4f6145f75beb496d664b522ecc2b20539ac06c6cebb8cc5b878f2781a",
+ "built": "2026-12-03",
+ "blender": "5.2.4",
+ "tris": 372,
+ "verts": 256,
+ "roles": [
+  "dark",
+  "primary"
+ ],
+ "shells": 35,
+ "bbox": [
+  [
+   -1.66,
+   -0.72,
+   0.0
+  ],
+  [
+   1.66,
+   0.72,
+   7.55
+  ]
+ ],
+ "anchors": {
+  "cable_return": [
+   -1.6,
+   0.0,
+   7.55
+  ],
+  "cable": [
+   1.6,
+   0.0,
+   7.55
+  ]
+ },
+ "warnings": []
+}

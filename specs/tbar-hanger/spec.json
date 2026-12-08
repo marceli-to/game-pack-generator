@@ -1,0 +1,31 @@
+{
+  "name": "tbar-hanger",
+  "kind": "prop",
+  "type": "hanging",
+  "style": "tinfox",
+  "part": "tbar-hanger",
+  "colors": {
+    "primary": 16,
+    "metal": 50,
+    "dark": 53,
+    "accent": 24
+  },
+  "reference": {
+    "image": "specs/tbar-hanger/reference/sheet.png",
+    "length_m": 1.003,
+    "views": {
+      "item_side": [
+        932,
+        97,
+        1288,
+        790
+      ],
+      "item_front": [
+        1446,
+        90,
+        1542,
+        790
+      ]
+    }
+  }
+}

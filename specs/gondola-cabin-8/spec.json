@@ -1,0 +1,38 @@
+{
+  "name": "gondola-cabin-8",
+  "kind": "prop",
+  "type": "hanging",
+  "style": "tinfox",
+  "part": "gondola-cabin-8",
+  "colors": {
+    "primary": 44,
+    "dark": 55,
+    "special": 56,
+    "metal": 49,
+    "leather": 12
+  },
+  "reference": {
+    "image": "specs/gondola-cabin-8/reference/sheet.png",
+    "length_m": 2.761,
+    "views": {
+      "item_side": [
+        722,
+        265,
+        1047,
+        713
+      ],
+      "item_front": [
+        1060,
+        264,
+        1323,
+        713
+      ],
+      "item_top": [
+        1356,
+        440,
+        1657,
+        712
+      ]
+    }
+  }
+}

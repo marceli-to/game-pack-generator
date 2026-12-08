@@ -1,0 +1,33 @@
+{
+ "prop": "spectator-b-idle",
+ "type": "figure",
+ "style": "tinfox",
+ "script_sha256": "7aca155d4fc801455a74f4cac28b42208a8216ac079bb4ac8f95b7dc28e012f1",
+ "built": "2026-12-03",
+ "blender": "5.2.4",
+ "tris": 516,
+ "verts": 286,
+ "roles": [
+  "eyes",
+  "hair",
+  "leather",
+  "primary",
+  "secondary",
+  "skin"
+ ],
+ "shells": 14,
+ "bbox": [
+  [
+   -0.2826,
+   -0.17,
+   0.0
+  ],
+  [
+   0.2826,
+   0.1738,
+   1.713
+  ]
+ ],
+ "anchors": {},
+ "warnings": []
+}

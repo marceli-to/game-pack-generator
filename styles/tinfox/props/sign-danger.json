@@ -1,0 +1,31 @@
+{
+ "prop": "sign-danger",
+ "type": "world",
+ "style": "tinfox",
+ "script_sha256": "989d063a90c0b8785fd57fdd5b25c794bd767dc578fa38b067b13a9bfa705e12",
+ "built": "2026-12-03",
+ "blender": "5.2.4",
+ "tris": 112,
+ "verts": 70,
+ "roles": [
+  "accent",
+  "dark",
+  "metal",
+  "primary"
+ ],
+ "shells": 7,
+ "bbox": [
+  [
+   -0.3,
+   -0.062,
+   0.0
+  ],
+  [
+   0.3,
+   0.028,
+   2.0496
+  ]
+ ],
+ "anchors": {},
+ "warnings": []
+}

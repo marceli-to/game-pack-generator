@@ -1,0 +1,30 @@
+{
+  "name": "pole-black",
+  "kind": "prop",
+  "type": "world",
+  "style": "tinfox",
+  "part": "pole-piste",
+  "colors": {
+    "primary": 55,
+    "accent": 63,
+    "secondary": 41
+  },
+  "reference": {
+    "image": "specs/pole-black/reference/sheet.png",
+    "length_m": 0.093,
+    "views": {
+      "item_side": [
+        248,
+        273,
+        271,
+        666
+      ],
+      "item_front": [
+        292,
+        273,
+        312,
+        666
+      ]
+    }
+  }
+}

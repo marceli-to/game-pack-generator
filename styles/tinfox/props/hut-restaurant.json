@@ -1,0 +1,35 @@
+{
+ "prop": "hut-restaurant",
+ "type": "building",
+ "style": "tinfox",
+ "script_sha256": "50f9c85a2aa1ab2273cfc3b3d973c62ee495214ea9aa00c69e3b90edcaadee87",
+ "built": "2026-12-03",
+ "blender": "5.2.4",
+ "tris": 2556,
+ "verts": 1642,
+ "roles": [
+  "accent",
+  "armor",
+  "dark",
+  "leather",
+  "metal",
+  "primary",
+  "secondary",
+  "special"
+ ],
+ "shells": 182,
+ "bbox": [
+  [
+   -11.4,
+   -8.75,
+   0.0
+  ],
+  [
+   11.4,
+   5.46,
+   10.6
+  ]
+ ],
+ "anchors": {},
+ "warnings": []
+}

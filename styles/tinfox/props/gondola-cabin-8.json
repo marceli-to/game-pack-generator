@@ -1,0 +1,38 @@
+{
+ "prop": "gondola-cabin-8",
+ "type": "hanging",
+ "style": "tinfox",
+ "script_sha256": "21e26b35ad5319bfc82f7ca626c0b25c34142900989a335c605f7cf44b68c862",
+ "built": "2026-12-03",
+ "blender": "5.2.4",
+ "tris": 576,
+ "verts": 324,
+ "roles": [
+  "dark",
+  "leather",
+  "metal",
+  "primary",
+  "special"
+ ],
+ "shells": 18,
+ "bbox": [
+  [
+   -1.27,
+   -1.12,
+   -3.82
+  ],
+  [
+   1.27,
+   1.12,
+   0.1
+  ]
+ ],
+ "anchors": {
+  "grip": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "warnings": []
+}

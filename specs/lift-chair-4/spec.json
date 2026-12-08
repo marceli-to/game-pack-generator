@@ -1,0 +1,38 @@
+{
+  "name": "lift-chair-4",
+  "kind": "prop",
+  "type": "hanging",
+  "style": "tinfox",
+  "part": "lift-chair-4",
+  "colors": {
+    "primary": 44,
+    "dark": 53,
+    "metal": 50,
+    "secondary": 54,
+    "accent": 63
+  },
+  "reference": {
+    "image": "specs/lift-chair-4/reference/sheet.png",
+    "length_m": 2.406,
+    "views": {
+      "item_side": [
+        895,
+        29,
+        1318,
+        555
+      ],
+      "item_front": [
+        1373,
+        28,
+        1579,
+        555
+      ],
+      "item_top": [
+        980,
+        633,
+        1416,
+        906
+      ]
+    }
+  }
+}

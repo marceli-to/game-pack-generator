@@ -1,0 +1,29 @@
+{
+  "name": "padding-tower",
+  "kind": "prop",
+  "type": "world",
+  "style": "tinfox",
+  "part": "padding-tower",
+  "colors": {
+    "primary": 16,
+    "secondary": 48
+  },
+  "reference": {
+    "image": "specs/padding-tower/reference/sheet.png",
+    "length_m": 0.924,
+    "views": {
+      "item_side": [
+        719,
+        309,
+        841,
+        477
+      ],
+      "item_front": [
+        1394,
+        308,
+        1499,
+        477
+      ]
+    }
+  }
+}

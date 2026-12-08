@@ -1,7 +1,7 @@
 """Prop vs its sheet (STYLE.md §9b): each drawn view cropped, the same view rendered at the same metres per pixel,
 both aligned by the centres of their outlines; rows: sheet / render / overlay (red = sheet only, blue = render only).
 
-args: { image: <abs path>, length_m, views: {view: [x0, y0, x1, y1] | {box, blank: [[x0, y0, x1, y1], ...]}}, out_dir, size? }
+args: { image: <abs path>, length_m, views: {view: [x0, y0, x1, y1] | {box, blank: [[x0, y0, x1, y1], ...], flip}}, out_dir, size? }
 The scale comes from the item_side view: the outline's width there is `length_m`.
 """
 from pathlib import Path
@@ -37,6 +37,8 @@ def run(args):
         c = img[y0:y1, x0:x1].copy()
         for bx0, by0, bx1, by1 in spec.get("blank", []):
             c[max(0, by0 - y0):max(0, by1 - y0), max(0, bx0 - x0):max(0, bx1 - x0)] = bg
+        if spec.get("flip"):   # the sheet draws this view from the other side: mirror it
+            c = c[:, ::-1].copy()
         m = RD.mask(c, bg, threshold=0.16)
         crops[v] = (c, m, bbox(m))
     bx0, _, bx1, _ = crops["item_side"][2]

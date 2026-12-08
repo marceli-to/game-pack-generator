@@ -1,0 +1,41 @@
+{
+ "prop": "lift-tower-gondola",
+ "type": "world",
+ "style": "tinfox",
+ "script_sha256": "4b63a597e9ae8570a73f02bfa86088c52c51a34b92f6b7c2ee34d27eb0043599",
+ "built": "2026-12-03",
+ "blender": "5.2.4",
+ "tris": 912,
+ "verts": 590,
+ "roles": [
+  "dark",
+  "primary",
+  "secondary"
+ ],
+ "shells": 67,
+ "bbox": [
+  [
+   -3.4,
+   -1.9,
+   0.0
+  ],
+  [
+   3.4,
+   1.8,
+   21.9
+  ]
+ ],
+ "anchors": {
+  "cable_left": [
+   -3.2,
+   0.0,
+   20.2
+  ],
+  "cable_right": [
+   3.2,
+   0.0,
+   20.2
+  ]
+ },
+ "warnings": []
+}

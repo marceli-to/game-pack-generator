@@ -1,0 +1,34 @@
+{
+  "name": "station-bottom",
+  "kind": "prop",
+  "type": "building",
+  "style": "tinfox",
+  "part": "station-bottom",
+  "colors": {
+    "primary": 40,
+    "accent": 44,
+    "special": 25,
+    "leather": 45,
+    "secondary": 50,
+    "armor": 41,
+    "dark": 53
+  },
+  "reference": {
+    "image": "specs/station-bottom/reference/sheet.png",
+    "length_m": 30.0,
+    "views": {
+      "item_side": [
+        24,
+        151,
+        667,
+        410
+      ],
+      "item_front": [
+        689,
+        158,
+        1221,
+        409
+      ]
+    }
+  }
+}

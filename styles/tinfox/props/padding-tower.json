@@ -1,0 +1,29 @@
+{
+ "prop": "padding-tower",
+ "type": "world",
+ "style": "tinfox",
+ "script_sha256": "578d63c1372763f33f55a5191600ef61fad42dc031879790dc0913e911b158d9",
+ "built": "2026-12-03",
+ "blender": "5.2.4",
+ "tris": 92,
+ "verts": 48,
+ "roles": [
+  "primary",
+  "secondary"
+ ],
+ "shells": 1,
+ "bbox": [
+  [
+   -0.4619,
+   -0.4619,
+   0.0
+  ],
+  [
+   0.4619,
+   0.4619,
+   2.0
+  ]
+ ],
+ "anchors": {},
+ "warnings": []
+}

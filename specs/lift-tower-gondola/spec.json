@@ -1,0 +1,30 @@
+{
+  "name": "lift-tower-gondola",
+  "kind": "prop",
+  "type": "world",
+  "style": "tinfox",
+  "part": "lift-tower-gondola",
+  "colors": {
+    "primary": 6,
+    "secondary": 50,
+    "dark": 54
+  },
+  "reference": {
+    "image": "specs/lift-tower-gondola/reference/sheet.png",
+    "length_m": 10.075,
+    "views": {
+      "item_side": [
+        43,
+        21,
+        451,
+        907
+      ],
+      "item_front": [
+        507,
+        21,
+        687,
+        907
+      ]
+    }
+  }
+}

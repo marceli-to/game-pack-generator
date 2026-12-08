@@ -1,0 +1,37 @@
+{
+  "name": "finish-arch",
+  "kind": "prop",
+  "type": "world",
+  "style": "tinfox",
+  "part": "finish-arch",
+  "colors": {
+    "primary": 49,
+    "accent": 63,
+    "special": 44,
+    "secondary": 35
+  },
+  "reference": {
+    "image": "specs/finish-arch/reference/sheet.png",
+    "length_m": 8.1,
+    "views": {
+      "item_side": [
+        1067,
+        93,
+        1590,
+        363
+      ],
+      "item_front": [
+        1269,
+        436,
+        1386,
+        672
+      ],
+      "item_top": [
+        1067,
+        757,
+        1585,
+        872
+      ]
+    }
+  }
+}

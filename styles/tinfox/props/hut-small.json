@@ -1,0 +1,35 @@
+{
+ "prop": "hut-small",
+ "type": "world",
+ "style": "tinfox",
+ "script_sha256": "6d2bbe4a71840625bfbe1c0ffe3475a7f251b14470de2b66cbbb2ccaf77ec8f3",
+ "built": "2026-12-03",
+ "blender": "5.2.4",
+ "tris": 1008,
+ "verts": 674,
+ "roles": [
+  "accent",
+  "dark",
+  "hair",
+  "leather",
+  "primary",
+  "secondary",
+  "skin",
+  "special"
+ ],
+ "shells": 85,
+ "bbox": [
+  [
+   -2.62,
+   -2.13,
+   0.0
+  ],
+  [
+   2.62,
+   2.13,
+   4.37
+  ]
+ ],
+ "anchors": {},
+ "warnings": []
+}

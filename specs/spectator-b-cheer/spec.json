@@ -1,0 +1,39 @@
+{
+  "name": "spectator-b-cheer",
+  "kind": "prop",
+  "type": "figure",
+  "style": "tinfox",
+  "part": "spectator-b-cheer",
+  "colors": {
+    "primary": 48,
+    "skin": 18,
+    "hair": 45,
+    "eyes": 55,
+    "secondary": 30,
+    "leather": 2,
+    "dark": 53,
+    "metal": 10,
+    "accent": 47
+  },
+  "reference": {
+    "image": "specs/spectator-b-cheer/reference/sheet.png",
+    "length_m": 0.636,
+    "views": {
+      "item_side": [
+        605,
+        240,
+        745,
+        660
+      ],
+      "item_front": {
+        "box": [
+          745,
+          240,
+          832,
+          660
+        ],
+        "flip": true
+      }
+    }
+  }
+}

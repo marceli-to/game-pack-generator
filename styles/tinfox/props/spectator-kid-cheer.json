@@ -1,0 +1,36 @@
+{
+ "prop": "spectator-kid-cheer",
+ "type": "figure",
+ "style": "tinfox",
+ "script_sha256": "70b4f91dd44ae10c572508fc91cc25c4815f97dcbf3c3bf4a1163b49ba5b3a31",
+ "built": "2026-12-03",
+ "blender": "5.2.4",
+ "tris": 588,
+ "verts": 330,
+ "roles": [
+  "accent",
+  "dark",
+  "eyes",
+  "hair",
+  "leather",
+  "primary",
+  "secondary",
+  "skin",
+  "special"
+ ],
+ "shells": 18,
+ "bbox": [
+  [
+   -0.377,
+   -0.1565,
+   0.15
+  ],
+  [
+   0.3719,
+   0.1741,
+   1.55
+  ]
+ ],
+ "anchors": {},
+ "warnings": []
+}

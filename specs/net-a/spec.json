@@ -1,0 +1,29 @@
+{
+  "name": "net-a",
+  "kind": "prop",
+  "type": "world",
+  "style": "tinfox",
+  "part": "net-a",
+  "colors": {
+    "primary": 16,
+    "accent": 63
+  },
+  "reference": {
+    "image": "specs/net-a/reference/sheet.png",
+    "length_m": 10.12,
+    "views": {
+      "item_side": [
+        388,
+        68,
+        1186,
+        247
+      ],
+      "item_front": [
+        1434,
+        68,
+        1459,
+        248
+      ]
+    }
+  }
+}

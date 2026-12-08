@@ -204,6 +204,9 @@
       "mount": { "anchors": ["saddle"], "origin": "floor", "budget": "mount" },
       "pickup": { "anchors": [], "origin": "floor", "budget": "prop" },
       "world": { "anchors": [], "origin": "floor", "budget": "prop" },
+      "hanging": {"anchors": ["grip"], "origin": "grip", "budget": "prop"},
+      "building": {"anchors": [], "origin": "floor", "budget": "building"},
+      "figure": {"anchors": [], "origin": "model", "budget": "prop"},
       "target": { "anchors": ["hinge", "board_centre"], "pieces": ["board"], "origin": "floor", "budget": "prop" }
     },
     "origin_tolerance": 0.001,

@@ -1,0 +1,37 @@
+{
+  "name": "spectator-c-cheer",
+  "kind": "prop",
+  "type": "figure",
+  "style": "tinfox",
+  "part": "spectator-c-cheer",
+  "colors": {
+    "primary": 48,
+    "skin": 18,
+    "hair": 8,
+    "eyes": 55,
+    "secondary": 35,
+    "leather": 53,
+    "dark": 54
+  },
+  "reference": {
+    "image": "specs/spectator-c-cheer/reference/sheet.png",
+    "length_m": 0.494,
+    "views": {
+      "item_side": [
+        1047,
+        240,
+        1160,
+        660
+      ],
+      "item_front": {
+        "box": [
+          1162,
+          240,
+          1238,
+          660
+        ],
+        "flip": true
+      }
+    }
+  }
+}

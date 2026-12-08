@@ -1,0 +1,31 @@
+{
+ "prop": "finish-arch",
+ "type": "world",
+ "style": "tinfox",
+ "script_sha256": "abad452fc32d033e9d093cfce291cc1dc5819b31f42e37891529e1331148bc20",
+ "built": "2026-12-03",
+ "blender": "5.2.4",
+ "tris": 516,
+ "verts": 280,
+ "roles": [
+  "accent",
+  "primary",
+  "secondary",
+  "special"
+ ],
+ "shells": 11,
+ "bbox": [
+  [
+   -4.05,
+   -0.912,
+   0.0
+  ],
+  [
+   4.05,
+   0.912,
+   4.4813
+  ]
+ ],
+ "anchors": {},
+ "warnings": []
+}
