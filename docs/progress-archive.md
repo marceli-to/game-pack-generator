@@ -1694,6 +1694,189 @@ sheets `summary_full.png`, `summary_head.png`, details `cmp_*.png` / `paint_*.pn
 - Handed over: `~/Desktop/tinfox/FIGURES-FACETS.md` + nine GLBs, `-preview.png`, `-vs-sheet.png`; previous GLBs in
   `_archive/facets-before/`. Dummy also in `packs/tinfox/`.
 
+## Decisions as of 2026-12-08
+
+- **Prop type `figure`, origin as built** (2026-12-03): a footprint-centred origin moves with the arms (idle ↔ cheer
+  would jump) and a floor origin would drop the jumping kid onto the snow.
+
+- **Prop type `building`** (2026-12-03): the restaurant's brief budget (3,000) is over the prop hard limit (2,500);
+  a separate budget row keeps small props strict.
+
+- **Prop type `hanging`** (2026-12-03): cable-hung props (chairs, later T-bar hangers, gondola cabins) want their
+  origin on the cable grip, which `world` (floor origin) can't give.
+
+- **Own horse, not Quaternius** (Marcel, 2026-11-30): matches the Heerschar bodies and palette, no licence question. Procedural clips (gait phases) instead of a hand-keyed set: one config, any mount.
+- **Riders sit via `seat` clips, hips on the origin** (2026-11-30): the game parents the rider root to the horse's `saddle` bone with no offset, like the hand-slot props.
+
+- **AoE weapons in chibi scale** (2026-11-30): spear 1.6, pike 2.4, longbow 1.4 m on 1.2 m bodies; the game's 2.2 / 3.5 m were for full-size figures. **Bows in `handslot.l`'s frame as KayKit's `Ranged_Bow_*` hold them** (slot +Z up, string towards the archer); new prop types `bow` and `back` (root STYLE.md §9b ↔ core.json).
+
+- **Man-at-arms carries the round shield; pike capped at 3.5 m** (Marcel, 2026-11-30): shield as in the game's
+  original; a real 4–5 m pike would sweep across neighbouring units at game size.
+
+- **RTS units are 3D GLBs with the sheet painted on, not sprites** (Marcel + game, 2026-11-30): at game size they
+  match the sprite; real shadows, smooth turning, ~1 MB instead of ~70 MB GPU, weapons swappable.
+- **Team areas painted procedurally, not from the sheet** (2026-11-30): thin team bands projected muddy and spilled;
+  one clean blue on exactly the masked faces recolours cleanly.
+
+- **RTS units as pre-rendered sprites, buildings 3D** (game + Marcel, 2026-11-30): the sheet projected and rendered
+  offline reads closest at game size, matches the late-90s look, and is cheaper to draw than 200 skinned meshes.
+
+- **RTS units are painted + unlit** (2026-11-30, prompt.md §1.1): an RTS camera and light never move, so the soft
+  top-left light can live in the texture, as in the pre-rendered originals.
+
+- **Shaman robe on a fixed blue cell, not the team cell** (2026-11-20): README: enemy-only figures in blue; a fixed
+  cell shows blue whether or not the game swaps cell 17.
+
+
+- **Berserker's mane stays orange** (Marcel, 2026-11-20): a wild red-haired berserker is the point; he reads by
+  silhouette, as on the sheet.
+- **Hero marked by the game, not a palette cell** (Marcel, 2026-11-20): a third swappable cell would mean rebuilding
+  and re-handing every gpg figure; a ring/banner in code works for all of them.
+- **Knight crest on the team cell** (Marcel, 2026-11-20): it was the one red spot on the blue enemy knight.
+
+- **Dual-wield axes as a right and a left GLB** (2026-11-20): KayKit's offhand axe has its blade on the slot's −X,
+  the right one on +X; a single-bladed axe attached with no transform needs one file per hand.
+
+- **Melee weapons and shields as their own GLBs in KayKit's hand-slot frame** (2026-11-20): the game already
+  attaches KayKit's items that way (no transform); the crossbow's +X frame stays for ranged weapons.
+
+- **Wizard robe + hat on the team cell** (Marcel, 2026-11-20): the game's enemy mage reuses the model; a trim-only
+  team colour wouldn't read at game distance. The approved wizard is now red for the player.
+
+- **Heerschar crossbow along the hand slot's +X, as its own GLB** (2026-11-19): KayKit's crossbow and its 2H ranged
+  clips use +X forward; the README's +Y rule fits melee weapons and staffs. A separate node lets the game swap or hide
+  it (README point 2).
+
+- **Heerschar team colour = lowpoly cell 17 `#A8322A`** (2026-11-19): the README asks for team areas on a fixed
+  cell so one model serves both sides; only cell 17 holds it.
+- **Heerschar sheets scaled from the head** (2026-11-19): the healer is drawn taller than the wizard at the same
+  pixel scale; one chibi template and head keep the cast consistent and the rig shared.
+
+- **`export` fails on hard style violations** (2026-11-19, REVIEW.md B3): a GLB with them isn't finished;
+  `allow_hard=True` for imported models and quick looks.
+
+- **Tinfox figures get fewer, broader facets** (Marcel, 2026-11-19): the guard-8 test matched the sheet as well or
+  better with 24 % fewer triangles; the sheet is drawn with few large planes.
+- **Figure shading is the game's light, not our AO** (Marcel, 2026-11-19): halving the AO barely moved the dark end;
+  the game gets a brief (`FIGURE-LIGHTING.md`).
+
+- **Leave unplayed clips out of a style's GLBs** (2026-11-19, game's report point 6): the game plays 13 of 18; the
+  other clips are still built (pose test, viewer). Static channels pruned for every style: lossless, ~10 % of a figure.
+
+- **Snowfort props built to the game's boxes and `SNOWFORT.md`, not the drawings** (2026-11-18): pine's lowest tier at
+  1.0 m, a wider tower, the tractor's blade at +X; named in `SNOWFORT-KIT.md`.
+
+- **`hero-f` scaled from the head, not a fixed height** (2026-11-18): the sheets have no common scale; the guard's
+  and the worker's faces are drawn the same width, so one head size keeps heads interchangeable between the bodies
+  and makes her ~10 cm shorter than the guard (the game rescales figures anyway).
+- **hero-f heads/hair reuse the hero-m scripts with a transform** (2026-11-18): same head size, so the guard's head
+  geometry is moved down to the hero-f head joint instead of re-modelling it.
+
+- **Exact-size pickups are built to the game's box, not the drawing** (2026-11-18): the game loads them at scale 1;
+  deviations (flat medkit, thin vest, tall dish) are named in the handoff for the game/Marcel to call.
+- **`M_Bubble` as a split palette material** (2026-11-18): the brief's only allowed second material; an opaque
+  bubble would hide the emblem.
+
+- **New role `armor`** (2026-11-18, core.json ↔ STYLE.md §4): the rifle guard's vest needed its own colour, and every
+  existing role was taken on him (`secondary` is the black visor and knee pads). Appended as index 10, so stored
+  role values stay valid; parts that don't use it need no spec entry.
+- **Officer coat dark olive 30, rifle-guard vest grey 12** (Marcel, 2026-11-18): both read as the guard at 7 m.
+
+- **Yellow player's suit = cell 42, not the slot colour 25** (Marcel, 2026-11-18): `#8F7F2F` read as the guards'
+  olive; the other three slot colours match their sheets.
+- **Player suit variants** (Marcel, 2026-11-18): the yellow sheet's centre stripe / white cuffs / thigh stripes are a
+  variant (3 parts), not added to the shared female suit.
+- **Hair may blend into `chest`** (2026-11-18, `part_blend_bones.hair`): a waist-long braid rigid on `head` would cut
+  through the back whenever the body leans.
+
+- **Weapon sizes = 1.2 × the sheet prompts** (2026-11-17): the pistol's factor (0.30 m = its Kenney size in the
+  hand); one rule keeps the guns in proportion to each other. The sniper comes out longer than Kenney's.
+- **Guns keep silver magazines, pickups grey** (2026-11-17, open to Marcel): both as drawn; role `leather` makes it
+  one spec colour to unify.
+- **Weapon sheets go in the repo** (Marcel, 2026-11-17), like the character sheets (`specs/<name>/reference/`).
+- **Weapons export in the hand's frame, origin at the grip** (2026-11-17): the game parents the GLB to `handslot.r`
+  with no transform and reads `muzzle` as a node; guessing grip and muzzle from the mesh (today) breaks on every new
+  gun shape. Weapons are modelled at in-game size next to the figures (pistol 0.30 m, as the Kenney blaster in hand).
+- **Fidelity brief (Marcel's `blender_character_fidelity_brief.md`) checked, not adopted** (2026-11-17): most of it
+  is already in place (ortho comparison, region fit, approval gate); the new parts (landmark error, contour distance,
+  per-region scores) would measure better but not model better; the gap to the sheets is form. Weapons first.
+
+- **Crouch aim as separate baked clips** (2026-11-17, game's preferred option): the aim layer keys arm rotations
+  relative to the chest, so one clip can't be level over both an upright and a leaning chest; an upright-chest
+  crouch (option 2) would have looked stiff.
+
+- **Fit by region scale curves, not by editing part scripts** (2026-11-17): works for every character and part
+  combination, is stored in the spec (hash-covered, reversible), and can't break a part's topology. Deliberate
+  deviations from the sheet are protected by `fit_exclude`, not guessed.
+
+- **Tinfox surface: palette + AO in vertex colours, lit** (Marcel, 2026-11-17): the shooter's levels must light
+  the characters (an unlit baked look glowed in dusk/dark scenes); vertex AO keeps palette recolours (player colours)
+  and needs no texture per character. Subdivision and painted textures were tested and dropped (see the test above).
+- **Tinfox budget 3,000–7,000, hard 8,000** (Marcel, 2026-11-17; first 3,000–4,500 / 5,000); **mitten + thumb hands** (Marcel: fingers tried, not worth the tris); **sheets committed** (Marcel).
+
+- **Arms-only clips are baked, not just filtered** (2026-11-17): the KayKit aim clips get their aim from the whole
+  body's stance; arm rotations alone point the gun sideways on a forward-facing body.
+- **1H clips key the right arm only** (2026-11-17, Tinfox report): the source clip's left arm stood out
+  sideways on the upright torso; the base clip's left arm (hanging, swinging) reads better.
+- **Arms-only clips export only arm channels** (2026-11-17): the game layers them over walk/run; sampled rest keys on
+  the other bones would freeze the legs.
+
+- **Covered features are declared, not inferred** (2026-11-17): whether ears should show depends on the part (the
+  knight's guard hides them, the rogue's hood and the villager's hair show them); a geometric rule flagged
+  approved looks.
+- **Pose-test findings only for visible overlaps** (2026-11-17): hidden ones (boots inside skirts) drowned the real
+  problems; the report keeps all of them.
+
+- **Palette cells changed for the sheets** (2026-11-17): lowpoly 29 dark green → olive `#566539` (rogue tunic),
+  23 raspberry → dusty rose `#BE5F68` (villager dress); both were used only by those characters (the wizard's
+  approval binds spec + part hashes, not the palette).
+
+- **Lowpoly budget 1,500–3,500 tris, hard 4,000** (Marcel, 2026-11-16; was 2,500 / 3,000): the knight read as work in
+  progress next to the wizard in Heerschar; the detail that makes it read finished costs ~4,000 tris.
+
+- **Wizard keeps 9 colours** (Marcel, 2026-11-16): the dark robe purple (lowpoly cell 37) for the robe/sleeve insides
+  instead of black; `validate`'s soft `colours` warning (max 8) is accepted for this character.
+- **Floor clamp on the body, not just the feet** (2026-11-16): feet-only lifted `die` 15 cm (the lying body's head
+  is lowest there); hand accessories excluded so a staff touching the floor doesn't lift the character.
+- **Upright staff is held in `die`** (2026-11-16): standing upright beside a lying character looked wrong; following
+  the hand freely snapped it sideways at frame 0 (it's modelled upright in the T-pose).
+- **Skirt weights instead of rigid robes** (2026-11-16): rigid on `hips`, the legs swung out through the robe front
+  in walk/run (boots 13 cm through). Extended to short tabards over legs (Phase 4, same failure on the knight).
+
+- **AI texture model: full SDXL, not Lightning** (Marcel, 2026-11-16): 27 s per image is fine; Lightning (6 s) looks flatter and less painterly.
+- **Auto paint look** (Marcel, 2026-11-15: "looks ok"): hue-shifted ramps, per-piece light gradient, brush dabs/bands, rim light/shadow, rust from edges, glow halo; tuned on the knight against the sheet's per-material colour stats.
+- **Painted export unlit** (Marcel, 2026-11-15): the light is painted into the texture; scene lights would light it twice and flatten the painted contrast.
+- **AI texturing runs locally** (Marcel, 2026-11-15): no hosted service; heavy runs on the office Mac Studio.
+- **Painted head budget 3,000 / 3,500** (Marcel, 2026-11-15; was 1,800 / 2,500): the v3 knight head needs ~3,000 for
+  bevelled bands, rivets and a sculpted face; tris cost skinning time with many characters, not file size (texture
+  ~85 % of the GLB); the character total stays 4,000–6,000.
+- **Painted approval binds the texture hash** too (STYLE.md §14): the paint code can change the texture without any spec or part change.
+- **Painted surface = `auto` paint** (Marcel, 2026-11-15): works for any part combination and needs no art per character; projection looked closer to the art only from the drawn views and only after fitting the parts to that one sheet (¾ smears, fitted parts not reusable). Projection stays optional for hero characters.
+- **Procedural route first**; image-to-3D postponed (SPIKE.md archived until Phase 6).
+- **three.js / GLB only**; tool code MIT, packs CC0.
+- **Animations: KayKit Character Animations 1.1, `Rig_Medium`** (CC0). Chosen after a retarget test over Quaternius (site licence since 2026-08-28 forbids redistribution in asset packs) and Kenney (too few clips). Its rig is the standard skeleton.
+- **T-pose rest** (matches the library rig; clips play unchanged).
+- **Clip lengths from the source clip**; location keys kept and scaled per segment (STYLE.md §7a).
+- **Colour = per-face `role`** (+ `slot` attribute after assembly); spec maps roles → palette indices. 8-colour rule counts indices actually used.
+- **Body height** = floor to top of the head mesh, without hair/headwear; ranges per archetype.
+- **`human` template** calibrated on the blue-wizard reference: 1.80 m, 4.4 heads; hips (0.82) and ankles (0.12) estimated (hidden by the robe). Approved by Marcel 2026-11-15.
+- **Approval** binds to the spec hash **and each part's script hash** (STYLE.md §14): parts are referenced by name, so a rebuilt part must void the approval too.
+- **Staff: upright grip** (Marcel): modelled along world +Z through the hand; Phase 3 keeps the slot upright in clips. `weapon` grip (KayKit axis) stays the default for swords/tools.
+- **Beard = `face` slot**, robe = one long `torso` part (`legs` empty), pouch = new slot **`accessory_waist`** (appended, so slot indices stay stable): keeps base parts symmetric.
+- **Rigid weights by nearest allowed bone** (`skeleton.part_bones`) at assembly; parts may set bones explicitly.
+- **Caps** of rings with > 6 points are quad fans (n−2 tris), not centre fans.
+- Preview renders: specular highlight off (washed-out robe fronts).
+- **Budget raised** (Marcel, 2026-11-15) from 600–1,000 (Kenney-chunky, looked too edgy) to **1,500–2,500, hard 3,000**; head group ≤ 700 / 1,000; accessories ≤ 300 / 500. Segment & bevel guide in STYLE.md §3.
+- **Smooth by angle, 40°** replaces flat shading (Marcel, 2026-11-15): flat shading was what read as 'hard', not the triangle count (tested: same GLB, smoothed normals looked soft). Applied at assembly (`jobs/lib/shading.py`), split normals go into the GLB; `validate` warns on flat faces / unmarked creases. Round things use < 40° steps (heads/beards: 30° corner steps).
+- Reference images in the repo only when Marcel says they're his to publish (the mage, the knight, the wizard, and the
+  Phase 4 sheets for knight-lowpoly, rogue, villager and dwarf are: Marcel, 2026-11-16).
+- **Wizard approval after the pose test** (Marcel, 2026-11-16): the static look is accepted, but approval follows STYLE.md §14 (comparison + pose test sheet), so it waits for Phase 3.
+- **Simple faces stay procedural under `ai`** (Marcel, 2026-11-16): `keep_roles`; the image model redraws them (nose, lost smile).
+- **Preview light per style** (2026-11-16): `preview.studio_light` (lowpoly: `paint.sl`); the default Workbench studio light made flat palettes look dark and dull, and raising the exposure washed them out.
+- **New style `lowpoly`** (Marcel, 2026-11-16): the wizard sheet is a different look (flat facets, chibi, few segments), so it gets its own style instead of changing `clean` (whose smooth-by-angle shading Marcel chose for the mage).
+- **Style profiles** (Marcel, 2026-11-15): packs may need different looks (clean now, painted next, others later). The shared pipeline (skeleton, roles, parts mechanics, QA, export) stays one; the look is a folder. Roles are the bridge: palette colour in `clean`, material treatment in `painted`.
+- The mage spec has no `style` key (adding one would change its hash and void the approval) → it relies on `default_style = clean`. Add `"style": "clean"` at the next re-approval.
+
 ## Log until 2026-11-30 (older entries)
 
 - **2026-11-30** — AoE prompts (15 units + weapons) on the Desktop; new style `rts` + man-at-arms v1 (7 parts, painted, fitted, 8 clips, exported). 100 tests pass. Awaiting Marcel's look.
