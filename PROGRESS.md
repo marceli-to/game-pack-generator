@@ -5,8 +5,8 @@ Living status of the project. **Read this first in every session; update it befo
 is 150k chars, aim for < 40k): per-topic build notes go to `docs/progress-archive.md`, details to PLAN.md /
 STYLE.md / git history.
 
-_Last updated: 2026-12-08 — PROGRESS.md split: build history and older log moved to `docs/progress-archive.md`.
-Last work (2026-12-03): **Line pistes batch 3 (spectators) built, awaiting Marcel's look.**_
+_Last updated: 2026-12-08 — **Line pistes batch 4 (14 cable car, 15 funicular) built: 7 GLBs + `PISTES-4.md`,
+awaiting Marcel's look.** New prop type `railcar` (origin `rail`)._
 
 ---
 
@@ -35,8 +35,11 @@ Open items per project, newest first. Build notes for each are in `docs/progress
 title); the long start-here list of 2026-12-03 is archived there too ("Start-here notes as of 2026-12-03").
 
 **Line pistes** (Marcel's snowboard game, sheets + notes in `~/Desktop/line-pistes/assets/`, output in
-`assets/generated/`): batches 1–3 built and written up (`PISTES-1.md`, `PISTES-2.md`, `PISTES-3.md`), **all
-awaiting Marcel's look**. Sheets 07 (skiers) and 08 (groomer) not made yet. Batch 1–3 specs/props are uncommitted.
+`assets/generated/`): batches 1–4 built and written up (`PISTES-1.md` … `PISTES-4.md`), **all awaiting Marcel's
+look**. Batch 4 (2026-12-08): cable car cabin / tower / valley + mountain station, funicular car (tilted 22°) +
+valley / mountain station; the funicular stations sit on the slope (14.5 / 15.4 m overall, ~6 m above the slope),
+the cable-car tower uses the brief's 10 × 6 m footprint (sheet draws it ~16 × 12). Sheets 07 (skiers) and 08
+(groomer) not made yet. Batch 4 is uncommitted.
 
 **Line rider** (`rider.web`): rider refined and OK'd by Marcel; handoff `rider.web/public/assets/models/RIDER-UPDATE-1.md`,
 wait for `RIDER-UPDATE-1-REPLY.md`.
@@ -112,6 +115,9 @@ Standing decisions, one line each. Full entries with dates and reasons: `docs/pr
   frame (+Y); dual-wield axes as separate right/left GLBs; bows in `handslot.l`'s frame.
 - Types `hanging` (origin at the grip on the cable), `building` (own budget 3,000 / 4,000), `figure` (origin as
   built), `mount` (own rig), plus `world`/`pickup`/`target`/`back`.
+- `railcar` (2026-12-08, funicular car): modelled tilted on its track, origin `rail` = middle of the car on the
+  rail top, may go below z 0; anchors `bogie_up`/`bogie_down`. Reason: the brief wants the car as it sits on the
+  slope, and no existing origin allowed geometry below the snow.
 - Exact-size props are built to the game's box, not the drawing; deviations named in the handoff.
 - Extra materials only via `spec.materials` (e.g. `M_Bubble`).
 
@@ -173,6 +179,7 @@ Parts catalog: `render_parts_catalog(style="lowpoly")` → `workspace/_catalog/l
 
 ## Log
 
+- **2026-12-08** — Line pistes batch 4: cable car (cabin 1,044, tower 1,404, stations 852 / 1,438) + funicular (car 1,160, stations 1,464 / 1,684) built by four parallel forks; prop type `railcar`; `PISTES-4.md`. 103 tests pass.
 - **2026-12-04** — `import_scan` dropped (Marcel): a Meshy rider tried in Line, the generated rider stays (from the chase camera the detail doesn't show, legs bend worse); `IMPORT-SCAN.md` removed.
 - **2026-12-04** — `IMPORT-SCAN.md` queued (Phase 6 image route, cleanup half: Meshy GLB → standard skeleton, weights, texture or palette, ride check) for Line's rider and skiers.
 - **2026-12-03** — Line spectators (sheet 13): 8 posed figures, `figure` prop type, compare `flip`; `PISTES-3.md`. 103 tests pass.

@@ -1,0 +1,43 @@
+{
+ "prop": "station-funicular-valley",
+ "type": "building",
+ "style": "tinfox",
+ "script_sha256": "0c128e8a08669e5ed66d213d9cda2f835cce87a80d5b577622afd24280f1afb8",
+ "built": "2026-12-08",
+ "blender": "5.2.4",
+ "tris": 1464,
+ "verts": 976,
+ "roles": [
+  "armor",
+  "dark",
+  "leather",
+  "primary",
+  "special"
+ ],
+ "shells": 122,
+ "bbox": [
+  [
+   -5.25,
+   -11.45,
+   0.0
+  ],
+  [
+   5.25,
+   20.2,
+   14.5113
+  ]
+ ],
+ "anchors": {
+  "track_end": [
+   0.0,
+   8.8,
+   0.5
+  ],
+  "platform": [
+   3.25,
+   0.0,
+   4.8554
+  ]
+ },
+ "warnings": []
+}

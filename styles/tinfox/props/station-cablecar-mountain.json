@@ -1,0 +1,61 @@
+{
+ "prop": "station-cablecar-mountain",
+ "type": "building",
+ "style": "tinfox",
+ "script_sha256": "d09eaed520ac3629726b2558e4eb3ff0900651600ff692a4fa0458aa78c9d533",
+ "built": "2026-12-08",
+ "blender": "5.2.4",
+ "tris": 1438,
+ "verts": 913,
+ "roles": [
+  "accent",
+  "armor",
+  "dark",
+  "leather",
+  "metal",
+  "primary",
+  "secondary",
+  "special"
+ ],
+ "shells": 94,
+ "bbox": [
+  [
+   -12.0256,
+   -13.5026,
+   0.0
+  ],
+  [
+   20.5821,
+   13.7749,
+   15.5
+  ]
+ ],
+ "anchors": {
+  "rope_left": [
+   -3.5,
+   -8.0,
+   12.25
+  ],
+  "platform_left": [
+   -3.5,
+   -3.8,
+   12.25
+  ],
+  "rope_right": [
+   3.5,
+   -8.0,
+   12.25
+  ],
+  "platform_right": [
+   3.5,
+   -3.8,
+   12.25
+  ],
+  "start": [
+   11.0,
+   -4.8,
+   3.0
+  ]
+ },
+ "warnings": []
+}

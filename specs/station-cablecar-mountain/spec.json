@@ -1,0 +1,41 @@
+{
+  "name": "station-cablecar-mountain",
+  "kind": "prop",
+  "type": "building",
+  "style": "tinfox",
+  "part": "station-cablecar-mountain",
+  "colors": {
+    "primary": 49,
+    "armor": 41,
+    "dark": 53,
+    "accent": 53,
+    "secondary": 52,
+    "special": 56,
+    "leather": 46,
+    "metal": 51
+  },
+  "reference": {
+    "image": "specs/station-cablecar-mountain/reference/sheet.png",
+    "length_m": 29.0,
+    "views": {
+      "item_side": [
+        548,
+        679,
+        942,
+        900
+      ],
+      "item_front": [
+        972,
+        685,
+        1333,
+        907
+      ],
+      "item_top": [
+        1367,
+        666,
+        1650,
+        892
+      ]
+    }
+  }
+}

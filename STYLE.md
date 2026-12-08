@@ -263,7 +263,8 @@ Same style, palette, roles and shading as the characters; no rig, no animation, 
     solve the left hand; the 2H clips (§8b) put it a fixed ~10 cm in front of the right hand.
 - **Origin** (`props.types.<type>.origin`): `grip` (held items: assembly moves the mesh so the `grip` anchor is at
   0, 0, 0; the GLB's origin is the grip), `floor` (pickups: the footprint's centre at x = y = 0, bottom at z = 0) or
-  `model` (kept as the script builds it; nothing may go below z 0).
+  `model` (kept as the script builds it; nothing may go below z 0) or `rail` (kept as built, on a sloped track: may go
+  below z 0).
 - **Types:**
 
 | Type | Anchors | Pieces | Origin | Budget (§3) |
@@ -280,6 +281,7 @@ Same style, palette, roles and shading as the characters; no rig, no animation, 
 | `hanging` | `grip` | — | `grip` | `prop` |
 | `building` | — | — | `floor` | `building` |
 | `figure` | — | — | `model` | `prop` |
+| `railcar` | `bogie_up`, `bogie_down` | — | `rail` | `prop` |
 | `target` | `hinge`, `board_centre` | `board` | `floor` | `prop` |
 
   `melee` and `shield`: one-handed items held in the **hand slot's frame**, the KayKit convention for melee weapons
@@ -303,6 +305,9 @@ Same style, palette, roles and shading as the characters; no rig, no animation, 
   `figure`: a static posed person (crowds the game instances by the hundred: spectators). Origin `model`: the script
   puts 0, 0, 0 on the snow between the feet, so two poses of one person swap without the feet moving (a footprint
   centre would shift with the arms) and a jumping pose keeps its height above the snow.
+  `railcar`: a rail vehicle modelled on its sloped track (funicular car): origin `rail` = the middle of the car on
+  the rail top, the track rising towards −Y (the downhill end goes below z 0); `bogie_up` / `bogie_down` = the wheel
+  centres of the uphill / downhill bogie. The game moves it along its track and tilts it to the local grade.
   `target`: a board on a post that the game tips back about `hinge` (on the board's bottom edge); `board_centre` is the centre of the board's face and moves with it.
 - **Pieces:** a prop is one mesh, unless the game moves part of it on its own. `P.piece(name, parent=<anchor>)`
   puts the faces built after it into a separate piece (`P.piece(None)`: back to the main mesh); faces carry a

@@ -1,0 +1,55 @@
+{
+ "prop": "station-cablecar-valley",
+ "type": "building",
+ "style": "tinfox",
+ "script_sha256": "da276149b8ef4d5ed9f23073e4718c05c72093cc79b786b47c83591d1e9b7529",
+ "built": "2026-12-08",
+ "blender": "5.2.4",
+ "tris": 852,
+ "verts": 561,
+ "roles": [
+  "accent",
+  "armor",
+  "dark",
+  "leather",
+  "primary",
+  "secondary",
+  "special"
+ ],
+ "shells": 64,
+ "bbox": [
+  [
+   -8.1,
+   -10.0,
+   0.0
+  ],
+  [
+   21.1,
+   12.0,
+   14.0
+  ]
+ ],
+ "anchors": {
+  "rope_left": [
+   -3.5,
+   -9.0,
+   9.25
+  ],
+  "platform_left": [
+   -3.5,
+   -4.2,
+   9.25
+  ],
+  "rope_right": [
+   3.5,
+   -9.0,
+   9.25
+  ],
+  "platform_right": [
+   3.5,
+   -4.2,
+   9.25
+  ]
+ },
+ "warnings": []
+}

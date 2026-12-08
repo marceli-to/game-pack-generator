@@ -1,0 +1,20 @@
+{
+  "name": "lift-tower-cablecar",
+  "kind": "prop",
+  "type": "world",
+  "style": "tinfox",
+  "part": "lift-tower-cablecar",
+  "colors": {
+    "primary": 50,
+    "secondary": 12,
+    "dark": 53
+  },
+  "reference": {
+    "image": "specs/lift-tower-cablecar/reference/sheet.png",
+    "length_m": 15.92,
+    "views": {
+      "item_side": [47, 408, 279, 918],
+      "item_front": [336, 408, 517, 916]
+    }
+  }
+}

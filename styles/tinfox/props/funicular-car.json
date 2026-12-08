@@ -1,0 +1,49 @@
+{
+ "prop": "funicular-car",
+ "type": "railcar",
+ "style": "tinfox",
+ "script_sha256": "d278a02aff843921c411bb7a9c118535dcd8c7b968f45912b0f88f5f4f0ffe9c",
+ "built": "2026-12-08",
+ "blender": "5.2.4",
+ "tris": 1160,
+ "verts": 720,
+ "roles": [
+  "accent",
+  "dark",
+  "metal",
+  "primary",
+  "secondary",
+  "special"
+ ],
+ "shells": 70,
+ "bbox": [
+  [
+   -1.46,
+   -9.3222,
+   -3.2382
+  ],
+  [
+   1.46,
+   9.6115,
+   7.2978
+  ]
+ ],
+ "anchors": {
+  "bogie_up": [
+   0.0,
+   -7.2011,
+   3.2654
+  ],
+  "bogie_down": [
+   0.0,
+   7.4484,
+   -2.6534
+  ],
+  "cable": [
+   0.0,
+   -9.0944,
+   4.0518
+  ]
+ },
+ "warnings": []
+}

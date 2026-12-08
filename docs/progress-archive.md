@@ -1646,6 +1646,18 @@ sheets `summary_full.png`, `summary_head.png`, details `cmp_*.png` / `paint_*.pn
   face right, our `item_front` looks from +X).
 - IoU 0.45–0.71 (the sheet's figures are puffier). The kid's jump: boots at 0.15 m.
 
+## Line pistes: batch 4, cable car + funicular (2026-12-08)
+
+- Sheets 14 / 15 → seven specs, built by four parallel forks (helpers `_pistes_ccstations.py`,
+  `_pistes_funicular.py`, `_pistes_funistations.py`; cabin and tower need none).
+- Contract: ropes/track along Y; cable-car bays at x ∓3.5 (tower `rope_left/right` 7 m apart, each a shoe pair
+  1 m apart = the cabin's `track_left/right`); cabin floor 8.0 m under its origin (on the rope line, rollers 0.76 m
+  above); stations put the stopped cabin's origin 9.25 m over the floor (`platform_*`).
+- Funicular: track rises towards −Y at 22°; car type `railcar` (new, origin `rail`); stations on the slope with the
+  roof 5 m over the rails, platform steps 0.8 m over the rail, no rails (game lays them up to `track_end`).
+- Sheets aren't at the brief's scale (car drawn ~12 m, tower ~16 × 12 m): brief wins, low IoU expected; top views
+  mostly left out of the compare (drawn rotated 90°).
+
 ## Guard-8 test (REVIEW.md A1/A2, 2026-11-19; findings only, nothing shipped changed)
 
 - **Built:** `guard-8` = the guard with five part copies `*-8` (head 12 points per ring with a flat front face and

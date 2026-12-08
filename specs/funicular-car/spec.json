@@ -1,0 +1,36 @@
+{
+  "name": "funicular-car",
+  "kind": "prop",
+  "type": "railcar",
+  "style": "tinfox",
+  "part": "funicular-car",
+  "colors": {
+    "primary": 16,
+    "secondary": 48,
+    "special": 56,
+    "dark": 53,
+    "metal": 54,
+    "accent": 50
+  },
+  "reference": {
+    "image": "specs/funicular-car/reference/sheet.png",
+    "length_m": 2.9,
+    "views": {
+      "item_side": [
+        272,
+        496,
+        434,
+        722
+      ],
+      "item_front": {
+        "box": [
+          12,
+          104,
+          682,
+          492
+        ],
+        "flip": true
+      }
+    }
+  }
+}

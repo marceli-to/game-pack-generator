@@ -1,0 +1,34 @@
+{
+  "name": "cablecar-cabin",
+  "kind": "prop",
+  "type": "hanging",
+  "style": "tinfox",
+  "part": "cablecar-cabin",
+  "colors": {
+    "primary": 16,
+    "secondary": 48,
+    "special": 56,
+    "dark": 55,
+    "metal": 53,
+    "accent": 51,
+    "armor": 50
+  },
+  "reference": {
+    "image": "specs/cablecar-cabin/reference/sheet.png",
+    "length_m": 6.14,
+    "views": {
+      "item_side": [
+        22,
+        35,
+        233,
+        343
+      ],
+      "item_front": [
+        264,
+        36,
+        552,
+        343
+      ]
+    }
+  }
+}

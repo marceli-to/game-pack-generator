@@ -1,0 +1,22 @@
+{
+  "name": "station-funicular-valley",
+  "kind": "prop",
+  "type": "building",
+  "style": "tinfox",
+  "part": "station-funicular-valley",
+  "colors": {
+    "primary": 50,
+    "leather": 47,
+    "dark": 53,
+    "special": 56,
+    "armor": 41
+  },
+  "reference": {
+    "image": "specs/station-funicular-valley/reference/sheet.png",
+    "length_m": 10.5,
+    "views": {
+      "item_side": [726, 74, 1076, 253],
+      "item_front": {"box": [1113, 80, 1664, 232], "flip": true}
+    }
+  }
+}

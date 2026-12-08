@@ -1,0 +1,25 @@
+{
+  "name": "station-funicular-mountain",
+  "kind": "prop",
+  "type": "building",
+  "style": "tinfox",
+  "part": "station-funicular-mountain",
+  "colors": {
+    "primary": 50,
+    "leather": 47,
+    "dark": 53,
+    "special": 56,
+    "armor": 41,
+    "accent": 16,
+    "secondary": 12,
+    "metal": 55
+  },
+  "reference": {
+    "image": "specs/station-funicular-mountain/reference/sheet.png",
+    "length_m": 12.5,
+    "views": {
+      "item_side": [728, 501, 1059, 697],
+      "item_front": {"box": [1081, 508, 1660, 688], "flip": true}
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "name": "station-cablecar-valley",
+  "kind": "prop",
+  "type": "building",
+  "style": "tinfox",
+  "part": "station-cablecar-valley",
+  "colors": {
+    "primary": 49,
+    "armor": 41,
+    "dark": 53,
+    "accent": 53,
+    "secondary": 52,
+    "special": 56,
+    "leather": 46
+  },
+  "reference": {
+    "image": "specs/station-cablecar-valley/reference/sheet.png",
+    "length_m": 34.0,
+    "views": {
+      "item_side": [
+        553,
+        409,
+        990,
+        591
+      ],
+      "item_front": [
+        1023,
+        409,
+        1317,
+        591
+      ],
+      "item_top": [
+        1356,
+        380,
+        1647,
+        591
+      ]
+    }
+  }
+}
